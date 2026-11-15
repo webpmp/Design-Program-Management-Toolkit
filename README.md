@@ -1,70 +1,57 @@
 # Design Program Management Toolkit
 
-A practical toolkit for Design Program Managers who want to make better decisions using data, improve operational processes, prioritize resources, and demonstrate business impact.
+A growing collection of templates, frameworks, and practical resources designed to help Design Program Managers improve team operations, make informed decisions, manage projects, and demonstrate the value of design.
 
 ## Overview
 
-Design Program Managers often need to balance competing priorities, manage limited resources, improve team processes, and demonstrate the value of design.
+Design Program Management involves more than managing projects and timelines. It requires balancing resources, improving processes, aligning cross-functional teams, and connecting design activities to business objectives.
 
-This toolkit provides a structured approach to solving those challenges using four complementary frameworks:
+This repository brings together practical tools and resources to support those responsibilities. Additional templates and resources will be added over time.
 
-1. **5 Whys: Diagnose**  
-   Identify the root causes behind operational problems rather than treating surface-level symptoms.
+## Available Resources
 
-2. **SMART: Define**  
-   Establish clear, measurable objectives that align with design team priorities and broader business goals.
+### Frameworks
 
-3. **BRICE: Prioritize**  
-   Evaluate potential initiatives based on business value, reach, impact, confidence, and effort to help determine where resources should be focused.
+**[Data-Informed Decision Making Toolkit](frameworks/data-informed-decision-making-toolkit.md)**
 
-4. **Measure Results: Evaluate**  
-   Compare outcomes against established baselines to determine whether changes delivered the intended results and identify opportunities for improvement.
+A practical guide to applying four complementary approaches to Design Program Management:
 
-## What's Included
+- **5 Whys:** Diagnose problems and identify root causes.
+- **SMART:** Define clear, measurable objectives.
+- **BRICE:** Evaluate and prioritize initiatives based on business value, reach, impact, confidence, and effort.
+- **Measure Results:** Evaluate outcomes, track progress, and identify opportunities for improvement.
 
-The repository includes a Markdown template covering:
+The goal is to help Design Program Managers use data to make better decisions, prioritize resources, and demonstrate business impact.
 
-- Framework definitions and purposes
-- Components and practical application guidance
-- Examples based on common Design Program Management challenges
-- Guidance for connecting the frameworks into a repeatable process
-- Baselines, success measures, and outcome evaluation
+### Templates
 
-## How to Use the Toolkit
+Reusable templates for common Design Program Management activities, including project reviews, operational planning, and team collaboration.
 
-1. **Identify a problem.** Start with a design organization challenge, such as project delays, resource constraints, or inefficient review processes.
-2. **Diagnose the cause.** Use the 5 Whys to investigate contributing factors and identify the underlying issue.
-3. **Define the objective.** Apply SMART to establish a measurable goal and target completion date.
-4. **Prioritize the work.** Use BRICE to evaluate potential solutions and determine which initiatives offer the greatest value.
-5. **Measure the results.** Compare actual outcomes against the baseline, evaluate progress, and determine what should happen next.
-
-The frameworks can be adapted to different organizational structures, team sizes, and business needs.
+Additional templates will be added as the toolkit evolves.
 
 ## Who Is This For?
 
-This toolkit is intended for:
+This repository is intended for:
 
 - Design Program Managers
-- Design Operations Managers
 - UX Program Managers
+- Design Operations Managers
 - Creative Operations Managers
 - Design leaders and team leads
 - Program Managers working with cross-functional design teams
 
-## Customization
+## How to Use This Repository
 
-The template is designed to be adapted. You can modify the examples, add organization-specific metrics, define your own scoring criteria, and incorporate additional frameworks to support your team's needs.
+Browse the available resources and adapt them to your organization's needs. Templates are intended to be starting points that can be customized to support different team structures, workflows, and business objectives.
 
-The goal is not to follow a rigid process. It is to create a consistent, evidence-based approach to making decisions and improving how design organizations operate.
+## Contributing and Future Updates
+
+This is an evolving collection of resources. New templates, frameworks, and practical tools will be added over time.
+
+Suggestions, improvements, and contributions that make these resources more useful to the Design Program Management community are welcome.
 
 ## Inspiration and Acknowledgments
 
-This toolkit was inspired in part by *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making* by Nicholas Kelly.
+The Data-Informed Decision Making Toolkit was inspired in part by *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making* by Nicholas Kelly.
 
-It brings together established approaches to problem-solving, goal setting, prioritization, and performance measurement, adapted for practical use in Design Program Management.
-
-The frameworks are presented as working tools and are not intended to replace organizational judgment or established business processes.
-
-## License
-
-This repository is intended as a resource for learning and practical application. See the repository's license file for terms governing use and distribution.
+The resources in this repository draw on established management, problem-solving, and prioritization approaches, adapted for practical application within Design Program Management.
