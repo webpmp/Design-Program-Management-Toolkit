@@ -29,6 +29,12 @@ Reusable templates for common Design Program Management activities, including pr
 
 Additional templates will be added as the toolkit evolves.
 
+### DPM Skills
+
+**[DPM Skills](dpm-skills/README.md)**
+
+Portable, [Agent Skills](https://agentskills.io)-compatible workflows for Design Program Managers and DesignOps teams, starting with [`critique-prep`](dpm-skills/critique-prep/SKILL.md).
+
 ## Who Is This For?
 
 This repository is intended for:
