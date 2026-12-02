@@ -1,0 +1,7 @@
+id,title,owner,status,due_date,added_mid_sprint,is_handoff
+DES-401,Workspace Switcher Wireframes,Maya Lin,Done,2026-11-28,false,false
+DES-402,SSO Error State Specs,Maya Lin,Blocked,2026-11-30,false,true
+DES-403,Token Audit for Navigation Bar,Devon Brooks,Done,2026-11-29,false,true
+DES-404,Onboarding Checklist High-Fi,Priya Patel,In Progress,2026-12-04,false,true
+DES-405,Executive Demo Banner Tweaks,Priya Patel,In Progress,2026-12-05,true,false
+DES-406,Billing Modal Empty State,Maya Lin,Done,2026-12-01,false,false

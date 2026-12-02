@@ -7,6 +7,7 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 | Skill | Description |
 | :--- | :--- |
 | [`critique-prep`](./critique-prep) | Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda. |
+| [`program-status-rollup`](./program-status-rollup) | Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report. |
 
 ## Installation
 
