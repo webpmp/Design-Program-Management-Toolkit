@@ -4,9 +4,9 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 
 ## Available Skills
 
-| Skill | Description |
-| :--- | :--- |
-| [`critique-prep`](./critique-prep) | Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda. |
+| Skill | Description | Tested |
+| :--- | :--- | :--- |
+| [`critique-prep`](./critique-prep) | Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda. | |
 
 ## Installation
 

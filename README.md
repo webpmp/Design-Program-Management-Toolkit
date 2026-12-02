@@ -29,7 +29,7 @@ Reusable templates for common Design Program Management activities, including pr
 
 Additional templates will be added as the toolkit evolves.
 
-### DPM Skills
+### DPM Skills ![DRAFT](https://img.shields.io/badge/DRAFT-yellow)
 
 **[DPM Skills](dpm-skills/README.md)**
 
