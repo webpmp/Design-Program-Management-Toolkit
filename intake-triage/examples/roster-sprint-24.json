@@ -1,0 +1,28 @@
+{
+  "sprint": "Sprint 24",
+  "sprint_weeks": 2,
+  "requested_lead_days": 10,
+  "designers": [
+    {
+      "name": "Maya Lin",
+      "specialty": "Core Workflows",
+      "weekly_hours": 40,
+      "committed_hours": 32,
+      "pto_hours": 0
+    },
+    {
+      "name": "Devon Brooks",
+      "specialty": "Design Systems",
+      "weekly_hours": 40,
+      "committed_hours": 54,
+      "pto_hours": 8
+    },
+    {
+      "name": "Priya Patel",
+      "specialty": "Growth & Onboarding",
+      "weekly_hours": 40,
+      "committed_hours": 50,
+      "pto_hours": 0
+    }
+  ]
+}
