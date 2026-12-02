@@ -1,0 +1,28 @@
+{
+  "pairs": [
+    {
+      "name": "Primary Body Text on Surface",
+      "fg": "#111827",
+      "bg": "#FFFFFF",
+      "type": "normal"
+    },
+    {
+      "name": "Primary CTA Button Label",
+      "fg": "#FFFFFF",
+      "bg": "#1D4ED8",
+      "type": "normal"
+    },
+    {
+      "name": "Subtle Placeholder Text (Failing Contrast)",
+      "fg": "#9CA3AF",
+      "bg": "#FFFFFF",
+      "type": "normal"
+    },
+    {
+      "name": "Input Focus Ring Border",
+      "fg": "#2563EB",
+      "bg": "#F9FAFB",
+      "type": "ui"
+    }
+  ]
+}
