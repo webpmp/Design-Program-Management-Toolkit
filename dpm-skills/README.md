@@ -7,6 +7,7 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 | Skill | Description | Tested |
 | :--- | :--- | :--- |
 | [`critique-prep`](./critique-prep) | Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda. | |
+| [`handoff-qa`](./handoff-qa) | Audits UI specifications, Figma handoff notes, and front-end component code for design token compliance, interactive UI states, and WCAG 2.2 AA accessibility before engineering implementation. | |
 
 ## Installation
 
