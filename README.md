@@ -33,7 +33,7 @@ Additional templates will be added as the toolkit evolves.
 
 **[DPM Skills](dpm-skills/README.md)**
 
-Portable, [Agent Skills](https://agentskills.io)-compatible workflows for Design Program Managers and DesignOps teams, starting with [`critique-prep`](dpm-skills/critique-prep/SKILL.md).
+Portable, [Agent Skills](https://agentskills.io/)-compatible workflows for Design Program Managers and DesignOps teams.
 
 ## Who Is This For?
 
