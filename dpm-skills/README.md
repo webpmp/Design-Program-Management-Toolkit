@@ -6,8 +6,8 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 
 | Skill | Description | Tested |
 | :--- | :--- | :--- |
-| [`intake-triage`](./intake-triage/README.md) | Evaluates incoming design requests against quarterly OKRs, team bandwidth, and T-shirt sizing rules, and drafts a prioritization or pushback recommendation. | |
-| [`program-status-rollup`](./program-status-rollup/README.md) | Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report. | |
-| [`critique-prep`](./critique-prep/README.md) | Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda. | |
-| [`handoff-qa`](./handoff-qa/README.md) | Audits UI specifications, Figma handoff notes, and front-end component code for design token compliance, interactive UI states, and WCAG 2.2 AA accessibility before engineering implementation. | |
-| [`retro-board`](./retro-board/README.md) | Creates platform-native retrospective boards (Google Sheets, Google Docs, Notion, Miro, FigJam) with prior-retro linking and synthesizes completed feedback into Email, Slack, Teams, or Confluence follow-ups. | |
+| [`intake-triage`](./intake-triage/README.md) | Evaluates incoming design requests against quarterly OKRs, team bandwidth, and T-shirt sizing rules, and drafts a prioritization or pushback recommendation. | Untested |
+| [`program-status-rollup`](./program-status-rollup/README.md) | Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report. | Untested |
+| [`critique-prep`](./critique-prep/README.md) | Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda. | Untested |
+| [`handoff-qa`](./handoff-qa/README.md) | Audits UI specifications, Figma handoff notes, and front-end component code for design token compliance, interactive UI states, and WCAG 2.2 AA accessibility before engineering implementation. | Untested |
+| [`retro-board`](./retro-board/README.md) | Creates platform-native retrospective boards (Google Sheets, Google Docs, Notion, Miro, FigJam) with prior-retro linking and synthesizes completed feedback into Email, Slack, Teams, or Confluence follow-ups. | Untested |
