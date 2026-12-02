@@ -10,6 +10,26 @@ Copy this skill folder into your agent's skills directory (for example, `.claude
 cp -r intake-triage ~/.claude/skills/
 ```
 
+## Usage
+
+Once installed, your AI agent will automatically load `intake-triage` when you ask it to triage a new design request, size an intake ticket, or check team capacity. You can also invoke it directly (for example, `/intake-triage` in supported clients).
+
+### What to Provide
+
+- **Incoming request**: Paste a Jira/Linear ticket, Slack request, or brief (ideally with problem statement, OKR alignment, target timeline, and product owner).
+- **Team capacity (optional)**: Point the agent to a JSON roster/allocation file (such as `examples/roster-sprint-24.json`).
+
+### Example Prompts
+
+- *"Triage this incoming design request against our Q4 OKRs and `examples/roster-sprint-24.json`."*
+- *"Size this Slack request and draft a constructive pushback response if we don't have sprint capacity."*
+
+### What It Produces
+
+- **Upstream Readiness Check**: Flags missing requirements (problem statement, OKR tie-in, timeline, or owner) and drafts clarifying questions if needed.
+- **T-Shirt Size & Capacity Check**: Assigns `XS`–`XL` complexity and checks available sprint hours.
+- **Triage Recommendation**: Issues an **Accept**, **Backlog / Future Sprint**, **Needs Clarification**, or **Decline / Defer** decision with trade-off rationale.
+
 ## Testing Capacity Calculator
 
 The `intake-triage` skill includes a zero-dependency Python sprint capacity calculator:

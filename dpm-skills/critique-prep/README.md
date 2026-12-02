@@ -10,6 +10,26 @@ Copy this skill folder into your agent's skills directory (for example, `.claude
 cp -r critique-prep ~/.claude/skills/
 ```
 
+## Usage
+
+Once installed, your AI agent will automatically load `critique-prep` when you ask it to check critique readiness or prepare a design review agenda. You can also invoke it directly (for example, `/critique-prep` in supported clients).
+
+### What to Provide
+
+- **Review milestone**: Concept / Exploration, Interaction / Wireframe, Visual / High-Fi, or Handoff Readiness.
+- **Design context**: Paste a PRD, design brief, Figma file notes, or Loom transcript—or point the agent to a Markdown brief file (such as `examples/brief-pass.md`).
+
+### Example Prompts
+
+- *"Run a critique readiness check on `examples/brief-pass.md` for our wireframe review."*
+- *"Here are my Figma notes and PRD for tomorrow's high-fi critique. Is this ready for review, and can you build a 30-minute agenda?"*
+
+### What It Produces
+
+- **Readiness Verdict**: **Ready for Critique**, **Ready with Minor Gaps**, or **Not Ready (Reschedule Recommended)**.
+- **Audit Breakdown**: Pass, Warning, and Blocker items checked against the milestone rubric.
+- **Time-Boxed Agenda**: A structured 30- or 45-minute critique agenda with 2–3 focused feedback questions and a parking lot for out-of-scope items.
+
 ## Testing Validation
 
 The `critique-prep` skill includes a zero-dependency Python pre-flight validator:
