@@ -1,0 +1,14 @@
+name: Validate dpm-data-bridge
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: dpm-data-bridge
+      test: test_dpm_data_bridge_excel_and_chaining_to_brice

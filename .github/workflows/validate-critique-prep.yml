@@ -1,0 +1,14 @@
+name: Validate critique-prep
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: critique-prep
+      test: test_critique_prep_validator

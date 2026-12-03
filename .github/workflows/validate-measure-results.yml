@@ -1,0 +1,14 @@
+name: Validate measure-results
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: measure-results
+      test: test_measure_results_evaluator

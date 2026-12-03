@@ -1,0 +1,14 @@
+name: Validate five-whys
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: five-whys
+      test: test_five_whys_generation

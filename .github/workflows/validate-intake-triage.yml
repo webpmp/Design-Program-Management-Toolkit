@@ -1,0 +1,14 @@
+name: Validate intake-triage
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: intake-triage
+      test: test_intake_triage_capacity

@@ -19,20 +19,18 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 
 ## Skill Validation Matrix
 
-[![Validate DPM Agent Skills](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml)
+Every skill is validated independently in CI on every push and pull request to `main`:
 
-Every skill is validated independently in CI (`validate (<skill>)` matrix jobs) on every push and pull request to `main`:
-
-| Skill | Spec & Links | Script Test | CI Job |
+| Skill | Spec & Links | Script Test | Status |
 | :--- | :--- | :--- | :--- |
-| `dpm-data-bridge` | `validate_skill_specs.py` | `dpm_ingest.py` | [`validate (dpm-data-bridge)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `intake-triage` | `validate_skill_specs.py` | `capacity_calculator.py` | [`validate (intake-triage)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `smart-framework` | `validate_skill_specs.py` | `validate_smart.py` | [`validate (smart-framework)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `brice-framework` | `validate_skill_specs.py` | `calculate_brice.py` | [`validate (brice-framework)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `critique-prep` | `validate_skill_specs.py` | `validate_brief.py` | [`validate (critique-prep)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `handoff-qa` | `validate_skill_specs.py` | `check_contrast.py` | [`validate (handoff-qa)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `program-status-rollup` | `validate_skill_specs.py` | `parse_sprint_velocity.py` | [`validate (program-status-rollup)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `five-whys` | `validate_skill_specs.py` | `generate_5whys.py` | [`validate (five-whys)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `measure-results` | `validate_skill_specs.py` | `evaluate_results.py` | [`validate (measure-results)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
-| `retro-board` | `validate_skill_specs.py` | `generate_retro.py` | [`validate (retro-board)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `dpm-data-bridge` | `validate_skill_specs.py` | `dpm_ingest.py` | [![Validate dpm-data-bridge](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-dpm-data-bridge.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-dpm-data-bridge.yml) |
+| `intake-triage` | `validate_skill_specs.py` | `capacity_calculator.py` | [![Validate intake-triage](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-intake-triage.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-intake-triage.yml) |
+| `smart-framework` | `validate_skill_specs.py` | `validate_smart.py` | [![Validate smart-framework](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-smart-framework.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-smart-framework.yml) |
+| `brice-framework` | `validate_skill_specs.py` | `calculate_brice.py` | [![Validate brice-framework](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-brice-framework.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-brice-framework.yml) |
+| `critique-prep` | `validate_skill_specs.py` | `validate_brief.py` | [![Validate critique-prep](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-critique-prep.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-critique-prep.yml) |
+| `handoff-qa` | `validate_skill_specs.py` | `check_contrast.py` | [![Validate handoff-qa](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-handoff-qa.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-handoff-qa.yml) |
+| `program-status-rollup` | `validate_skill_specs.py` | `parse_sprint_velocity.py` | [![Validate program-status-rollup](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-program-status-rollup.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-program-status-rollup.yml) |
+| `five-whys` | `validate_skill_specs.py` | `generate_5whys.py` | [![Validate five-whys](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-five-whys.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-five-whys.yml) |
+| `measure-results` | `validate_skill_specs.py` | `evaluate_results.py` | [![Validate measure-results](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-measure-results.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-measure-results.yml) |
+| `retro-board` | `validate_skill_specs.py` | `generate_retro.py` | [![Validate retro-board](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-retro-board.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-retro-board.yml) |
 

@@ -1,0 +1,30 @@
+name: Validate Single DPM Skill
+
+on:
+  workflow_call:
+    inputs:
+      skill:
+        required: true
+        type: string
+      test:
+        required: true
+        type: string
+
+jobs:
+  validate:
+    name: validate (${{ inputs.skill }})
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Validate Agent Skills Spec & File References
+        run: python3 tests/validate_skill_specs.py
+
+      - name: Run Skill Script Test (${{ inputs.skill }})
+        run: python3 -m unittest tests.test_skill_scripts.TestDPMSkillsSuite.${{ inputs.test }} -v

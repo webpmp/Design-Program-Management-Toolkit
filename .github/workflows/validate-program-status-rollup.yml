@@ -1,0 +1,14 @@
+name: Validate program-status-rollup
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: program-status-rollup
+      test: test_program_status_rollup_velocity

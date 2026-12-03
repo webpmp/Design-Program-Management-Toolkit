@@ -1,0 +1,14 @@
+name: Validate handoff-qa
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: handoff-qa
+      test: test_handoff_qa_contrast

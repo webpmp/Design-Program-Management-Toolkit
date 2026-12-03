@@ -1,0 +1,14 @@
+name: Validate retro-board
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: retro-board
+      test: test_retro_board_generation
