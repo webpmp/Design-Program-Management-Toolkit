@@ -8,9 +8,7 @@ Design Program Management involves more than managing projects and timelines. It
 
 This repository brings together practical tools and resources to support those responsibilities. Additional templates and resources will be added over time.
 
-## Available Resources
-
-### Frameworks
+## Frameworks
 
 **[Data-Informed Decision Making Toolkit](frameworks/data-informed-decision-making-toolkit.md)**
 
@@ -29,7 +27,7 @@ Reusable templates for common Design Program Management activities, including pr
 
 Additional templates will be added as the toolkit evolves.
 
-### DPM Skills ![DRAFT](https://img.shields.io/badge/DRAFT-yellow)
+## DPM Skills ![DRAFT](https://img.shields.io/badge/DRAFT-yellow)
 
 **[DPM Skills](dpm-skills/README.md)**
 
