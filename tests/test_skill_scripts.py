@@ -240,6 +240,34 @@ class TestDPMSkillsSuite(unittest.TestCase):
             self.assertGreater(len(data["alerts"]), 0)
             self.assertGreater(len(data["warnings"]), 0)
 
+    def test_gantt_chart_generation(self):
+        script = "gantt-chart/scripts/generate_gantt.py"
+        example = "gantt-chart/examples/design-system-rollout.json"
+        if not (SKILLS_ROOT / script).exists() or not (SKILLS_ROOT / example).exists():
+            self.skipTest("gantt-chart not installed")
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            res = run_cli(
+                script,
+                "--platform",
+                "all",
+                "--scale",
+                "weeks",
+                "--input",
+                str(SKILLS_ROOT / example),
+                "--out-dir",
+                tmpdir,
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+            out_files = {p.name for p in Path(tmpdir).iterdir()}
+            self.assertIn("design-system-v2-0-token-component-rollout-timeline.svg", out_files)
+            self.assertIn("design-system-v2-0-token-component-rollout-gantt.xlsx", out_files)
+            self.assertIn("design-system-v2-0-token-component-rollout-gantt.docx", out_files)
+            self.assertIn("design-system-v2-0-token-component-rollout-gantt.pptx", out_files)
+            self.assertIn("design-system-v2-0-token-component-rollout-google-sheets.csv", out_files)
+            self.assertIn("design-system-v2-0-token-component-rollout-google-docs.md", out_files)
+            self.assertIn("design-system-v2-0-token-component-rollout-google-slides.pptx", out_files)
+
 
 if __name__ == "__main__":
     unittest.main()
