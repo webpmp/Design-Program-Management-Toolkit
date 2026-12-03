@@ -6,10 +6,12 @@ Converts messy DPM inputs—pasted Slack threads, Markdown tables, raw Jira/Line
 
 ## Supported Input Formats
 
-- **Local Excel Workbooks (`.xlsx`)**: Native OpenXML parsing using Python's standard library (`zipfile` + `xml.etree.ElementTree`)—no `openpyxl` or `pandas` required.
-- **Raw Jira / Linear / Asana CSV Exports**: Normalizes vendor column headers (`Issue Key`, `Summary`, `Assignee`, `Due Date`) to standardized DPM schemas.
-- **Markdown Pipe Tables**: Converts `| col | col |` tables into `.csv` or `.json`.
-- **Interactive CLI Wizards**: Guided terminal prompts for `measure-results`, `brice-prioritizer`, and `intake-triage`.
+- **Live MCP Ingestion (Zero-Export Sync)**: Pulls live data directly from **Google Sheets / Google Workspace**, **Microsoft Excel 365 / OneDrive / SharePoint**, **Notion**, and **Jira / Linear** when an active MCP server is connected.
+- **Local `.xlsx` / CSV / Markdown Conversion**:
+  - **Local Excel Workbooks (`.xlsx`)**: Native OpenXML parsing using Python's standard library (`zipfile` + `xml.etree.ElementTree`)—no `openpyxl` or `pandas` required.
+  - **Raw Jira / Linear / Asana CSV Exports**: Normalizes vendor column headers (`Issue Key`, `Summary`, `Assignee`, `Due Date`) to standardized DPM schemas.
+  - **Markdown Pipe Tables**: Converts `| col | col |` tables into `.csv` or `.json`.
+  - **Interactive CLI Wizards**: Guided terminal prompts for `measure-results`, `brice-prioritizer`, and `intake-triage`.
 
 ## Installation
 

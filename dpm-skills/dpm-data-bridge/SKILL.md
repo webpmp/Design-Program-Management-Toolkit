@@ -1,54 +1,56 @@
 ---
 name: dpm-data-bridge
 description: >-
-  Converts messy DPM inputs—pasted Slack threads, Markdown tables, raw Jira/Linear CSV
-  exports, local Excel (.xlsx) workbooks, or live Google Sheets / Excel 365 URLs—into
-  validated, schema-compliant JSON and CSV files ready for program-status-rollup,
-  brice-prioritizer, measure-results, intake-triage, and retro-board. Includes a
-  zero-dependency Python converter (dpm_ingest.py) with native .xlsx sheet extraction
-  and interactive CLI wizards. Use when a DPM wants to prepare data for another skill
-  without manually formatting CSV or JSON files.
+  Converts messy DPM inputs—live Google Sheets, Microsoft Excel 365, Notion, or Jira/Linear
+  via active MCP servers, as well as local Excel (.xlsx) workbooks, raw Jira/Linear CSV
+  exports, and pasted Markdown tables—into validated, schema-compliant JSON and CSV files
+  ready for program-status-rollup, brice-prioritizer, measure-results, intake-triage, and
+  retro-board. Includes a zero-dependency Python converter (dpm_ingest.py) with native .xlsx
+  sheet extraction and interactive CLI wizards. Use when a DPM wants to pull or prepare data
+  for another skill without manually formatting CSV or JSON files.
 license: Apache-2.0
 metadata:
   author: design-ops
-  version: "1.0"
+  version: "1.1"
 ---
 
-# DPM Data Bridge: Zero-Friction File & Spreadsheet Ingestion
+# DPM Data Bridge: MCP & Zero-Friction File Ingestion
 
-Eliminate manual CSV and JSON formatting across the DPM Skills suite by extracting, normalizing, and converting everyday workplace artifacts into skill-ready payloads.
+Eliminate manual CSV and JSON formatting across the DPM Skills suite by pulling data directly from connected MCP servers or normalizing local Excel workbooks, Jira exports, and pasted tables into skill-ready payloads.
 
-## Supported Input Sources
+## Ingestion Priority: Live MCP First, Local Script Fallback
 
-1. **Local Excel Workbooks (`.xlsx`):** Reads any worksheet tab natively using Python's standard library (no third-party packages required) and exports clean `.csv` or `.json`.
-2. **Live Cloud Spreadsheets (Microsoft Excel 365 / OneDrive & Google Sheets):**
-   - If Microsoft 365 / Excel MCP or Google Workspace MCP is active, reads the target workbook/sheet directly.
-   - If unconfigured, guides the user via `references/excel-connection-guide.md` or processes an exported `.xlsx`/`.csv` file locally.
-3. **Raw Jira / Linear / Asana CSV Exports:** Automatically maps vendor column headers (`Issue Key`, `Summary`, `Assignee`, `Due Date`) to standardized DPM skill schemas (`references/schema-mappings.md`).
-4. **Pasted Markdown Tables or Unstructured Notes:** Parses pipe tables (`| col | col |`) or raw bulleted notes into structured `.csv` or `.json`.
-5. **Interactive CLI Wizard (`wizard`):** Prompts the user step-by-step in the terminal to generate valid JSON/CSV files without touching raw syntax.
+1. **Check for Active MCP Servers First (Zero-Export Mode)**
+   Before asking the user to export or download a file, check whether any of these MCP integrations are active in the current session:
+   - **Google Workspace / Sheets MCP:** Read rows directly from a shared Google Sheets URL or sheet ID.
+   - **Microsoft 365 / Excel MCP:** Read worksheet tabs directly from a OneDrive or SharePoint `.xlsx` workbook.
+   - **Notion MCP:** Query a Notion database or page table directly.
+   - **Jira / Linear MCP:** Fetch sprint issues, statuses, assignees, and due dates directly from the active project/sprint without exporting a CSV.
+   If a matching MCP tool is available, extract the records in memory, normalize them to the target schema in `references/schema-mappings.md`, and save the clean `.csv` or `.json` to `./bridge-outputs/` for the downstream skill.
 
-## Workflow
+2. **Guided MCP & Excel Setup (If Cloud URL Provided Without Active MCP)**
+   If the user provides a cloud URL (Google Sheets, Excel 365, Notion, or Jira) and no matching MCP server is connected:
+   - Read `references/mcp-and-excel-setup.md` to walk them step-by-step through connecting the relevant MCP server in their client (Claude Code, Cursor, Gemini CLI, VS Code), OR
+   - Offer the immediate zero-setup fallback: download/export as `.xlsx` or `.csv` and run `scripts/dpm_ingest.py`.
 
-1. **Identify Source Input & Target Skill**
-   Determine what the user has (e.g., an `.xlsx` file, a Jira CSV export, a pasted table, or raw notes) and which downstream skill needs the data (`program-status-rollup`, `brice-prioritizer`, `measure-results`, `intake-triage`, or `retro-board`).
+3. **Local File & CLI Conversion (`scripts/dpm_ingest.py`)**
+   When working with local files or pasted text, read `references/schema-mappings.md` and run the matching command:
+   - **List tabs in an `.xlsx` workbook:**
+     `python3 scripts/dpm_ingest.py list-sheets <workbook.xlsx>`
+   - **Extract an `.xlsx` tab to CSV or JSON:**
+     `python3 scripts/dpm_ingest.py from-excel <workbook.xlsx> --sheet "<SheetName>" --out ./bridge-outputs/data.csv`
+   - **Normalize a raw Jira / Linear CSV export:**
+     `python3 scripts/dpm_ingest.py normalize-jira <export.csv> --out ./bridge-outputs/sprint-tasks.csv`
+   - **Convert a pasted Markdown table:**
+     `python3 scripts/dpm_ingest.py from-md <notes.md> --out ./bridge-outputs/converted.csv`
+   - **Interactive CLI Wizard:**
+     `python3 scripts/dpm_ingest.py wizard --type <measure-results|brice-prioritizer|intake-triage> --out ./bridge-outputs/payload.json`
 
-2. **Convert & Normalize Data**
-   Read `references/schema-mappings.md` to confirm the target schema, then execute the matching command:
-   - **From Excel (`.xlsx`):**
-     `python3 scripts/dpm_ingest.py from-excel <workbook.xlsx> --sheet "<SheetName>" --out ./outputs/data.csv`
-   - **From Raw Jira / Linear CSV:**
-     `python3 scripts/dpm_ingest.py normalize-jira <export.csv> --out ./outputs/sprint-tasks.csv`
-   - **From Markdown Table:**
-     `python3 scripts/dpm_ingest.py from-md <notes.md> --out ./outputs/converted.csv`
-   - **Interactive Terminal Wizard:**
-     `python3 scripts/dpm_ingest.py wizard --type <measure-results|brice-prioritizer|intake-triage> --out ./outputs/payload.json`
-
-3. **Hand Off to Target Skill**
-   Confirm the saved file path in `./outputs/` and immediately pass it into the downstream skill's script or workflow.
+4. **Hand Off to Target Skill**
+   Confirm the saved file path in `./bridge-outputs/` and pass it directly into the downstream skill.
 
 ## Guardrails
 
-- **Zero External Dependencies:** Rely strictly on `scripts/dpm_ingest.py` (Python stdlib `zipfile` + `xml.etree.ElementTree` for `.xlsx`) so the skill runs out-of-the-box on any machine without `pip install`.
-- **Inspect Sheets First:** When given an `.xlsx` workbook with multiple tabs, run `python3 scripts/dpm_ingest.py list-sheets <workbook.xlsx>` first if the target tab name is ambiguous.
-- **Never Overwrite Source Files:** Always write normalized outputs into `./outputs/` (or `/tmp/`) rather than modifying the user's original `.xlsx` or Jira export.
+- **MCP Before Manual Export:** Always check if an active MCP server can read the user's cloud sheet or ticket board directly before asking them to download a file.
+- **Zero External Python Dependencies:** Rely strictly on `scripts/dpm_ingest.py` (Python stdlib `zipfile` + `xml.etree.ElementTree` for `.xlsx`) so it runs without `pip install`.
+- **Never Overwrite Source Files:** Always write normalized outputs into `./bridge-outputs/` rather than modifying original user files.
