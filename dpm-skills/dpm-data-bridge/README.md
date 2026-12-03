@@ -44,6 +44,14 @@ Once installed, your AI agent will automatically load `dpm-data-bridge` when you
 ## Usage Examples
 
 ```bash
+# --- Option 1: Live MCP Ingestion (Natural-Language Agent Prompts) ---
+# Pull a live Google Sheet or Excel 365 tab via MCP and format for BRICE scoring:
+# > "Use dpm-data-bridge to read the 'Q1 BRICE' tab from https://docs.google.com/spreadsheets/d/your-sheet-id via MCP and save a normalized CSV to ./outputs/candidates.csv."
+
+# Pull active sprint tickets directly from Jira/Linear via MCP for status rollups:
+# > "Use dpm-data-bridge to fetch Sprint 24 design issues from Jira via MCP and save them to ./outputs/sprint-tasks.csv for program-status-rollup."
+
+# --- Option 2: Local CLI Conversion (Zero-Setup Fallback) ---
 # List worksheet tabs in a local Excel workbook
 python3 scripts/dpm_ingest.py list-sheets roadmap.xlsx
 
