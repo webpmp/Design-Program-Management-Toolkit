@@ -1,0 +1,4 @@
+initiative,owner,business_importance,reach,impact,confidence,effort,rationale
+Standardize Design Review & Approval Process,DPM Lead,5,5,2.0,90%,2,Addresses recurring deadline delays across all design pods with low effort
+Automated Figma Token & WCAG Handoff Linter,Design Systems Lead,4,4,2.0,80%,4,Cuts late-sprint eng QA escalations across 4 core product teams
+Custom Internal Portfolio Showcase Site,Brand Designer,2,2,1.0,50%,5,Nice-to-have visibility project with low direct delivery impact
