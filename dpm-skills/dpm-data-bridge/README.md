@@ -23,23 +23,42 @@ cp -r dpm-data-bridge ~/.claude/skills/
 
 ## Usage
 
-Once installed, your AI agent will automatically load `dpm-data-bridge` when you ask it to convert an Excel workbook, normalize a Jira/Linear CSV export, or parse a pasted Markdown table for another DPM skill. You can also invoke it directly (for example, `/dpm-data-bridge` in supported clients).
+`dpm-data-bridge` works in two modes: **Live MCP Ingestion** (pulling directly from cloud sheets and issue trackers) and **Local File Conversion** (zero-setup `.xlsx`, CSV, and Markdown conversion). Once installed, your AI agent loads it automatically—or you can invoke `/dpm-data-bridge` directly.
 
-### What to Provide
+### Option A: Live MCP Ingestion (Google Sheets, Excel 365, Notion, Jira/Linear)
 
-- **Source input**: A local `.xlsx` workbook, a raw Jira/Linear/Asana CSV export (such as `examples/sample-jira-export.csv`), a Markdown pipe table (`examples/sample-table.md`), or unstructured notes.
-- **Target skill**: Which downstream skill you are preparing data for (`program-status-rollup`, `brice-prioritizer`, `measure-results`, `intake-triage`, or `retro-board`).
+#### 1. Connect an MCP Server
+Register the MCP server for your data source in your AI client's MCP settings (Claude Code, Cursor, Gemini CLI, or VS Code) before running the skill:
+* **Google Sheets / Workspace:** Enable the Google Sheets & Drive APIs in Google Cloud Console, configure a Google Workspace MCP server with your OAuth credentials, and complete the browser sign-in prompt.
+* **Microsoft Excel 365 / OneDrive:** Register an app in Microsoft Entra Admin Center with `Files.ReadWrite` Graph permission and connect a Microsoft 365 / Excel MCP server with your `CLIENT_ID` and `TENANT_ID`.
+* **Notion:** Create an internal integration at `https://www.notion.so/my-integrations`, connect a Notion MCP server with your integration token, and share your target page/database with the integration via **••• > Connections**.
+* **Jira / Linear:** Generate a personal API token in Atlassian or Linear settings and register the corresponding MCP server in your client.
 
-### Example Prompts
+*(See [`references/mcp-and-excel-setup.md`](./references/mcp-and-excel-setup.md) for full setup details.)*
 
-- *"Convert the `Q1 BRICE` tab in `roadmap.xlsx` into a CSV ready for `brice-prioritizer`."*
-- *"Normalize `examples/sample-jira-export.csv` so I can run `program-status-rollup` on it."*
+#### 2. Example MCP Prompts
+* *"Pull the 'Q1 Roadmap' tab from this Google Sheet URL and format it for `brice-prioritizer`: `<sheet-url>`"*
+* *"Fetch all open Sprint 24 design issues from Jira via MCP and normalize them for `program-status-rollup`."*
+* *"Read our Q4 Metrics table from Notion and generate a `measure-results` JSON payload."*
+
+---
+
+### Option B: Local File & Table Conversion (Zero Setup)
+
+If you don't have an MCP server connected, provide a local file or pasted table:
+* **Source input:** A local `.xlsx` workbook, a raw Jira/Linear/Asana CSV export (`examples/sample-jira-export.csv`), a Markdown pipe table (`examples/sample-table.md`), or unstructured notes.
+* **Target skill:** Which downstream skill you are preparing data for (`program-status-rollup`, `brice-prioritizer`, `measure-results`, `intake-triage`, or `retro-board`).
+
+#### Example Local Prompts
+* *"Convert the Q1 BRICE tab in `roadmap.xlsx` into a CSV ready for `brice-prioritizer`."*
+* *"Normalize `examples/sample-jira-export.csv` so I can run `program-status-rollup` on it."*
+
+---
 
 ### What It Produces
-
-- **Schema-Compliant CSV or JSON**: Clean, validated files written to `./outputs/` matching the target skill's required columns or JSON keys.
-- **Worksheet Inspection**: Lists available tabs and row counts when given multi-tab `.xlsx` workbooks.
-- **Ready-to-Run Handoff**: Saves the normalized file path so it can be passed directly into the downstream skill.
+* **Schema-Compliant CSV or JSON:** Clean, validated files written to `./outputs/` (or `./bridge-outputs/`) matching the target skill's required columns or JSON keys.
+* **Worksheet Inspection:** Lists available tabs and row counts when given multi-tab `.xlsx` workbooks.
+* **Ready-to-Run Handoff:** Saves the normalized file path so it can be passed directly into the downstream skill.
 
 ## Usage Examples
 
