@@ -29,6 +29,8 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 
 ## BRICE Framework
 
+[![Agent Skill: brice-framework](https://img.shields.io/badge/skill-brice--framework-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/brice-framework)
+
 ### Purpose
 
 BRICE is a quantitative scoring model used to evaluate and prioritize competing design projects or features, ensuring resources are allocated to high-impact initiatives.
@@ -162,6 +164,8 @@ Because the design organization does not have a standardized project review and 
 * **Key Takeaway:** The initial problem appeared to be poor project delivery. The underlying issue was a lack of standardized processes and stakeholder accountability. Addressing the root cause can improve delivery across the entire design organization.
 
 ## Measure Results
+
+[![Agent Skill: measure-results](https://img.shields.io/badge/skill-measure--results-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/measure-results)
 
 ### Purpose
 
