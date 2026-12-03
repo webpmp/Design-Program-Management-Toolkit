@@ -1,4 +1,4 @@
-# Design Program Management: Data-Informed Decision Making Toolkit
+# Data-Informed Decision Making Toolkit
 
 ## An applied toolkit combining established problem-solving, goal-setting, and prioritization frameworks for Design Program Management.
 
