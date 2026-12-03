@@ -22,10 +22,10 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 
 | Framework Phase / Area | DPM Focus & Application | Practical Example |
 | :---- | :---- | :---- |
-| **1\. 5 Whys (Diagnose)** | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
-| **2\. SMART (Define)** | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
-| **3\. BRICE (Prioritize)** | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
-| **4\. Measure Results (Validate)** | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
+| **5&nbsp;Whys&nbsp;(Diagnose)** | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
+| **SMART&nbsp;(Define)** | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
+| **BRICE&nbsp;(Prioritize)** | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
+| **Measure&nbsp;Results&nbsp;(Validate)** | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
 
 ## 1\. 5 Whys (Diagnose)
 
