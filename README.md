@@ -53,9 +53,3 @@ Browse the available resources and adapt them to your organization's needs. Temp
 This is an evolving collection of resources. New templates, frameworks, and practical tools will be added over time.
 
 Suggestions, improvements, and contributions that make these resources more useful to the Design Program Management community are welcome.
-
-## Inspiration and Acknowledgments
-
-The Data-Informed Decision Making Toolkit was inspired in part by *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making* by Nicholas Kelly.
-
-The resources in this repository draw on established management, problem-solving, and prioritization approaches, adapted for practical application within Design Program Management.
