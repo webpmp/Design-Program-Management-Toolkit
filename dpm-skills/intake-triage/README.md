@@ -1,7 +1,5 @@
 # `intake-triage`
 
-![Status: Untested](https://img.shields.io/badge/status-untested-yellow)
-
 Evaluates incoming design requests against quarterly OKRs, team bandwidth, and T-shirt sizing rules, and drafts a prioritization or pushback recommendation.
 
 ## Installation

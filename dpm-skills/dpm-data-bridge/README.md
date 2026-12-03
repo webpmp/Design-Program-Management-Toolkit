@@ -1,7 +1,5 @@
 # `dpm-data-bridge`
 
-![Status: Untested](https://img.shields.io/badge/Status-Untested-yellow)
-
 Converts messy DPM inputs—pasted Slack threads, Markdown tables, raw Jira/Linear CSV exports, local Excel (`.xlsx`) workbooks, or live Google Sheets / Excel 365 URLs—into validated, schema-compliant JSON and CSV files ready for `program-status-rollup`, `brice-prioritizer`, `measure-results`, `intake-triage`, and `retro-board`.
 
 ## Supported Input Formats

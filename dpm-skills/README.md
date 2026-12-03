@@ -16,3 +16,23 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 | [`five‑whys`](./five-whys/README.md) | Monitoring&nbsp;and&nbsp;Controlling | Facilitates blameless 5 Whys root cause analysis, generates collaborative worksheets (Google Sheets CSV, Notion JSON, Miro JSON, Markdown), and outputs platform-native follow-ups (Confluence XHTML, Slack mrkdwn, Email). |
 | [`measure‑results`](./measure-results/README.md) | Monitoring&nbsp;and&nbsp;Controlling | Conducts post-implementation impact analysis to validate whether design initiatives achieved their SMART targets and resolved root causes, with a Python delta/attainment evaluator, live-formula CSV tracker, and Confluence/Slack/Email readouts. |
 | [`retro‑board`](./retro-board/README.md) | Closure | Creates platform-native retrospective boards (Google Sheets, Google Docs, Notion, Miro, FigJam) with prior-retro linking and synthesizes completed feedback into Email, Slack, Teams, or Confluence follow-ups. |
+
+## Skill Validation Matrix
+
+[![Validate DPM Agent Skills](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml)
+
+Every skill is validated independently in CI (`validate (<skill>)` matrix jobs) on every push and pull request to `main`:
+
+| Skill | Spec & Links | Script Test | CI Job |
+| :--- | :--- | :--- | :--- |
+| `dpm-data-bridge` | `validate_skill_specs.py` | `dpm_ingest.py` | [`validate (dpm-data-bridge)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `intake-triage` | `validate_skill_specs.py` | `capacity_calculator.py` | [`validate (intake-triage)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `smart-framework` | `validate_skill_specs.py` | `validate_smart.py` | [`validate (smart-framework)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `brice-framework` | `validate_skill_specs.py` | `calculate_brice.py` | [`validate (brice-framework)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `critique-prep` | `validate_skill_specs.py` | `validate_brief.py` | [`validate (critique-prep)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `handoff-qa` | `validate_skill_specs.py` | `check_contrast.py` | [`validate (handoff-qa)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `program-status-rollup` | `validate_skill_specs.py` | `parse_sprint_velocity.py` | [`validate (program-status-rollup)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `five-whys` | `validate_skill_specs.py` | `generate_5whys.py` | [`validate (five-whys)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `measure-results` | `validate_skill_specs.py` | `evaluate_results.py` | [`validate (measure-results)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+| `retro-board` | `validate_skill_specs.py` | `generate_retro.py` | [`validate (retro-board)`](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-skills.yml) |
+

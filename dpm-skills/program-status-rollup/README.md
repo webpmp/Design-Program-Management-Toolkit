@@ -1,7 +1,5 @@
 # `program-status-rollup`
 
-![Status: Untested](https://img.shields.io/badge/status-untested-yellow)
-
 Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report.
 
 ## Installation

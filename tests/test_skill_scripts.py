@@ -174,6 +174,49 @@ class TestDPMSkillsSuite(unittest.TestCase):
         data = json.loads(res.stdout)
         self.assertEqual(data["positive_outcomes"], 3)
 
+    def test_critique_prep_validator(self) -> None:
+        script = "critique-prep/scripts/validate_brief.py"
+        example = "critique-prep/examples/brief-pass.md"
+        if not (SKILLS_ROOT / script).exists() or not (SKILLS_ROOT / example).exists():
+            self.skipTest("critique-prep not installed")
+
+        res = run_cli(script, str(SKILLS_ROOT / example), "--stage", "wireframe", "--json")
+        self.assertEqual(res.returncode, 0, res.stderr)
+        data = json.loads(res.stdout)
+        self.assertEqual(data["status"], "READY")
+
+    def test_handoff_qa_contrast(self) -> None:
+        script = "handoff-qa/scripts/check_contrast.py"
+        if not (SKILLS_ROOT / script).exists():
+            self.skipTest("handoff-qa not installed")
+
+        res = run_cli(script, "--fg", "#111827", "--bg", "#FFFFFF", "--type", "normal", "--json")
+        self.assertEqual(res.returncode, 0, res.stderr)
+        data = json.loads(res.stdout)
+        self.assertEqual(data["status"], "PASS")
+
+    def test_intake_triage_capacity(self) -> None:
+        script = "intake-triage/scripts/capacity_calculator.py"
+        example = "intake-triage/examples/roster-sprint-24.json"
+        if not (SKILLS_ROOT / script).exists() or not (SKILLS_ROOT / example).exists():
+            self.skipTest("intake-triage not installed")
+
+        res = run_cli(script, str(SKILLS_ROOT / example), "--size", "M", "--json")
+        self.assertEqual(res.returncode, 0, res.stderr)
+        data = json.loads(res.stdout)
+        self.assertEqual(data["status"], "FITS_CAPACITY")
+
+    def test_program_status_rollup_velocity(self) -> None:
+        script = "program-status-rollup/scripts/parse_sprint_velocity.py"
+        example = "program-status-rollup/examples/sprint-24-tasks.csv"
+        if not (SKILLS_ROOT / script).exists() or not (SKILLS_ROOT / example).exists():
+            self.skipTest("program-status-rollup not installed")
+
+        res = run_cli(script, str(SKILLS_ROOT / example), "--as-of", "2026-12-02", "--json")
+        self.assertIn(res.returncode, (0, 1), res.stderr)
+        data = json.loads(res.stdout)
+        self.assertIsInstance(data, dict)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,7 +1,5 @@
 # `handoff-qa`
 
-![Status: Untested](https://img.shields.io/badge/status-untested-yellow)
-
 Audits UI specifications, Figma handoff notes, and front-end component code for design token compliance, interactive UI states, and WCAG 2.2 AA accessibility before engineering implementation.
 
 ## Installation

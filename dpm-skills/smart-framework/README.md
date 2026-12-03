@@ -1,7 +1,5 @@
 # `smart-framework`
 
-![Status: Untested](https://img.shields.io/badge/status-untested-yellow)
-
 Transforms rough program ideas, quarterly initiatives, or 5 Whys countermeasures into structured, measurable SMART objectives (**S**pecific, **M**easurable, **A**chievable, **R**elevant, **T**ime-bound) complete with Baseline, Desired Outcome, and Success Measurement KPIs.
 
 ## Quickstart

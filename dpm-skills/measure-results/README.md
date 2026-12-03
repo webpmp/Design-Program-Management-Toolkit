@@ -1,7 +1,5 @@
 # `measure-results`
 
-![Status: Untested](https://img.shields.io/badge/status-untested-yellow)
-
 Conducts post-implementation impact analysis (Monitoring & Controlling phase) to validate whether design initiatives and DesignOps process changes achieved their defined SMART targets and resolved root causes.
 
 ## Installation

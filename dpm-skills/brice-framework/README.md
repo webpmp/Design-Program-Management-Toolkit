@@ -1,7 +1,5 @@
 # `brice-framework`
 
-![Status: Untested](https://img.shields.io/badge/status-untested-yellow)
-
 Evaluates, scores, and ranks competing design projects, DesignOps initiatives, or feature requests using the quantitative BRICE framework (Business Importance, Reach, Impact, Confidence, Effort).
 
 ## Installation

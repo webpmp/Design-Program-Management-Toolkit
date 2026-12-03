@@ -1,7 +1,5 @@
 # `five-whys`
 
-![Status: Untested](https://img.shields.io/badge/status-untested-yellow)
-
 Facilitates blameless 5 Whys root cause analysis for Design Program Managers and product teams, generates collaborative worksheets (Google Sheets CSV, Notion JSON, Miro JSON, Markdown), and outputs platform-native follow-up summaries (Confluence Storage Format XHTML, Slack `mrkdwn`, and Email).
 
 ## Installation
