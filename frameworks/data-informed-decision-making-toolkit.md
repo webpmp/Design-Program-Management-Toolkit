@@ -29,6 +29,8 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 
 ## 5 Whys (Diagnose)
 
+[![Agent Skill: five-whys](https://img.shields.io/badge/SKILL-five--whys-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/five-whys)
+
 ### Purpose
 
 The 5 Whys is a root cause analysis technique used to explore the underlying reasons a problem occurs. By repeatedly asking "Why?" and examining each answer, teams can move beyond surface-level symptoms to identify the underlying process, organizational, or systemic issues contributing to a problem.
