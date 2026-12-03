@@ -1,5 +1,3 @@
-![Status: Untested](https://img.shields.io/badge/Status-Untested-yellow)
-
 # a11y-audit
 
 Automated **WCAG 2.2 accessibility auditor** for both **Figma file/frame URLs** and **live Web URLs** (or local `.html` files). Evaluates designs and pages against **Level A**, **Level AA**, or **Level AAA**, separating mandatory **ALERTS** (must fix to pass WCAG) from advisory **WARNINGS** (recommended UX and accessibility improvements).
