@@ -2,7 +2,7 @@
 
 ## An applied toolkit combining established problem-solving, goal-setting, and prioritization frameworks for Design Program Management.
 
-Author: Chris Adkins ([webpmp@gmail.com](mailto:webpmp@gmail.com)) Last updated: 11/14/2026
+Author: Chris Adkins ([webpmp@gmail.com](mailto:webpmp@gmail.com)) Last updated: 12/2/2026
 
 # Purpose of Document
 
@@ -20,14 +20,14 @@ This document adapts those concepts for practical use in Design Program Manageme
 
 Design Program Managers can utilize the template below to select, evaluate, and execute appropriate DPM frameworks for specific organizational initiatives.
 
-| Framework Phase / Area | DPM Focus & Application | Practical Example |
+| Framework | DPM Focus & Application | Practical Example |
 | :---- | :---- | :---- |
-| **5&nbsp;Whys&nbsp;(Diagnose)** | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
-| **SMART&nbsp;(Define)** | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
-| **BRICE&nbsp;(Prioritize)** | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
-| **Measure&nbsp;Results&nbsp;(Validate)** | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
+| **5&nbsp;Whys** | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
+| **SMART** | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
+| **BRICE** | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
+| **Measure&nbsp;Results** | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
 
-## 5 Whys (Diagnose)
+## 5 Whys
 
 [![Agent Skill: five-whys](https://img.shields.io/badge/skill-five--whys-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/five-whys)
 
@@ -36,6 +36,8 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 The 5 Whys is a root cause analysis technique used to explore the underlying reasons a problem occurs. By repeatedly asking "Why?" and examining each answer, teams can move beyond surface-level symptoms to identify the underlying process, organizational, or systemic issues contributing to a problem.
 
 The goal is to understand why something is happening before recommending a solution.
+
+### Phase: Monitoring and Controlling
 
 ### Components & Execution
 
@@ -81,13 +83,15 @@ Because the design organization does not have a standardized project review and 
 
 * **Key Takeaway:** The initial problem appeared to be poor project delivery. The underlying issue was a lack of standardized processes and stakeholder accountability. Addressing the root cause can improve delivery across the entire design organization.
 
-## SMART Framework (Define)
+## SMART Framework
 
 [![Agent Skill: smart-framework](https://img.shields.io/badge/skill-smart--framework-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/smart-framework)
 
 ### Purpose
 
 The SMART framework provides structure and clarity for setting program objectives. It ensures goals are actionable, trackable, and aligned with overall business and design strategies.
+
+### Phase: Planning
 
 ### Components
 
@@ -119,11 +123,13 @@ Example:
 
 **Success Measurement:** Track average approval turnaround time and the percentage of design projects delayed by stakeholder reviews before and after implementation.
 
-## BRICE Framework (Prioritize)
+## BRICE Framework
 
 ### Purpose
 
 BRICE is a quantitative scoring model used to evaluate and prioritize competing design projects or features, ensuring resources are allocated to high-impact initiatives.
+
+### Phase: Planning
 
 ### Components
 
@@ -155,7 +161,7 @@ Example:
 
 **Success Measurement**: Track average approval turnaround time, percentage of projects delayed by reviews, and on-time project delivery.
 
-## Measure Results (Validate)
+## Measure Results
 
 ### Purpose
 
@@ -164,6 +170,8 @@ The Measure Results framework focuses on post-implementation analysis to validat
 * **Performance Tracking:** Continuously evaluate performance against defined SMART metrics and targets.  
 * **Outcome Validation:** Verify whether implemented solutions resolved the root causes identified during the diagnosis stage.  
 * **Continuous Improvement:** Feed learnings back into operational processes to drive iterative enhancement across programs.
+
+### Phase: Monitoring and Controlling
 
 ### Practical Application Guidance
 
