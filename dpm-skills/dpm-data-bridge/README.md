@@ -19,6 +19,26 @@ Copy this skill folder into your agent's skills directory (for example, `.claude
 cp -r dpm-data-bridge ~/.claude/skills/
 ```
 
+## Usage
+
+Once installed, your AI agent will automatically load `dpm-data-bridge` when you ask it to convert an Excel workbook, normalize a Jira/Linear CSV export, or parse a pasted Markdown table for another DPM skill. You can also invoke it directly (for example, `/dpm-data-bridge` in supported clients).
+
+### What to Provide
+
+- **Source input**: A local `.xlsx` workbook, a raw Jira/Linear/Asana CSV export (such as `examples/sample-jira-export.csv`), a Markdown pipe table (`examples/sample-table.md`), or unstructured notes.
+- **Target skill**: Which downstream skill you are preparing data for (`program-status-rollup`, `brice-prioritizer`, `measure-results`, `intake-triage`, or `retro-board`).
+
+### Example Prompts
+
+- *"Convert the `Q1 BRICE` tab in `roadmap.xlsx` into a CSV ready for `brice-prioritizer`."*
+- *"Normalize `examples/sample-jira-export.csv` so I can run `program-status-rollup` on it."*
+
+### What It Produces
+
+- **Schema-Compliant CSV or JSON**: Clean, validated files written to `./outputs/` matching the target skill's required columns or JSON keys.
+- **Worksheet Inspection**: Lists available tabs and row counts when given multi-tab `.xlsx` workbooks.
+- **Ready-to-Run Handoff**: Saves the normalized file path so it can be passed directly into the downstream skill.
+
 ## Usage Examples
 
 ```bash
