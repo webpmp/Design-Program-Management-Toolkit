@@ -14,9 +14,9 @@ This repository brings together practical tools and resources to support those r
 
 A practical guide to applying four complementary approaches to Design Program Management:
 
-- **5 Whys:** Diagnose problems and identify root causes.
-- **SMART:** Define clear, measurable objectives.
 - **BRICE:** Evaluate and prioritize initiatives based on business value, reach, impact, confidence, and effort.
+- **SMART:** Define clear, measurable objectives.
+- **5 Whys:** Diagnose problems and identify root causes.
 - **Measure Results:** Evaluate outcomes, track progress, and identify opportunities for improvement.
 
 The goal is to help Design Program Managers use data to make better decisions, prioritize resources, and demonstrate business impact.
