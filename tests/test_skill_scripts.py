@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""
+End-to-end automated tests for all executable scripts across DPM Skills.
+Uses only Python standard library modules (unittest, subprocess, tempfile, zipfile).
+
+Usage:
+    python3 -m unittest discover -s tests -v
+"""
+
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+SKILLS_ROOT = REPO_ROOT / "dpm-skills"
+
+
+def run_cli(script_rel_path: str, *args: str) -> subprocess.CompletedProcess[str]:
+    script_path = SKILLS_ROOT / script_rel_path
+    return subprocess.run(
+        [sys.executable, str(script_path), *args],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+
+
+def create_sample_xlsx(xlsx_path: Path) -> None:
+    """Creates a minimal valid .xlsx OpenXML workbook for testing dpm_ingest.py."""
+    content_types = """<?xml version="1.0" encoding="UTF-8"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
+  <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
+  <Default Extension="xml" ContentType="application/xml"/>
+  <Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>
+  <Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>
+</Types>"""
+    rels = """<?xml version="1.0" encoding="UTF-8"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/>
+</Relationships>"""
+    wb_rels = """<?xml version="1.0" encoding="UTF-8"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/>
+</Relationships>"""
+    workbook = """<?xml version="1.0" encoding="UTF-8"?>
+<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+          xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <sheets>
+    <sheet name="Q1 BRICE" sheetId="1" r:id="rId1"/>
+  </sheets>
+</workbook>"""
+    sheet1 = """<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
+  <sheetData>
+    <row r="1">
+      <c r="A1" t="inlineStr"><is><t>initiative</t></is></c>
+      <c r="B1" t="inlineStr"><is><t>owner</t></is></c>
+      <c r="C1" t="inlineStr"><is><t>business_importance</t></is></c>
+      <c r="D1" t="inlineStr"><is><t>reach</t></is></c>
+      <c r="E1" t="inlineStr"><is><t>impact</t></is></c>
+      <c r="F1" t="inlineStr"><is><t>confidence</t></is></c>
+      <c r="G1" t="inlineStr"><is><t>effort</t></is></c>
+    </row>
+    <row r="2">
+      <c r="A2" t="inlineStr"><is><t>Design Review Automation</t></is></c>
+      <c r="B2" t="inlineStr"><is><t>Maya Lin</t></is></c>
+      <c r="C2"><v>5</v></c>
+      <c r="D2"><v>5</v></c>
+      <c r="E2"><v>2</v></c>
+      <c r="F2"><v>0.9</v></c>
+      <c r="G2"><v>2</v></c>
+    </row>
+  </sheetData>
+</worksheet>"""
+    with zipfile.ZipFile(xlsx_path, "w") as zf:
+        zf.writestr("[Content_Types].xml", content_types)
+        zf.writestr("_rels/.rels", rels)
+        zf.writestr("xl/_rels/workbook.xml.rels", wb_rels)
+        zf.writestr("xl/workbook.xml", workbook)
+        zf.writestr("xl/worksheets/sheet1.xml", sheet1)
+
+
+class TestDPMSkillsSuite(unittest.TestCase):
+    def test_dpm_data_bridge_excel_and_chaining_to_brice(self) -> None:
+        script = "dpm-data-bridge/scripts/dpm_ingest.py"
+        if not (SKILLS_ROOT / script).exists():
+            self.skipTest("dpm-data-bridge not installed")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            xlsx_file = tmp_dir / "roadmap.xlsx"
+            out_csv = tmp_dir / "candidates.csv"
+            create_sample_xlsx(xlsx_file)
+
+            res = run_cli(
+                script, "from-excel", str(xlsx_file), "--sheet", "Q1 BRICE", "--out", str(out_csv)
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertTrue(out_csv.exists())
+
+            # Chain extracted CSV straight into brice-framework if present
+            brice_script = "brice-framework/scripts/calculate_brice.py"
+            if (SKILLS_ROOT / brice_script).exists():
+                b_res = run_cli(brice_script, "score", str(out_csv), "--json")
+                self.assertEqual(b_res.returncode, 0, b_res.stderr)
+                data = json.loads(b_res.stdout)
+                self.assertEqual(data["ranked_initiatives"][0]["brice_score"], 22.5)
+
+    def test_retro_board_generation(self) -> None:
+        script = "retro-board/scripts/generate_retro.py"
+        if not (SKILLS_ROOT / script).exists():
+            self.skipTest("retro-board not installed")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            res = run_cli(
+                script,
+                "create",
+                "--project",
+                "Test Sprint",
+                "--date",
+                "2026-12-02",
+                "--platform",
+                "all",
+                "--out-dir",
+                tmp,
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertTrue((Path(tmp) / "test-sprint-retro-2026-12-02-sheets.csv").exists())
+
+    def test_five_whys_generation(self) -> None:
+        script = "five-whys/scripts/generate_5whys.py"
+        if not (SKILLS_ROOT / script).exists():
+            self.skipTest("five-whys not installed")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            res = run_cli(
+                script,
+                "create",
+                "--topic",
+                "Review Delays",
+                "--date",
+                "2026-12-02",
+                "--platform",
+                "all",
+                "--out-dir",
+                tmp,
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertTrue((Path(tmp) / "review-delays-5whys-2026-12-02-sheets.csv").exists())
+
+    def test_smart_goals_linter(self) -> None:
+        script = "smart-framework/scripts/validate_smart.py"
+        example = "smart-framework/examples/reduce-design-review-delays.md"
+        if not (SKILLS_ROOT / script).exists() or not (SKILLS_ROOT / example).exists():
+            self.skipTest("smart-framework not installed")
+
+        res = run_cli(script, str(SKILLS_ROOT / example), "--json")
+        self.assertEqual(res.returncode, 0, res.stderr)
+        data = json.loads(res.stdout)
+        self.assertEqual(data["status"], "PASS")
+
+    def test_measure_results_evaluator(self) -> None:
+        script = "measure-results/scripts/evaluate_results.py"
+        example = "measure-results/examples/design-review-metrics.json"
+        if not (SKILLS_ROOT / script).exists() or not (SKILLS_ROOT / example).exists():
+            self.skipTest("measure-results not installed")
+
+        res = run_cli(script, "score", str(SKILLS_ROOT / example), "--json")
+        self.assertEqual(res.returncode, 0, res.stderr)
+        data = json.loads(res.stdout)
+        self.assertEqual(data["positive_outcomes"], 3)
+
+
+if __name__ == "__main__":
+    unittest.main()
