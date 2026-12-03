@@ -22,10 +22,88 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 
 | Framework | DPM Focus & Application | Practical Example |
 | :---- | :---- | :---- |
-| **5&nbsp;Whys** | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
-| **SMART** | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
 | **BRICE** | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
+| **SMART** | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
+| **5&nbsp;Whys** | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
 | **Measure&nbsp;Results** | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
+
+## BRICE Framework
+
+### Purpose
+
+BRICE is a quantitative scoring model used to evaluate and prioritize competing design projects or features, ensuring resources are allocated to high-impact initiatives.
+
+### Phase: Planning
+
+### Components
+
+* **Business Importance:** Assess strategic alignment and strategic value to organizational priorities.  
+* **Reach:** Estimate the number of users or teams impacted over a given time frame.  
+* **Impact:** Determine the degree of effect on the target audience or user experience.  
+* **Confidence:** Gauge level of certainty regarding estimates and outcomes (supported by data or research).  
+* **Effort:** Calculate total time and resources required across cross-functional teams.
+
+### Practical Application Guidance
+
+Utilize BRICE during roadmap planning and back-log refinement sessions to evaluate incoming requests objectively. Assign relative numerical scores to calculate a net priority score, balancing expected value against required effort.
+
+Example:
+
+**Prioritize Improvements to the Design Review Process**
+
+**Objective**: Determine which improvements will deliver the greatest value in reducing design review delays.
+
+* Business Value: Faster reviews will improve project delivery, reduce wasted time, and help teams meet business commitments.  
+* Reach: The improvements will affect all product design teams that depend on stakeholder reviews.  
+* Impact: Standardized review schedules and approval deadlines could significantly reduce project delays.  
+* Confidence: Project data shows that stakeholder approval delays are a recurring cause of missed deadlines.  
+* Effort: Establishing review guidelines, assigning decision-makers, and creating a standard process requires moderate effort.
+
+**Priority Recommendation**: Prioritize establishing standardized review guidelines and approval deadlines because they address a recurring problem across multiple design teams with relatively low implementation effort.
+
+**Desired Outcome**: Reduce stakeholder approval delays and improve on-time delivery across the design organization.
+
+**Success Measurement**: Track average approval turnaround time, percentage of projects delayed by reviews, and on-time project delivery.
+
+## SMART Framework
+
+[![Agent Skill: smart-framework](https://img.shields.io/badge/skill-smart--framework-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/smart-framework)
+
+### Purpose
+
+The SMART framework provides structure and clarity for setting program objectives. It ensures goals are actionable, trackable, and aligned with overall business and design strategies.
+
+### Phase: Planning
+
+### Components
+
+* **Specific:** Define clear, unambiguous goals detailing what needs to be accomplished.  
+* **Measurable:** Establish concrete criteria for measuring progress and success.  
+* **Achievable:** Ensure the goal is realistic given available resources and constraints.  
+* **Relevant:** Align the goal with broader team strategies and organizational objectives.  
+* **Time-bound:** Assign target completion dates and key milestones.
+
+### Practical Application Guidance
+
+Apply SMART goal setting during quarterly planning cycles and project kick-offs. Define clear key performance indicators (KPIs) for design initiatives to maintain team focus and alignment.
+
+Example:
+
+**Reduce Design Review Delays**
+
+**Objective:** Reduce delays caused by stakeholder reviews so design projects can be delivered on schedule.
+
+* **Specific:** Establish a standardized design review and approval process.  
+* **Measurable:** Reduce average stakeholder approval time by 30%.  
+* **Achievable:** Introduce scheduled review meetings, clear decision-makers, and defined feedback deadlines.  
+* **Relevant:** Faster approvals will improve project delivery and help designers focus on execution.  
+* **Time-bound:** Implement the process and achieve the 30% reduction within one quarter.
+
+**Baseline:** Current average stakeholder approval time is five business days.
+
+**Desired Outcome:** Reduce average approval time to three and a half business days, helping projects move forward with fewer delays.
+
+**Success Measurement:** Track average approval turnaround time and the percentage of design projects delayed by stakeholder reviews before and after implementation.
 
 ## 5 Whys
 
@@ -83,84 +161,6 @@ Because the design organization does not have a standardized project review and 
 
 * **Key Takeaway:** The initial problem appeared to be poor project delivery. The underlying issue was a lack of standardized processes and stakeholder accountability. Addressing the root cause can improve delivery across the entire design organization.
 
-## SMART Framework
-
-[![Agent Skill: smart-framework](https://img.shields.io/badge/skill-smart--framework-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/smart-framework)
-
-### Purpose
-
-The SMART framework provides structure and clarity for setting program objectives. It ensures goals are actionable, trackable, and aligned with overall business and design strategies.
-
-### Phase: Planning
-
-### Components
-
-* **Specific:** Define clear, unambiguous goals detailing what needs to be accomplished.  
-* **Measurable:** Establish concrete criteria for measuring progress and success.  
-* **Achievable:** Ensure the goal is realistic given available resources and constraints.  
-* **Relevant:** Align the goal with broader team strategies and organizational objectives.  
-* **Time-bound:** Assign target completion dates and key milestones.
-
-### Practical Application Guidance
-
-Apply SMART goal setting during quarterly planning cycles and project kick-offs. Define clear key performance indicators (KPIs) for design initiatives to maintain team focus and alignment.
-
-Example:
-
-**Reduce Design Review Delays**
-
-**Objective:** Reduce delays caused by stakeholder reviews so design projects can be delivered on schedule.
-
-* **Specific:** Establish a standardized design review and approval process.  
-* **Measurable:** Reduce average stakeholder approval time by 30%.  
-* **Achievable:** Introduce scheduled review meetings, clear decision-makers, and defined feedback deadlines.  
-* **Relevant:** Faster approvals will improve project delivery and help designers focus on execution.  
-* **Time-bound:** Implement the process and achieve the 30% reduction within one quarter.
-
-**Baseline:** Current average stakeholder approval time is five business days.
-
-**Desired Outcome:** Reduce average approval time to three and a half business days, helping projects move forward with fewer delays.
-
-**Success Measurement:** Track average approval turnaround time and the percentage of design projects delayed by stakeholder reviews before and after implementation.
-
-## BRICE Framework
-
-### Purpose
-
-BRICE is a quantitative scoring model used to evaluate and prioritize competing design projects or features, ensuring resources are allocated to high-impact initiatives.
-
-### Phase: Planning
-
-### Components
-
-* **Business Importance:** Assess strategic alignment and strategic value to organizational priorities.  
-* **Reach:** Estimate the number of users or teams impacted over a given time frame.  
-* **Impact:** Determine the degree of effect on the target audience or user experience.  
-* **Confidence:** Gauge level of certainty regarding estimates and outcomes (supported by data or research).  
-* **Effort:** Calculate total time and resources required across cross-functional teams.
-
-### Practical Application Guidance
-
-Utilize BRICE during roadmap planning and back-log refinement sessions to evaluate incoming requests objectively. Assign relative numerical scores to calculate a net priority score, balancing expected value against required effort.
-
-Example:
-
-**Prioritize Improvements to the Design Review Process**
-
-**Objective**: Determine which improvements will deliver the greatest value in reducing design review delays.
-
-* Business Value: Faster reviews will improve project delivery, reduce wasted time, and help teams meet business commitments.  
-* Reach: The improvements will affect all product design teams that depend on stakeholder reviews.  
-* Impact: Standardized review schedules and approval deadlines could significantly reduce project delays.  
-* Confidence: Project data shows that stakeholder approval delays are a recurring cause of missed deadlines.  
-* Effort: Establishing review guidelines, assigning decision-makers, and creating a standard process requires moderate effort.
-
-**Priority Recommendation**: Prioritize establishing standardized review guidelines and approval deadlines because they address a recurring problem across multiple design teams with relatively low implementation effort.
-
-**Desired Outcome**: Reduce stakeholder approval delays and improve on-time delivery across the design organization.
-
-**Success Measurement**: Track average approval turnaround time, percentage of projects delayed by reviews, and on-time project delivery.
-
 ## Measure Results
 
 ### Purpose
@@ -206,13 +206,10 @@ Example:
 
 **Key Takeaway:** Measuring results validates whether the changes delivered the intended improvements. It also identifies opportunities for continued improvement and helps demonstrate the business value of Design Program Management.
 
-**References and Further Reading**
+## References and Further Reading
 
-**Kelly, Nicholas.** *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making.* Goodreads: [https\://www\.goodreads.com/book/show/217451910-how-to-interpret-data](https://www.goodreads.com/book/show/217451910-how-to-interpret-data)
-
-**Doran, George T. (1981).** "There's a S.M.A.R.T. Way to Write Management's Goals and Objectives." *Management Review*, 70(11), 35–36.
-
-**Ohno, Taiichi (1988).** *Toyota Production System: Beyond Large-Scale Production.* Productivity Press.
-
-**McBride, Sean / Intercom.** "RICE: Simple Prioritization for Product Managers." [https\://www\.intercom.com/blog/rice-simple-prioritization-for-product-managers](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers)
+* Kelly, Nicholas. *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making*. [Goodreads](https://www.goodreads.com/book/show/217451910-how-to-interpret-data)
+* Doran, George T. (1981). "There's a S.M.A.R.T. Way to Write Management's Goals and Objectives." *Management Review*, 70(11), 35–36.
+* Ohno, Taiichi (1988). *Toyota Production System: Beyond Large-Scale Production*. Productivity Press.
+* McBride, Sean / Intercom. "[RICE: Simple Prioritization for Product Managers](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers)."
 
