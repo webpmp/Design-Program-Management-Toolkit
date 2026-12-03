@@ -83,6 +83,8 @@ Because the design organization does not have a standardized project review and 
 
 ## SMART Framework (Define)
 
+[![Agent Skill: smart-framework](https://img.shields.io/badge/skill-smart--framework-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/smart-framework)
+
 ### Purpose
 
 The SMART framework provides structure and clarity for setting program objectives. It ensures goals are actionable, trackable, and aligned with overall business and design strategies.
