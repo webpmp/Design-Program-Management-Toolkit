@@ -1,0 +1,14 @@
+name: Validate gantt-chart
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: gantt-chart
+      test: test_gantt_chart_generation
