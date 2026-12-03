@@ -27,7 +27,7 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 | **BRICE&nbsp;(Prioritize)** | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
 | **Measure&nbsp;Results&nbsp;(Validate)** | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
 
-## 1\. 5 Whys (Diagnose)
+## 5 Whys (Diagnose)
 
 ### Purpose
 
@@ -79,7 +79,7 @@ Because the design organization does not have a standardized project review and 
 
 * **Key Takeaway:** The initial problem appeared to be poor project delivery. The underlying issue was a lack of standardized processes and stakeholder accountability. Addressing the root cause can improve delivery across the entire design organization.
 
-## 2\. SMART Framework (Define)
+## SMART Framework (Define)
 
 ### Purpose
 
@@ -115,7 +115,7 @@ Example:
 
 **Success Measurement:** Track average approval turnaround time and the percentage of design projects delayed by stakeholder reviews before and after implementation.
 
-## 3\. BRICE Framework (Prioritize)
+## BRICE Framework (Prioritize)
 
 ### Purpose
 
@@ -151,7 +151,7 @@ Example:
 
 **Success Measurement**: Track average approval turnaround time, percentage of projects delayed by reviews, and on-time project delivery.
 
-## 4\. Measure Results (Validate)
+## Measure Results (Validate)
 
 ### Purpose
 
