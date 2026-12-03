@@ -29,7 +29,7 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 
 ## 5 Whys (Diagnose)
 
-[![Agent Skill: five-whys](https://img.shields.io/badge/SKILL-five--whys-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/five-whys)
+[![Agent Skill: five-whys](https://img.shields.io/badge/skill-five--whys-blue)](https://github.com/webpmp/Design-Program-Management-Toolkit/tree/main/dpm-skills/five-whys)
 
 ### Purpose
 
