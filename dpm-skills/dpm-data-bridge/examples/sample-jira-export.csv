@@ -1,0 +1,4 @@
+Issue Key,Summary,Assignee,Status,Due Date,Scope Creep,Handoff
+DPM-101,Redesign checkout flow,Maya Lin,In Progress,2026-12-10,false,true
+DPM-102,Audit design tokens for WCAG 2.2 AA,Alex Rivera,Done,2026-12-05,false,false
+DPM-103,Urgent mobile nav hotfix,,Blocked,2026-12-08,true,false
