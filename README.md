@@ -21,17 +21,17 @@ A practical guide to applying four complementary approaches to Design Program Ma
 
 The goal is to help Design Program Managers use data to make better decisions, prioritize resources, and demonstrate business impact.
 
-## Templates
-
-Reusable templates for common Design Program Management activities, including project reviews, operational planning, and team collaboration.
-
-Additional templates will be added as the toolkit evolves.
-
 ## DPM Skills ![DRAFT](https://img.shields.io/badge/DRAFT-yellow)
 
 **[DPM Skills](dpm-skills/README.md)**
 
 Portable, [Agent Skills](https://agentskills.io/)-compatible workflows for Design Program Managers and DesignOps teams.
+
+## Templates
+
+Reusable templates for common Design Program Management activities, including project reviews, operational planning, and team collaboration.
+
+Additional templates will be added as the toolkit evolves.
 
 ## Who Is This For?
 
