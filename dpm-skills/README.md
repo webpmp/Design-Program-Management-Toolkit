@@ -6,7 +6,7 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 
 | Skill | Phase | Description |
 | :--- | :--- | :--- |
-| [`dpm‑data‑bridge`](./dpm-data-bridge/README.md) | Data&nbsp;Bridge | Converts pasted Markdown tables, raw Jira/Linear CSV exports, and local Excel (`.xlsx`) workbooks into schema-compliant JSON and CSV files for downstream DPM skills. |
+| [`dpm‑data‑bridge`](./dpm-data-bridge/README.md) | Data&nbsp;Prep&nbsp;&&nbsp;Ingestion | Converts pasted Markdown tables, raw Jira/Linear CSV exports, and local Excel (`.xlsx`) workbooks into schema-compliant JSON and CSV files for downstream DPM skills. |
 | [`intake‑triage`](./intake-triage/README.md) | Planning | Evaluates incoming design requests against quarterly OKRs, team bandwidth, and T-shirt sizing rules, and drafts a prioritization or pushback recommendation. |
 | [`smart‑framework`](./smart-framework/README.md) | Planning | Transforms rough program ideas, quarterly initiatives, or 5 Whys countermeasures into structured, measurable SMART objectives with baselines, KPIs, an automated quality linter, and Confluence/Slack/Email/CSV outputs. |
 | [`brice‑framework`](./brice-framework/README.md) | Planning | Evaluates, scores, and ranks competing design projects, DesignOps initiatives, or feature requests using the quantitative BRICE framework (Business Importance, Reach, Impact, Confidence, Effort), with a Python scorer, live-formula CSV generator, and Confluence/Slack/Email summaries. |
