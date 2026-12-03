@@ -1,0 +1,31 @@
+# `five-whys`
+
+![Status: Untested](https://img.shields.io/badge/status-untested-yellow)
+
+Facilitates blameless 5 Whys root cause analysis for Design Program Managers and product teams, generates collaborative worksheets (Google Sheets CSV, Notion JSON, Miro JSON, Markdown), and outputs platform-native follow-up summaries (Confluence Storage Format XHTML, Slack `mrkdwn`, and Email).
+
+## Installation
+
+Copy this skill folder into your agent's skills directory (for example, `.claude/skills/`, `.cursor/skills/`, or `.gemini/skills/`):
+
+```bash
+cp -r five-whys ~/.claude/skills/
+```
+
+## Usage
+
+Once installed, your AI agent will automatically load `five-whys` when you ask it to facilitate a 5 Whys root cause analysis, investigate recurring delays or missed handoffs, or generate a 5 Whys worksheet.
+
+### Example Prompts
+
+- *"Facilitate a 5 Whys analysis on why our design handoffs are consistently slipping by 3+ days."*
+- *"Generate a Miro and Google Sheets 5 Whys worksheet for our Q3 design critique bottlenecks."*
+- *"Summarize our 5 Whys session into Confluence XHTML and Slack mrkdwn follow-ups."*
+
+## Testing Validation
+
+The `five-whys` skill includes a zero-dependency Python generator script:
+
+```bash
+python3 scripts/generate_5whys.py create --topic "Missed Design Deadlines" --platform all --out-dir ./5whys-outputs
+```
