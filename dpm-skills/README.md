@@ -23,6 +23,9 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 
 Every skill is validated independently in CI on every push and pull request to `main`:
 
+- **Spec & Links** (`validate_skill_specs.py`): Verifies `SKILL.md` YAML frontmatter (`name`, `description`, `license`, `metadata`) and confirms all referenced files (`scripts/`, `references/`, `assets/`, `examples/`) exist.
+- **Script Test** (`test_skill_scripts.py`): Runs each skill's zero-dependency Python script against its sample fixture and validates the generated outputs.
+
 | Skill | Spec & Links | Script Test | Status |
 | :--- | :--- | :--- | :--- |
 | `dpm-data-bridge` | `validate_skill_specs.py` | `dpm_ingest.py` | [![Validate dpm-data-bridge](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-dpm-data-bridge.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-dpm-data-bridge.yml) |
