@@ -7,6 +7,7 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 | Skill | Phase | Description |
 | :--- | :--- | :--- |
 | [`intake‑triage`](./intake-triage/README.md) | Planning | Evaluates incoming design requests against quarterly OKRs, team bandwidth, and T-shirt sizing rules, and drafts a prioritization or pushback recommendation. |
+| [`smart‑framework`](./smart-framework/README.md) | Planning | Transforms rough program ideas, quarterly initiatives, or 5 Whys countermeasures into structured, measurable SMART objectives with baselines, KPIs, an automated quality linter, and Confluence/Slack/Email/CSV outputs. |
 | [`critique‑prep`](./critique-prep/README.md) | Execution | Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda. |
 | [`handoff‑qa`](./handoff-qa/README.md) | Execution | Audits UI specifications, Figma handoff notes, and front-end component code for design token compliance, interactive UI states, and WCAG 2.2 AA accessibility before engineering implementation. |
 | [`program‑status‑rollup`](./program-status-rollup/README.md) | Monitoring&nbsp;and&nbsp;Controlling | Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report. |
