@@ -10,7 +10,7 @@ The purpose of this document is to outline key Design Program Management (DPM) f
 
 **Inspiration and Acknowledgment**
 
-This template was inspired in part by *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making* by Nicholas Kelly. The book's ideas about interpreting data and applying structured approaches to problem-solving and decision-making helped inform the development of this template.
+This template was inspired in part by *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making* by Nicholas Kelly. The book's ideas about interpreting data and applying structured approaches to problem-solving and decision-making helped inform the development of this toolkit.
 
 This document adapts those concepts for practical use in Design Program Management.
 
