@@ -1,7 +1,5 @@
 # Gantt Chart (`gantt-chart`)
 
-![Status: Untested](https://img.shields.io/badge/Status-Untested-yellow)
-
 Generates interactive and presentation-ready Gantt charts with automated Critical Path Method (CPM) scheduling, zero-duration diamond milestones (`◆`), Finish-to-Start (`FS`) dependencies, `% Complete` progress bars, resource assignments, and a vertical current-date (`TODAY`) marker across Microsoft Office and Google Workspace formats.
 
 ## Platform Selection Matrix
