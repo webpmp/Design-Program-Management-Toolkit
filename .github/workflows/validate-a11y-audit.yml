@@ -1,0 +1,14 @@
+name: Validate a11y-audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: a11y-audit
+      test: test_a11y_audit

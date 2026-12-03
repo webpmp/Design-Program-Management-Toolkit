@@ -217,6 +217,29 @@ class TestDPMSkillsSuite(unittest.TestCase):
         data = json.loads(res.stdout)
         self.assertIsInstance(data, dict)
 
+    def test_a11y_audit(self):
+        script = "a11y-audit/scripts/audit_a11y.py"
+        example = "a11y-audit/examples/sample-page.html"
+        if not (SKILLS_ROOT / script).exists() or not (SKILLS_ROOT / example).exists():
+            self.skipTest("a11y-audit not installed")
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            res = run_cli(
+                script,
+                "web",
+                str(SKILLS_ROOT / example),
+                "--level",
+                "AA",
+                "--out-dir",
+                tmpdir,
+                "--json",
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+            data = json.loads(res.stdout)
+            self.assertEqual(data["wcag_level"], "AA")
+            self.assertGreater(len(data["alerts"]), 0)
+            self.assertGreater(len(data["warnings"]), 0)
+
 
 if __name__ == "__main__":
     unittest.main()
