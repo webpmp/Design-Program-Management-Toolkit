@@ -1,8 +1,8 @@
 # Data-Informed Decision Making Toolkit
 
-## An applied toolkit combining established problem-solving, goal-setting, and prioritization frameworks for Design Program Management.
+#### An applied toolkit combining established problem-solving, goal-setting, and prioritization frameworks for Design Program Management.
 
-Author: Chris Adkins ([webpmp@gmail.com](mailto:webpmp@gmail.com)) Last updated: 12/2/2026
+Author: Chris Adkins ([webpmp@gmail.com](mailto:webpmp@gmail.com)) Last updated: 12/3/2026
 
 # Purpose of Document
 
