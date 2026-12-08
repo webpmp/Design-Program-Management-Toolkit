@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-08",
+  "platforms": {
+    "email": "Gmail",
+    "tasks": "Linear",
+    "calendar": "Google Calendar",
+    "vcs": "GitHub"
+  },
+  "emails": [
+    {
+      "subject": "Re: Design System v2.0 Token Freeze & Sign-Off",
+      "sender": "Maya Lin <maya@acme.com>",
+      "received": "Yesterday 4:42 PM",
+      "summary": "Confirmed color and spacing tokens are locked; asked whether button focus-ring contrast updates are ready before 10:00 AM sync.",
+      "action_needed": "Confirm WCAG 2.2 focus-ring audit status prior to 10:00 AM meeting."
+    },
+    {
+      "subject": "Q1 Checkout Redesign Executive Review Deck",
+      "sender": "Jordan Vance (VP Product) <jordan@acme.com>",
+      "received": "Today 6:15 AM",
+      "summary": "Requested a 2-slide summary of mobile checkout usability findings by EOD.",
+      "action_needed": "Reply with usability readout link before 5:00 PM."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "DES-142",
+      "title": "Approve Figma v2 button & input component handoff specs",
+      "owner": "Chris Adkins",
+      "status": "In Review",
+      "priority": "High",
+      "due_date": "2026-12-06"
+    },
+    {
+      "id": "DES-158",
+      "title": "Finalize WCAG 2.2 contrast audit for Checkout Step 2",
+      "owner": "Chris Adkins",
+      "status": "In Progress",
+      "priority": "High",
+      "due_date": "2026-12-08"
+    }
+  ],
+  "events": [
+    {
+      "start_time": "10:00 AM",
+      "end_time": "10:30 AM",
+      "title": "Design System v2.0 Token & Component Sync",
+      "attendees": ["Maya Lin", "Alex Rivera", "Devon Brooks"],
+      "prep_notes": [
+        "Email context: Maya Lin asked yesterday if button focus-ring contrast updates are finalized.",
+        "Open blocker: DES-142 (Figma v2 button & input handoff specs) is 2 days overdue.",
+        "Recent code: Alex Rivera merged dark-mode semantic token JSON in acme/design-system."
+      ]
+    },
+    {
+      "start_time": "10:30 AM",
+      "end_time": "11:15 AM",
+      "title": "Checkout Flow Usability Readout",
+      "attendees": ["Jordan Vance", "Priya Patel"],
+      "prep_notes": [
+        "Email context: Jordan Vance requested a 2-slide summary of mobile usability findings by EOD.",
+        "Active task: DES-158 (WCAG 2.2 contrast audit for Checkout Step 2) is due today."
+      ]
+    }
+  ],
+  "commits": [
+    {
+      "repo": "acme/design-system",
+      "branch": "main",
+      "sha": "8f4c21a9b",
+      "author": "Alex Rivera",
+      "timestamp": "2026-12-08T01:18:00Z",
+      "message": "feat(tokens): lock semantic focus-ring and dark-mode surface tokens (DES-142)"
+    },
+    {
+      "repo": "acme/design-system",
+      "branch": "feat/button-v2",
+      "sha": "3d90e7f12",
+      "author": "Devon Brooks",
+      "timestamp": "2026-12-07T22:45:00Z",
+      "message": "fix(a11y): increase high-contrast outline thickness to 2px"
+    },
+    {
+      "repo": "acme/checkout-web",
+      "branch": "release/q1-checkout",
+      "sha": "c71b54e08",
+      "author": "Samir Patel",
+      "timestamp": "2026-12-08T03:05:00Z",
+      "message": "chore(ui): integrate v2 button package into payment step (DES-158)"
+    }
+  ]
+}

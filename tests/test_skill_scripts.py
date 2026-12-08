@@ -268,6 +268,101 @@ class TestDPMSkillsSuite(unittest.TestCase):
             self.assertIn("design-system-v2-0-token-component-rollout-google-docs.md", out_files)
             self.assertIn("design-system-v2-0-token-component-rollout-google-slides.pptx", out_files)
 
+    def test_daily_digest_configure_schedule_render_and_payloads(self) -> None:
+        script = "daily-digest/scripts/build_digest.py"
+        sample = SKILLS_ROOT / "daily-digest/examples/sample-morning-data.json"
+        if not (SKILLS_ROOT / script).exists():
+            self.skipTest("daily-digest not installed")
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_dir = Path(tmpdir)
+
+            # 1. configure
+            res_cfg = run_cli(
+                script,
+                "configure",
+                "--email",
+                "gmail",
+                "--tasks",
+                "linear",
+                "--calendar",
+                "google-calendar",
+                "--vcs",
+                "github",
+                "--repos",
+                "acme/design-system,acme/checkout-web",
+                "--delivery",
+                "teams",
+                "--out-dir",
+                str(out_dir),
+            )
+            self.assertEqual(res_cfg.returncode, 0, res_cfg.stderr)
+            cfg_path = out_dir / "digest-config.json"
+            self.assertTrue(cfg_path.exists())
+            cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+            self.assertEqual(cfg["email_platform"], "gmail")
+            self.assertEqual(cfg["tasks_platform"], "linear")
+            self.assertEqual(cfg["calendar_platform"], "google-calendar")
+            self.assertEqual(cfg["vcs_platform"], "github")
+            self.assertEqual(cfg["tracked_repos"], ["acme/design-system", "acme/checkout-web"])
+            self.assertEqual(cfg["delivery_channel"], "teams")
+            self.assertEqual(cfg["mode"], "read-only")
+
+            # 2. enable-schedule (without --install)
+            res_sched = run_cli(
+                script,
+                "enable-schedule",
+                "--time",
+                "07:30",
+                "--days",
+                "weekdays",
+                "--agent-cmd",
+                "claude",
+                "--out-dir",
+                str(out_dir),
+            )
+            self.assertEqual(res_sched.returncode, 0, res_sched.stderr)
+            self.assertTrue(
+                ("crontab" in res_sched.stdout.lower())
+                or ("launchagent" in res_sched.stdout.lower())
+                or ("schtasks" in res_sched.stdout.lower()),
+                res_sched.stdout,
+            )
+
+            # 3. render
+            res_ren = run_cli(
+                script,
+                "render",
+                "--input",
+                str(sample),
+                "--delivery",
+                "local",
+                "--out-dir",
+                str(out_dir),
+            )
+            self.assertEqual(res_ren.returncode, 0, res_ren.stderr)
+            md_path = out_dir / "daily-digest-2026-12-08.md"
+            self.assertTrue(md_path.exists())
+            md_text = md_path.read_text(encoding="utf-8")
+            self.assertIn("### `acme/design-system`", md_text)
+            self.assertIn("### `acme/checkout-web`", md_text)
+
+            # 4. format_for_platform for teams, slack, google-chat, discord
+            sys.path.insert(0, str(SKILLS_ROOT / "daily-digest/scripts"))
+            try:
+                import build_digest  # type: ignore[import-not-found]
+
+                for channel, expected_key in [
+                    ("teams", "attachments"),
+                    ("slack", "text"),
+                    ("google-chat", "text"),
+                    ("discord", "content"),
+                ]:
+                    _, payload = build_digest.format_for_platform(md_text, channel, "Morning Digest")
+                    self.assertIn(expected_key, payload)
+            finally:
+                sys.path.pop(0)
+
 
 if __name__ == "__main__":
     unittest.main()

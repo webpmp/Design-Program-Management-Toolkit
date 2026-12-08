@@ -18,6 +18,7 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 | [`five‑whys`](./five-whys/README.md) | Monitoring&nbsp;and&nbsp;Controlling | Facilitates blameless 5 Whys root cause analysis, generates collaborative worksheets (Google Sheets CSV, Notion JSON, Miro JSON, Markdown), and outputs platform-native follow-ups (Confluence XHTML, Slack mrkdwn, Email). |
 | [`measure‑results`](./measure-results/README.md) | Monitoring&nbsp;and&nbsp;Controlling | Conducts post-implementation impact analysis to validate whether design initiatives achieved their SMART targets and resolved root causes, with a Python delta/attainment evaluator, live-formula CSV tracker, and Confluence/Slack/Email readouts. |
 | [`retro‑board`](./retro-board/README.md) | Closure | Creates platform-native retrospective boards (Google Sheets, Google Docs, Notion, Miro, FigJam) with prior-retro linking and synthesizes completed feedback into Email, Slack, Teams, or Confluence follow-ups. |
+| [`daily‑digest`](./daily-digest/README.md) | Monitoring&nbsp;and&nbsp;Controlling | Hands-free, read-only morning executive briefing that gathers priority emails, focus tasks, overdue requests, calendar meeting prep briefs, and 24-hour multi-repository commit activity via live MCP connectors on an OS schedule. |
 
 ## Skill Validation Matrix
 
