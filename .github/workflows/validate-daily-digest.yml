@@ -1,0 +1,14 @@
+name: Validate daily-digest
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: daily-digest
+      test: test_daily_digest_configure_schedule_render_and_payloads
