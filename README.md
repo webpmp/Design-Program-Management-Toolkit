@@ -1,4 +1,4 @@
-![Design Program Management Toolkit](./assets/cover.png)
+![Design Program Management Toolkit](assets/cover-notext.png)
 # Design Program Management Toolkit
 
 A growing collection of templates, frameworks, and practical resources designed to help Design Program Managers improve team operations, make informed decisions, manage projects, and demonstrate the value of design.
