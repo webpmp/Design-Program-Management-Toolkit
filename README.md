@@ -9,7 +9,13 @@ Design Program Management involves more than managing projects and timelines. It
 
 This repository brings together practical tools and resources to support those responsibilities. Additional templates and resources will be added over time.
 
-## 2-Click Install (No Terminal Required)
+## DPM Skills ![DRAFT](https://img.shields.io/badge/DRAFT-yellow)
+
+**[DPM Skills](dpm-skills/README.md)**
+
+Portable, [Agent Skills](https://agentskills.io/)-compatible workflows for Design Program Managers and DesignOps teams.
+
+## Install (No Terminal Required)
 
 You do not need to use the command line to install or run these skills:
 
@@ -54,12 +60,6 @@ A practical guide to applying four complementary approaches to Design Program Ma
 - **Measure Results:** Evaluate outcomes, track progress, and identify opportunities for improvement.
 
 The goal is to help Design Program Managers use data to make better decisions, prioritize resources, and demonstrate business impact.
-
-## DPM Skills ![DRAFT](https://img.shields.io/badge/DRAFT-yellow)
-
-**[DPM Skills](dpm-skills/README.md)**
-
-Portable, [Agent Skills](https://agentskills.io/)-compatible workflows for Design Program Managers and DesignOps teams.
 
 ## Templates
 
