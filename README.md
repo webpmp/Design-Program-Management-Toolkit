@@ -1,4 +1,4 @@
-![Design Program Management Toolkit](assets/cover-iso.png)
+![Design Program Management Toolkit](assets/cover-dpm-designops-system.png)
 
 # Design Program Management Toolkit
 
