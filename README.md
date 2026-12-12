@@ -9,6 +9,10 @@ Design Program Management involves more than managing projects and timelines. It
 
 This repository brings together practical tools and resources to support those responsibilities. Additional templates and resources will be added over time.
 
+## How to Use This Repository
+
+Browse the available resources and adapt them to your organization's needs. Templates are intended to be starting points that can be customized to support different team structures, workflows, and business objectives.
+
 ## DPM Skills ![DRAFT](https://img.shields.io/badge/DRAFT-yellow)
 
 **[DPM Skills](dpm-skills/README.md)**
@@ -27,7 +31,7 @@ You do not need to use the command line to install or run these skills:
 
 ---
 
-## "Just Ask in Chat" Cheat Sheet
+## DPM Skills Cheat Sheet
 
 Once installed, drag and drop a file or folder into your AI chat—or simply paste one of these plain-English prompts:
 
@@ -81,10 +85,6 @@ This repository is intended for:
 - Creative Operations Managers
 - Design leaders and team leads
 - Program Managers working with cross-functional design teams
-
-## How to Use This Repository
-
-Browse the available resources and adapt them to your organization's needs. Templates are intended to be starting points that can be customized to support different team structures, workflows, and business objectives.
 
 ## Contributing and Future Updates
 
