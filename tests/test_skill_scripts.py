@@ -363,6 +363,85 @@ class TestDPMSkillsSuite(unittest.TestCase):
             finally:
                 sys.path.pop(0)
 
+    def test_project_knowledge_configure_query_and_incremental_refresh(self) -> None:
+        script = "project-knowledge/scripts/project_kb.py"
+        sample_dir = SKILLS_ROOT / "project-knowledge/examples/sample-project"
+        self.assertTrue((SKILLS_ROOT / script).exists())
+        self.assertTrue(sample_dir.exists())
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            kb_dir = tmp_dir / "kb"
+            out_dir = tmp_dir / "outputs"
+            kb_dir.mkdir(parents=True, exist_ok=True)
+            for f in sample_dir.iterdir():
+                if f.is_file():
+                    (kb_dir / f.name).write_bytes(f.read_bytes())
+
+            res_cfg = run_cli(
+                script,
+                "configure",
+                "--folders",
+                str(kb_dir),
+                "--out-dir",
+                str(out_dir),
+            )
+            self.assertEqual(res_cfg.returncode, 0, res_cfg.stderr)
+            self.assertTrue((out_dir / "kb-config.json").exists())
+            self.assertTrue((out_dir / "knowledge-index.json").exists())
+
+            res_q1 = run_cli(
+                script,
+                "query",
+                "February 15 target launch guest checkout",
+                "--json",
+                "--out-dir",
+                str(out_dir),
+            )
+            self.assertEqual(res_q1.returncode, 0, res_q1.stderr)
+            data1 = json.loads(res_q1.stdout)
+            self.assertGreater(data1["match_count"], 0)
+            citations1 = [r["citation"] for r in data1["results"]]
+            self.assertTrue(
+                any(c.startswith("[q1-checkout-prd.md — Section:") for c in citations1),
+                f"Expected pinpoint citation from q1-checkout-prd.md, got {citations1}",
+            )
+
+            # Incremental refresh: add a new .md file and query immediately
+            new_note = kb_dir / "2026-12-10-design-sync.md"
+            new_note.write_text(
+                "# Design Sync\n\n## Payment Telemetry\n\nAdded telemetry event checkout_express_tap for Apple Pay.\n",
+                encoding="utf-8",
+            )
+            res_q2 = run_cli(
+                script,
+                "query",
+                "checkout_express_tap telemetry",
+                "--json",
+                "--out-dir",
+                str(out_dir),
+            )
+            self.assertEqual(res_q2.returncode, 0, res_q2.stderr)
+            data2 = json.loads(res_q2.stdout)
+            self.assertEqual(data2["index_refresh_stats"]["added"], 1)
+            citations2 = [r["citation"] for r in data2["results"]]
+            self.assertIn("[2026-12-10-design-sync.md — Section: Payment Telemetry]", citations2)
+
+            # Incremental purge: delete the file and query again
+            new_note.unlink()
+            res_q3 = run_cli(
+                script,
+                "query",
+                "checkout_express_tap telemetry",
+                "--json",
+                "--out-dir",
+                str(out_dir),
+            )
+            self.assertEqual(res_q3.returncode, 0, res_q3.stderr)
+            data3 = json.loads(res_q3.stdout)
+            self.assertEqual(data3["index_refresh_stats"]["removed"], 1)
+            self.assertEqual(data3["match_count"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

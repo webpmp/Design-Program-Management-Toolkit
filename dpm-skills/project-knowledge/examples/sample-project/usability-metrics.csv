@@ -1,0 +1,5 @@
+platform,version,completion_rate_pct,avg_time_on_task_sec,error_rate_pct
+Desktop,Baseline,74.2,142,18.5
+Desktop,Prototype,89.6,86,5.2
+Mobile,Baseline,58.4,195,31.0
+Mobile,Prototype,84.1,104,7.8
