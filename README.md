@@ -43,18 +43,19 @@ Want to see how these skills map to each DesignOps project phase? Browse the ful
 
 ## Frameworks
 
-**[Data-Informed Decision Making Toolkit](frameworks/data-informed-decision-making-toolkit.md)**
+**[Data-Informed Decision Making Frameworks](frameworks/data-informed-decision-making-frameworks.md)**
 
-A practical guide to applying four complementary approaches to Design Program Management:
+A practical guide to applying four complementary frameworks to Design Program Management:
 
 - **BRICE:** Evaluate and prioritize initiatives based on business value, reach, impact, confidence, and effort.
 - **SMART:** Define clear, measurable objectives.
 - **5 Whys:** Diagnose problems and identify root causes.
 - **Measure Results:** Evaluate outcomes, track progress, and identify opportunities for improvement.
 
-The goal is to help Design Program Managers use data to make better decisions, prioritize resources, and demonstrate business impact.
+The goal is to help Design Program Managers use structured frameworks and data to make better decisions, prioritize resources, and demonstrate business impact.
 
-## Contributing
+## Feedback
 
-Built for Design Program Managers, UX Program Managers, DesignOps/CreativeOps leads, and cross-functional PMs. Pull requests and issues with new skills, workflow templates, or bug fixes are welcome.
-Suggestions, improvements, and contributions that make these resources more useful to the Design Program Management community are welcome.
+Built for Design Program Managers, UX Program Managers, DesignOps/CreativeOps leads, and cross-functional program managers.
+
+Feedback is welcome, including bug reports, suggestions, and ideas for improvements. If you encounter an issue or see an opportunity to make these resources more useful, please share your feedback to help improve the resources for the Design Program Management community.
