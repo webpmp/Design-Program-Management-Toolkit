@@ -1,3 +1,5 @@
+![Handoff QA](../../assets/cover-handoff-qa.png)
+
 # `handoff-qa`
 
 Audits UI specifications, Figma handoff notes, and front-end component code for design token compliance, interactive UI states, and WCAG 2.2 AA accessibility before engineering implementation.
