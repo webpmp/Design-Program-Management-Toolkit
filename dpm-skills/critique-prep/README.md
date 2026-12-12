@@ -1,3 +1,5 @@
+![Critique Prep](../../assets/cover-critique-prep.png)
+
 # `critique-prep`
 
 Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda.
