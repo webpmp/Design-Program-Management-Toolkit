@@ -1,3 +1,5 @@
+![Intake Triage](../../assets/cover-intake-triage.png)
+
 # `intake-triage`
 
 Evaluates incoming design requests against quarterly OKRs, team bandwidth, and T-shirt sizing rules, and drafts a prioritization or pushback recommendation.
