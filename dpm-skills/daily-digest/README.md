@@ -1,6 +1,6 @@
 ![Daily Digest](../../assets/cover-daily-digest.png)
 
-# daily-digest
+# `daily-digest`
 
 A **hands-free, strictly read-only** morning briefing automation that runs while you sleep and delivers an executive summary before your workday begins—covering priority emails, today's focus tasks, overdue requests, today's calendar schedule, contextual meeting prep briefs, and 24-hour multi-repository commit activity.
 
