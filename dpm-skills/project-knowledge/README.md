@@ -1,6 +1,6 @@
 ![Project Knowledge](../../assets/cover-project-knowledge.png)
 
-# Project Knowledge Search & Synthesis (`project-knowledge`)
+# `project-knowledge`
 
 Search across your project folders to answer questions from user research reports, meeting notes, scope documents, product requirement documents (PRDs), spreadsheets, and presentation decks—with automatic incremental refresh whenever files are added, updated, or deleted.
 
