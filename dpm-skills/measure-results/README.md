@@ -1,3 +1,5 @@
+![Measure Results](../../assets/cover-measure-results.png)
+
 # `measure-results`
 
 Conducts post-implementation impact analysis (Monitoring & Controlling phase) to validate whether design initiatives and DesignOps process changes achieved their defined SMART targets and resolved root causes.
