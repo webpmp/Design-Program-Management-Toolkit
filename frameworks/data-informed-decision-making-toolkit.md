@@ -1,18 +1,20 @@
-# Data-Informed Decision Making Toolkit
+![DPM Frameworks](../assets/cover-dpm-frameworks.png)
 
-#### An applied toolkit combining established problem-solving, goal-setting, and prioritization frameworks for Design Program Management.
+# Design Program Management Frameworks
 
-Author: Chris Adkins ([webpmp@gmail.com](mailto:webpmp@gmail.com)) Last updated: 12/3/2026
+A collection of established frameworks to support structured problem-solving, strategic planning, prioritization, and decision-making in Design Program Management.
 
-# Purpose of Document
+## Purpose of Document
 
-The purpose of this document is to outline key Design Program Management (DPM) frameworks and provide actionable guidance on how to apply them. By structuring DPM practices through standardized frameworks, program managers can drive cross-functional alignment, streamline operations, and elevate the impact of design within the organization.
+The purpose of this document is to introduce key Design Program Management (DPM) frameworks and provide practical guidance on how to apply them. These frameworks offer structured approaches to addressing common challenges, improving cross-functional alignment, establishing priorities, and strengthening the effectiveness of design operations.
 
-**Inspiration and Acknowledgment**
+By incorporating established frameworks into DPM practices, program managers can bring greater consistency to how teams plan, evaluate, prioritize, and execute their work, ultimately increasing the impact of design within the organization.
 
-This template was inspired in part by *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making* by Nicholas Kelly. The book's ideas about interpreting data and applying structured approaches to problem-solving and decision-making helped inform the development of this toolkit.
+**Inspiration and Acknowledgment** 
 
-This document adapts those concepts for practical use in Design Program Management.
+The frameworks presented in this collection are informed by How to Interpret Data: Using Data to Improve Your Influence and Decision-Making by Nicholas Kelly. The book introduces several frameworks for structured problem-solving, data interpretation, and decision-making that served as the foundation for this collection.
+
+These frameworks have been adapted and refined for the Design Program Management Toolkit, with adjustments to terminology, guidance, and practical applications to better address the needs and challenges of Design Program Management. Each framework is also presented as an individual skill, linked below, with guidance on its purpose and practical application.
 
 ---
 
@@ -22,7 +24,7 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 
 | Framework | DPM Focus & Application | Practical Example |
 | :---- | :---- | :---- |
-| **BRICE** | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
+| [**BRICE**](#brice-framework) | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
 | **SMART** | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
 | **5&nbsp;Whys** | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
 | **Measure&nbsp;Results** | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
