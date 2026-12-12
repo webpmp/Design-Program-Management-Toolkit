@@ -1,41 +1,26 @@
 ![Design Program Management Toolkit](assets/cover-iso.png)
 # Design Program Management Toolkit
 
-A growing collection of templates, frameworks, and practical resources designed to help Design Program Managers improve team operations, make informed decisions, manage projects, and demonstrate the value of design.
+Practical AI agent skills, templates, and frameworks for Design Program Managers. Built to streamline team operations, automate status reporting, and connect design execution to business outcomes.
 
-## Overview
+## What's Inside
 
-Design Program Management involves more than managing projects and timelines. It requires balancing resources, improving processes, aligning cross-functional teams, and connecting design activities to business objectives.
-
-This repository brings together practical tools and resources to support those responsibilities. Additional templates and resources will be added over time.
-
-## How to Use This Repository
-
-Browse the available resources and adapt them to your organization's needs. Templates are intended to be starting points that can be customized to support different team structures, workflows, and business objectives.
-
-## DPM Skills ![DRAFT](https://img.shields.io/badge/DRAFT-yellow)
-
-**[DPM Skills](dpm-skills/README.md)**
-
-Portable, [Agent Skills](https://agentskills.io/)-compatible workflows for Design Program Managers and DesignOps teams.
-
-## Install (No Terminal Required)
-
-You do not need to use the command line to install or run these skills:
-
-1. **Download:** Click the green **Code** button at the top of this page, select **Download ZIP**, and unzip the folder.
-2. **Double-Click to Install:**
-   * **Mac:** Double-click **`Install-DPM-Skills.command`** *(if macOS warns about an unverified developer on first launch, right-click the file and choose **Open**)*.
-   * **Windows:** Double-click **`Install-DPM-Skills.bat`**.
-3. **Just Ask in Chat:** Open Claude, Gemini, Cursor, or Codex and ask in plain English. Your AI assistant handles setup, file parsing, and scheduling behind the scenes.
+* **No Terminal AI Skills (`dpm-skills/`):** Automated workflows spanning the full project lifecycle, from intake triage and Gantt roadmaps to WCAG accessibility audits, document research synthesis, and daily morning briefings.
+* **Frameworks & Templates:** Customizable starting points for design process flows, program reviews, and team alignment.
 
 ---
 
-## DPM Skills Cheat Sheet
+## Install (No Terminal Required)
 
-Once installed, drag and drop a file or folder into your AI chat—or simply paste one of these plain-English prompts:
+1. **Download:** Click the green **Code** button at the top of this page, choose **Download ZIP**, and unzip the folder.
+2. **Install:**
+   * **Mac:** Double click **`Install-DPM-Skills.command`** *(if macOS warns about an unverified developer, right click the file and select **Open**)*.
+   * **Windows:** Double click **`Install-DPM-Skills.bat`**.
+3. **Run in Chat:** Open Claude, Gemini, Cursor, or Codex. Your AI handles setup, file parsing, and scheduling behind the scenes.
 
-Just type your question naturally in chat (or prefix it with `/skill-name` if your AI tool supports slash commands).
+## Just Ask in Chat
+
+Type a question in plain English, drag and drop a file or folder into your chat, or prefix your prompt with `/skill-name` if your client supports slash commands:
 
 | Skill | What It Does | Just Say This in Chat |
 | :--- | :--- | :--- |
@@ -50,7 +35,7 @@ Just type your question naturally in chat (or prefix it with `/skill-name` if yo
 | **`intake-triage`** | Triages incoming design requests, checks completeness, and recommends sizing/routing | *"Triage this incoming design request [paste request] and tell me what information is missing before kickoff."* |
 | **`measure-results`** | Evaluates post-launch UX and business metrics against initial program goals | *"Compare our post-launch checkout metrics [drag CSV here] against our Q1 PRD targets."* |
 | **`program-status-rollup`** | Rolls up multi-workstream health (RAG status), risks, and executive highlights | *"Roll up this week's workstream updates [drag file or paste notes] into an executive status summary."* |
-| **`project-knowledge`** | Searches PRDs, research decks (`.pptx`), Word docs, PDFs, and spreadsheets with pinpoint slide/page citations | *"Search my Q1 Checkout project folder [drag folder here] for mobile usability findings and flag any conflicts with the PRD."* |
+| **`project-knowledge`** | Searches PRDs, research decks, Word docs, PDFs, and spreadsheets with pinpoint slide/page citations | *"Search my Q1 Checkout project folder [drag folder here] for mobile usability findings and flag any conflicts with the PRD."* |
 | **`retro-board`** | Synthesizes team retrospective feedback into themes, root causes, and concrete action owners | *"Organize these raw retro notes [paste notes] into themes with concrete action items and owners."* |
 | **`smart-framework`** | Turns vague design goals into Specific, Measurable, Achievable, Relevant, and Time-bound objectives | *"Turn this Q2 design goal [paste goal] into a SMART objective with measurable key results."* |
 
@@ -69,25 +54,7 @@ A practical guide to applying four complementary approaches to Design Program Ma
 
 The goal is to help Design Program Managers use data to make better decisions, prioritize resources, and demonstrate business impact.
 
-## Templates
+## Contributing
 
-Reusable templates for common Design Program Management activities, including project reviews, operational planning, and team collaboration.
-
-Additional templates will be added as the toolkit evolves.
-
-## Who Is This For?
-
-This repository is intended for:
-
-- Design Program Managers
-- UX Program Managers
-- Design Operations Managers
-- Creative Operations Managers
-- Design leaders and team leads
-- Program Managers working with cross-functional design teams
-
-## Contributing and Future Updates
-
-This is an evolving collection of resources. New templates, frameworks, and practical tools will be added over time.
-
+Built for Design Program Managers, UX Program Managers, DesignOps/CreativeOps leads, and cross-functional PMs. Pull requests and issues with new skills, workflow templates, or bug fixes are welcome.
 Suggestions, improvements, and contributions that make these resources more useful to the Design Program Management community are welcome.
