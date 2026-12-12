@@ -25,9 +25,9 @@ Design Program Managers can utilize the template below to select, evaluate, and 
 | Framework | DPM Focus & Application | Practical Example |
 | :---- | :---- | :---- |
 | [**BRICE**](#brice-framework) | Evaluate and score competing design initiatives based on Business Importance, Reach, Impact, Confidence, and Effort. | Scoring roadmap requests during quarterly planning to allocate design resources effectively. |
-| **SMART** | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
-| **5&nbsp;Whys** | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
-| **Measure&nbsp;Results** | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
+| [**SMART**](#smart-framework) | Establish specific, measurable, achievable, relevant, and time-bound program goals. | Defining clear objectives and KPIs for design system adoption across product teams. |
+| [**5&nbsp;Whys**](#5-whys) | Identify root causes of operational issues or delivery delays by iteratively asking "Why?". | Running retrospectives after missed launch deadlines to uncover underlying workflow gaps. |
+| [**Measure&nbsp;Results**](#measure-results) | Track operational performance and design outcomes against SMART targets to confirm impact. | Monitoring design velocity, quality metrics, and team health post-implementation. |
 
 ## BRICE Framework
 
