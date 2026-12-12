@@ -1,3 +1,5 @@
+![DPM Data Bridge](../../assets/cover-smart-framework.png)
+
 # `smart-framework`
 
 Transforms rough program ideas, quarterly initiatives, or 5 Whys countermeasures into structured, measurable SMART objectives (**S**pecific, **M**easurable, **A**chievable, **R**elevant, **T**ime-bound) complete with Baseline, Desired Outcome, and Success Measurement KPIs.
