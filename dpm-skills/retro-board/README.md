@@ -1,3 +1,5 @@
+![Retro Board](../../assets/cover-retro-board.png)
+
 # retro-board
 
 An [Agent Skills](https://agentskills.io)-compatible workflow for Design Program Managers (DPMs) that creates platform-native retrospective boards, links prior sprint retros, tracks attendees, and synthesizes completed feedback into ready-to-post follow-ups for **Email, Slack, Microsoft Teams, or Confluence**.
