@@ -4,6 +4,17 @@ Search across your project folders to answer questions from user research report
 
 ---
 
+## How to Use (Just Ask in Chat — No Terminal Required)
+
+You don't need to run any commands. Simply drag and drop your project folder into your AI chat (or paste the folder path) and ask in plain English:
+
+* *"Search my Q1 Checkout project folder [drag folder here] for mobile usability findings and flag any conflicts with the PRD."*
+* *"What did we decide about the navigation redesign in last week's meeting notes? Cite the exact page or slide."*
+* *"Summarize all open risks and scope changes across these project docs [drag folder here]."*
+* *"Check if any new files were added to my Design System folder since yesterday and update my summary."*
+
+---
+
 ## Key Capabilities
 
 * **Zero External Python Dependencies:** Parses PowerPoint (`.pptx`), Word (`.docx`), Excel (`.xlsx`), PDF (`.pdf`), Markdown (`.md`), CSV (`.csv`), JSON (`.json`), and plain text (`.txt`) using only Python's standard library.
@@ -27,7 +38,8 @@ Search across your project folders to answer questions from user research report
 
 ---
 
-## Quick Start
+<details>
+<summary>Under the Hood: CLI Reference (For Agents & Developers)</summary>
 
 ```bash
 # 1. Register one or more project folders (local or cloud-synced)
@@ -42,3 +54,5 @@ python3 scripts/project_kb.py query "What were the top checkout usability findin
 # 3. Inspect all indexed files, artifact classifications, and chunk counts
 python3 scripts/project_kb.py status --out-dir ./outputs
 ```
+
+</details>

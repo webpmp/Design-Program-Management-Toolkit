@@ -47,6 +47,7 @@ Audit either a **Figma file/frame URL** or a **live Web URL** against **WCAG 2.2
    - **WARNINGS (Recommended Improvements — Not Required for WCAG `[Level]`):** Non-blocking improvements such as body text `< 16px`, narrow/decorative font families, skipped heading levels, generic link text, or colors passing `AA` (`>= 4.5:1`) that fall short of `AAA` (`7.0:1`).
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Strict Alert vs. Warning Separation:** Never classify a non-mandatory recommendation (such as `14px` body copy when contrast passes, or `5.2:1` contrast under `AA`) as an **ALERT**, and never downgrade a mandatory WCAG failure (such as missing `alt` text or `< 4.5:1` contrast under `AA`) to a **WARNING**.
 - **Never Store Secrets in Repo Files:** Instruct users to set `export FIGMA_ACCESS_TOKEN="..."` in their shell environment—never write tokens into `SKILL.md` or `./outputs/`.

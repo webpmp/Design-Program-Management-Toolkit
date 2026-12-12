@@ -56,6 +56,7 @@ Help Design Program Managers and cross-functional teams translate ambiguous aspi
    - **Stakeholder Alignment Summary:** Ask which channel(s) the DPM wants to share the finalized SMART goal in (**Confluence**, **Slack**, or **Email**), populate the matching template from `assets/`, save it via `scripts/generate_smart_plan.py save-summary`, and display it inside a fenced copy/paste block.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **No Unquantified "Weasel Words":** Never leave terms like *"improve"*, *"faster"*, *"streamline"*, or *"better"* in the **Measurable** or **Desired Outcome** fields without pairing them with a concrete number, percentage, or SLA.
 - **Never Fabricate Baselines:** If the user does not know their starting baseline metric, explicitly insert `[TBD — Measure Baseline Before Kick-Off]` and include baseline capture as Milestone 1.

@@ -50,6 +50,7 @@ Eliminate manual CSV and JSON formatting across the DPM Skills suite by pulling 
    Confirm the saved file path in `./bridge-outputs/` and pass it directly into the downstream skill.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **MCP Before Manual Export:** Always check if an active MCP server can read the user's cloud sheet or ticket board directly before asking them to download a file.
 - **Zero External Python Dependencies:** Rely strictly on `scripts/dpm_ingest.py` (Python stdlib `zipfile` + `xml.etree.ElementTree` for `.xlsx`) so it runs without `pip install`.

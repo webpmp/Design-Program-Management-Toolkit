@@ -60,6 +60,7 @@ When triggered by the OS morning schedule (or invoked directly):
    - Archive the full Markdown report to `./outputs/daily-digest-<YYYY-MM-DD>.md` and dispatch it to the configured delivery channel.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Zero Manual User Effort:** Never ask the user to manually export spreadsheets, download `.ics` files, or paste emails/tasks. Rely exclusively on live MCP servers or authenticated client connectors.
 - **Strict Read-Only Source Access:** Never send emails, mark messages read, modify tasks, push commits, or edit calendar events when gathering digest data.

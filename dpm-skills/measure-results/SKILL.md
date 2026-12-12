@@ -50,6 +50,7 @@ Close the continuous-improvement loop in the Monitoring and Controlling phase by
      and display it inside a fenced copy/paste block in chat.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Distinguish `% Change` vs. `Percentage Points (pp)`:** Always report both relative reduction (e.g., *"cut delayed projects in half / -50%"*) and absolute percentage-point shifts (e.g., *"+15 percentage points"*) accurately without conflating the two.
 - **Account for Confounding Factors:** Note any external changes (e.g., team headcount shifts, holiday freezes, scope reductions) alongside telemetry so leadership gets an honest, credible readout.

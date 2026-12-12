@@ -44,6 +44,7 @@ Protect design team focus and prevent unvetted scope creep by evaluating incomin
    - **Decline / Defer:** Off-roadmap "quick favor" with low strategic impact or unrealistic deadline.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Protect Maker Time:** Flag requests with turnaround times shorter than the minimum lead time defined in `references/tshirt-sizing-matrix.md` as **Rush Risks** requiring explicit trade-offs (i.e., what gets deprioritized).
 - **Constructive Pushback:** Frame declines and deferrals around trade-offs, OKR priorities, and capacity numbers rather than subjective preference.

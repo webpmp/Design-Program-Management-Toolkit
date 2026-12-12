@@ -46,6 +46,7 @@ Evaluate design artifacts prior to scheduled critique sessions to ensure reviewe
    * Draft 2–3 sharp, non-leading feedback questions tailored to the milestone (preventing bikeshedding on colors during a wireframe review).
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 * **No UI Redesigning:** Do not critique the visual aesthetics or propose UI solutions yourself. Focus strictly on *whether the artifact is ready for human critique*.
 * **Respect Time-Boxing:** Keep total agenda allocation within 30 or 45 minutes unless the user specifies a longer session.

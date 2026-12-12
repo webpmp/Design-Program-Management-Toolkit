@@ -4,6 +4,17 @@ A **hands-free, strictly read-only** morning briefing automation that runs while
 
 ---
 
+## How to Use (Just Ask in Chat — No Terminal Required)
+
+You don't need to run any terminal commands. Just ask your AI assistant in plain English:
+
+* *"Set up my morning digest with Gmail, Linear, Google Calendar, and my GitHub repos delivered to Teams at 7:30 AM on weekdays."*
+* *"Run a test of my daily morning digest right now and show me what it looks like."*
+* *"Add `acme/mobile-app` to my tracked GitHub repos and prioritize emails from `vp-design@company.com`."*
+* *"Pause my automated morning digest schedule until next Monday."*
+
+---
+
 ## Requirements: Live Read-Only MCP Servers (Zero Manual Exports)
 
 To save time without requiring daily manual work, `daily-digest` requires **live read-only access** to your Email, Task Manager, Calendar, and (optionally) Code Repositories via **MCP servers** (or authenticated native app connectors built into your AI client). You configure your connections once; after that, your OS scheduler wakes your agent every morning and delivers your briefing automatically.
@@ -78,7 +89,8 @@ Choose where your briefing is pushed automatically each morning (`--delivery`). 
 | Cisco Webex | `--delivery webex` | `WEBEX_DIGEST_WEBHOOK` | Posts Markdown card via Webex Incoming Webhook |
 | Telegram | `--delivery telegram` | `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID` | Sends direct message via Telegram Bot API |
 
-## 5. One-Time Setup & Automated Morning Schedule
+<details>
+<summary>Under the Hood: CLI Reference (For Agents & Developers)</summary>
 
 ```bash
 # 1. Save your live read-only source platforms, tracked repos, and delivery channel
@@ -103,3 +115,5 @@ python3 scripts/build_digest.py render --input examples/sample-morning-data.json
 # 4. Remove the background schedule at any time
 python3 scripts/build_digest.py disable-schedule
 ```
+
+</details>

@@ -56,6 +56,7 @@ Bring objectivity and transparency to roadmap planning and backlog refinement by
    and display the result in a fenced copy/paste block in chat.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Enforce Confidence Penalties:** Never assign `100%` (`1.0`) confidence to an initiative that lacks user research, quantitative telemetry, or historical data. Cap intuition-only estimates at `50%` (`0.50`).
 - **Include Cross-Functional Effort:** Ensure **Effort** accounts for Design, Design Systems, Research, and Engineering review/build time—not design hours alone.

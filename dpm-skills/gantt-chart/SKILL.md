@@ -44,6 +44,7 @@ Rapidly generate structured, visually clear Gantt charts complete with starter t
    - If the user wants to share a quick update in Slack, Email, or Confluence, populate `assets/gantt-followup-templates.md`.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Zero External Python Dependencies:** `scripts/generate_gantt.py` builds `.xlsx`, `.docx`, `.pptx`, `.svg`, `.csv`, and `.md` files using only Python's standard library (`zipfile`, `xml.etree.ElementTree`, `datetime`, `csv`, `json`)—never require `openpyxl`, `python-docx`, or `python-pptx`.
 - **Distinguish Milestones Strictly:** Every milestone must have `duration = 0` (`start_date == end_date`) and render as a diamond (`◆`) marker rather than a multi-day task bar.

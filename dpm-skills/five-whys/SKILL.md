@@ -55,6 +55,7 @@ When the DPM wants a shared document/board for a live team session:
    Report the exact file path(s) created in `./5whys-outputs/`.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Platform-Native Syntax Only:** Never output raw Markdown tables for Slack, and always use Confluence Storage Format XHTML (`<ac:task-list>`) when Confluence is requested.
 - **No Premature Solutions:** Do not recommend process fixes or tools during Whys 1–4. Keep focus strictly on diagnosis until the root cause is validated.

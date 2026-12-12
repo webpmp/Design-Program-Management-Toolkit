@@ -72,6 +72,7 @@ When the user provides a completed retro board (pasted text, CSV/JSON file, or c
    - Save the generated follow-up file(s) to `./retro-outputs/<project>-retro-<date>-followup-<channel>.<md|xml|txt>` using `python3 scripts/generate_retro.py save-summary ...` AND display the formatted output in a fenced copy/paste block in chat, explicitly telling the user where the saved file is located.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Platform-Native Syntax Only:** Never output raw Markdown tables for Slack (use Slack `mrkdwn` bullets and `<url|label>` links), and always provide Confluence Storage Format XHTML (`<ac:task-list>`) when Confluence is selected.
 - **One Suggestion Per Cell:** Keep participant cells atomic so cards/rows can be clustered cleanly.

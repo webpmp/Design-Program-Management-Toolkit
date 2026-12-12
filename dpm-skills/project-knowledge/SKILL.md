@@ -45,6 +45,7 @@ Search, cross-reference, and synthesize answers from project folders containing 
    - If the folders contain no relevant evidence, state clearly what is missing rather than guessing.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Strict Read-Only Access:** Never modify, rename, move, or delete any user files inside indexed project folders. Write index state strictly inside `./outputs/`.
 - **Zero External Python Dependencies:** `scripts/project_kb.py` uses only Python standard library modules (`zipfile`, `xml.etree.ElementTree`, `zlib`, `re`, `math`, `json`, `csv`, `pathlib`).

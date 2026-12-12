@@ -40,6 +40,7 @@ Transform noisy cross-functional task lists and team updates into a crisp, decis
    - Upcoming design-to-engineering handoffs for the next 7–14 days.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **Lead with Risks, Not Activity:** Executives do not need a list of every Figma frame updated. Highlight milestone outcomes, schedule variances, and decisions needed.
 - **No Unexplained Red/Amber:** Every **AMBER** or **RED** status must include a concrete path-to-green mitigation plan and owner.

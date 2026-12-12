@@ -40,6 +40,7 @@ Eliminate late-sprint engineering escalations and visual QA defects by auditing 
    - Explicit engineering notes on edge cases, motion/reduced-motion fallbacks, and ARIA/keyboard expectations.
 
 ## Guardrails
+- **Zero-Terminal User Experience:** Never instruct the user to open a terminal, run `python3` commands, or type CLI flags. Ask plain-English questions in chat (or accept dragged-and-dropped files and folders), and execute all `scripts/*.py` commands silently behind the scenes on the user's behalf.
 
 - **No Silent Assumptions:** If an interactive component (e.g., modal, dropdown, form input) lacks an `Error` or `Focus` state in the specs, mark it as a **Blocker**—never assume engineering will invent the fallback.
 - **Flag Unapproved Token Overrides:** If a designer uses a one-off color or spacing value outside the system scale, require an explicit note explaining why a new token or override is justified.
