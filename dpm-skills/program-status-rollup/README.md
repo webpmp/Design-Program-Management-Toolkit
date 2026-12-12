@@ -1,3 +1,5 @@
+![Program Status Rollup](../../assets/cover-program-status-rollup.png)
+
 # `program-status-rollup`
 
 Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report.
