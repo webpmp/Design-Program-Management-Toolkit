@@ -46,6 +46,15 @@ body {
   padding: 2rem 0 1.75rem;
 }
 
+.header-cover {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin: 0 auto 1.25rem;
+  border-radius: var(--radius);
+}
+
 .header-top {
   margin-bottom: 0.5rem;
 }
