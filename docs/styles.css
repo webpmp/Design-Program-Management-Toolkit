@@ -251,9 +251,46 @@ main.container {
 }
 
 .skill-description {
-  margin: 0;
+  margin: 0.35rem 0 0;
   font-size: 0.9rem;
+  line-height: 1.55;
   color: var(--text-muted);
+}
+
+.skill-overview {
+  margin: 0;
+}
+
+.skill-section {
+  margin-top: 0.75rem;
+}
+
+.skill-section-title {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+
+.skill-section-text {
+  margin: 0;
+}
+
+.skill-bullets {
+  margin: 0.25rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.skill-bullets li + li {
+  margin-top: 0.25rem;
+}
+
+.skill-when-to-use {
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
 }
 
 .site-footer {

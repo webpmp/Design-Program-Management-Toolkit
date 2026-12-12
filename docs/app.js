@@ -100,6 +100,114 @@
       .join(" ");
   }
 
+  function splitSentences(text) {
+    const sentences = [];
+    let current = "";
+    let depth = 0;
+
+    for (let i = 0; i < text.length; i += 1) {
+      const ch = text[i];
+      if (ch === "(") depth += 1;
+      if (ch === ")" && depth > 0) depth -= 1;
+      current += ch;
+
+      if (depth === 0 && (ch === "." || ch === "!" || ch === "?")) {
+        const next = text[i + 1];
+        const isPathDot = next === "/";
+        const isEnd = i === text.length - 1 || next === " ";
+        if (!isPathDot && isEnd) {
+          const trimmed = current.trim();
+          if (trimmed) sentences.push(trimmed);
+          current = "";
+        }
+      }
+    }
+
+    const tail = current.trim();
+    if (tail) sentences.push(tail);
+    return sentences;
+  }
+
+  function splitTopLevelList(text) {
+    const items = [];
+    let current = "";
+    let depth = 0;
+
+    for (let i = 0; i < text.length; i += 1) {
+      const ch = text[i];
+      if (ch === "(") depth += 1;
+      if (ch === ")" && depth > 0) depth -= 1;
+
+      if (depth === 0 && ch === ",") {
+        const trimmed = current.trim().replace(/^and\s+/i, "");
+        if (trimmed) items.push(trimmed);
+        current = "";
+      } else {
+        current += ch;
+      }
+    }
+
+    const tail = current.trim().replace(/^and\s+/i, "").replace(/\.$/, "");
+    if (tail) items.push(tail);
+    return items;
+  }
+
+  function parseDescriptionSections(description) {
+    const clean = (description || "").replace(/\s+/g, " ").trim();
+    const sentences = splitSentences(clean);
+
+    if (sentences.length <= 1) {
+      return { isSimple: true, overview: clean, details: [], detailsTitle: "What it does", outputs: "", whenToUse: "" };
+    }
+
+    let whenToUse = "";
+    const remaining = [];
+    for (const sentence of sentences) {
+      if (!whenToUse && /^use when(?:ever)?\b/i.test(sentence)) {
+        whenToUse = sentence;
+      } else {
+        remaining.push(sentence);
+      }
+    }
+
+    const overview = remaining.shift() || "";
+    let outputs = "";
+    const detailSentences = [];
+
+    for (const sentence of remaining) {
+      if (!outputs && /^(outputs?|produces?|saves?)\b/i.test(sentence)) {
+        outputs = sentence;
+      } else {
+        detailSentences.push(sentence);
+      }
+    }
+
+    const details = [];
+    for (const sentence of detailSentences) {
+      const listItems = splitTopLevelList(sentence);
+      if (listItems.length >= 3) {
+        for (const item of listItems) {
+          details.push(item.charAt(0).toUpperCase() + item.slice(1));
+        }
+      } else {
+        details.push(sentence);
+      }
+    }
+
+    if (details.length === 0 && !outputs && !whenToUse) {
+      return { isSimple: true, overview: clean, details: [], detailsTitle: "What it does", outputs: "", whenToUse: "" };
+    }
+
+    return {
+      isSimple: false,
+      overview,
+      details,
+      detailsTitle: "What it does",
+      outputs,
+      whenToUse
+    };
+  }
+
   async function fetchSkillMetadata(slug) {
     const url = `${RAW_BASE_URL}${SKILLS_PREFIX}${slug}/SKILL.md`;
     try {
@@ -170,18 +278,90 @@
       const nameEl = document.createElement("span");
       nameEl.className = "skill-name";
       nameEl.textContent = skill.name;
-
-      const slugEl = document.createElement("span");
-      slugEl.className = "skill-slug";
-      slugEl.textContent = skill.slug;
-
-      const descEl = document.createElement("p");
-      descEl.className = "skill-description";
-      descEl.textContent = skill.description;
-
       info.appendChild(nameEl);
-      info.appendChild(slugEl);
-      info.appendChild(descEl);
+
+      if (skill.slug && skill.slug !== skill.name) {
+        const slugEl = document.createElement("span");
+        slugEl.className = "skill-slug";
+        slugEl.textContent = skill.slug;
+        info.appendChild(slugEl);
+      }
+
+      const sections = parseDescriptionSections(skill.description);
+      const bodyEl = document.createElement("div");
+      bodyEl.className = "skill-description";
+
+      if (sections.isSimple) {
+        const p = document.createElement("p");
+        p.className = "skill-overview";
+        p.textContent = sections.overview;
+        bodyEl.appendChild(p);
+      } else {
+        if (sections.overview) {
+          const p = document.createElement("p");
+          p.className = "skill-overview";
+          p.textContent = sections.overview;
+          bodyEl.appendChild(p);
+        }
+
+        if (sections.details.length > 0) {
+          const section = document.createElement("div");
+          section.className = "skill-section";
+          const heading = document.createElement("span");
+          heading.className = "skill-section-title";
+          heading.textContent = sections.detailsTitle;
+          section.appendChild(heading);
+
+          if (sections.details.length === 1) {
+            const p = document.createElement("p");
+            p.className = "skill-section-text";
+            p.textContent = sections.details[0];
+            section.appendChild(p);
+          } else {
+            const ul = document.createElement("ul");
+            ul.className = "skill-bullets";
+            for (const item of sections.details) {
+              const li = document.createElement("li");
+              li.textContent = item;
+              ul.appendChild(li);
+            }
+            section.appendChild(ul);
+          }
+          bodyEl.appendChild(section);
+        }
+
+        if (sections.outputs) {
+          const section = document.createElement("div");
+          section.className = "skill-section";
+          const heading = document.createElement("span");
+          heading.className = "skill-section-title";
+          heading.textContent = "Outputs";
+          section.appendChild(heading);
+
+          const p = document.createElement("p");
+          p.className = "skill-section-text";
+          p.textContent = sections.outputs;
+          section.appendChild(p);
+          bodyEl.appendChild(section);
+        }
+
+        if (sections.whenToUse) {
+          const section = document.createElement("div");
+          section.className = "skill-section skill-when-to-use";
+          const heading = document.createElement("span");
+          heading.className = "skill-section-title";
+          heading.textContent = "When to use";
+          section.appendChild(heading);
+
+          const p = document.createElement("p");
+          p.className = "skill-section-text";
+          p.textContent = sections.whenToUse;
+          section.appendChild(p);
+          bodyEl.appendChild(section);
+        }
+      }
+
+      info.appendChild(bodyEl);
 
       label.appendChild(checkbox);
       label.appendChild(info);
