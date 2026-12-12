@@ -2,6 +2,8 @@
 
 A collection of portable, [Agent Skills](https://agentskills.io)-compatible workflows for Design Program Managers and DesignOps teams. Compatible with Claude Code, Cursor, Gemini CLI, VS Code, and other Agent Skills clients.
 
+Looking for copy-paste chat prompts? See the [A–Z "Just Ask in Chat" Cheat Sheet](../README.md#just-ask-in-chat-cheat-sheet).
+
 ## Available Skills
 
 | Skill | Phase | Description |
