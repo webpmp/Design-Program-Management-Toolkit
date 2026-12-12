@@ -12,6 +12,10 @@ A collection of AI-powered skills that automate and support common Design Progra
 
 **[Explore DPM Skills and Installation Guide](dpm-skills/README.md)**
 
+#### Build Your Own DPM Skills Collection
+
+Choose the individual skills you need and download them together in a customized ZIP package: **[Open DPM Skills Selector](https://webpmp.github.io/Design-Program-Management-Toolkit/)**
+
 #### Just Ask in Chat
 
 Once installed, type a question in plain English, drag and drop a file or folder into your chat, or prefix your prompt with `/skill-name` if your client supports slash commands:

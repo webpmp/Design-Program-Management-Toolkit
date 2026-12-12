@@ -6,6 +6,12 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 
 ---
 
+## Build Your Own DPM Skills Collection
+
+Choose the individual skills you need and download them together in a customized ZIP package: **[Open DPM Skills Selector](https://webpmp.github.io/Design-Program-Management-Toolkit/)**
+
+---
+
 ## Installation (No Terminal Required)
 
 ### 1. Download the Repository
