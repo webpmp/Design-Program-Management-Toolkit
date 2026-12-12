@@ -1,3 +1,5 @@
+![BRICE Framework](../../assets/cover-brice-framework.png)
+
 # `brice-framework`
 
 Evaluates, scores, and ranks competing design projects, DesignOps initiatives, or feature requests using the quantitative BRICE framework (Business Importance, Reach, Impact, Confidence, Effort).
