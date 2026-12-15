@@ -12,9 +12,26 @@ A collection of AI-powered skills that automate and support common Design Progra
 
 **[Explore DPM Skills and Installation Guide](dpm-skills/README.md)**
 
-#### Build Your Own DPM Skills Collection
+---
 
-Choose the individual skills you need and download them together in a customized ZIP package: **[Open DPM Skills Selector](https://webpmp.github.io/Design-Program-Management-Toolkit/)**
+<div align="center" style="padding: 28px 20px; border: 1px solid #58a6ff; border-radius: 10px;">
+
+<h2>Build Your Own DPM Skills Collection</h2>
+
+<p><strong>Choose the skills you need. Create a toolkit that's yours.</strong></p>
+
+<p>Select individual skills and download them together in one customized ZIP package.</p>
+<h3>
+<a href="https://webpmp.github.io/Design-Program-Management-Toolkit/">
+OPEN THE DPM SKILLS SELECTOR
+</a>
+</h3>
+
+</div>
+
+<hr/>
+
+---
 
 #### Just Ask in Chat
 
