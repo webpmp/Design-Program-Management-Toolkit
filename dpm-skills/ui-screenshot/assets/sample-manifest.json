@@ -1,0 +1,18 @@
+{
+  "screens": [
+    {
+      "id": "dashboard-landscape",
+      "filename": "dashboard-landscape.png",
+      "orientation": "landscape",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "id": "dashboard-portrait",
+      "filename": "dashboard-portrait.png",
+      "orientation": "portrait",
+      "width": 1200,
+      "height": 1600
+    }
+  ]
+}

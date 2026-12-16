@@ -1,0 +1,14 @@
+name: Validate ui-screenshot
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: ui-screenshot
+      test: test_ui_screenshot_auditor
