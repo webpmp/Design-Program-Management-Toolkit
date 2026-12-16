@@ -119,7 +119,7 @@ Once installed, type a question in plain English, drag and drop a file or folder
     <tr>
       <td><a href="dpm-skills/ui-screenshot/README.md"><code>ui-screenshot</code></a></td>
       <td>Automates landscape/portrait browser screenshots with content-aware readiness and visual QA</td>
-      <td><em>"Set up an automated Playwright screenshot suite for our app with --screen and --orientation flags, then visually QA the captures."</em></td>
+      <td><em>"Capture landscape and portrait screenshots of the dashboard and settings modal, then check them for visual issues."</em></td>
     </tr>
   </tbody>
 </table>
