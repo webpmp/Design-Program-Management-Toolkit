@@ -117,7 +117,7 @@ Looking for copy-paste prompts for every skill? See the [A–Z "Just Ask in Chat
     <tr>
       <td><a href="./ui-screenshot/README.md"><code>ui-screenshot</code></a></td>
       <td>Execution</td>
-      <td>Builds, runs, and visually verifies automated browser screenshot suites for any web application, supporting selective screen capture, <code>landscape</code> and <code>portrait</code> orientations, content-aware readiness predicates, atomic PNG writes, and visual QA inspection.</td>
+      <td>Automatically captures screenshots of websites and web applications, waits until pages have finished loading, and checks that the screenshots look correct. Supports capturing individual pages or entire applications in landscape or portrait format.</td>
     </tr>
     <tr>
       <td><a href="./program-status-rollup/README.md"><code>program-status-rollup</code></a></td>

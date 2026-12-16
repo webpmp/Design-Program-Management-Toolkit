@@ -2,7 +2,7 @@
 
 # `ui-screenshot`
 
-Build, run, and visually verify automated browser screenshot suites for any web application—supporting selective screen capture, `landscape` and `portrait` orientations, content-aware readiness predicates, atomic PNG writes, and visual QA inspection.
+Automatically captures screenshots of websites and web applications, waits until pages have finished loading, and checks that the screenshots look correct. Supports capturing individual pages or entire applications in landscape or portrait format.
 
 ## When to Use
 
