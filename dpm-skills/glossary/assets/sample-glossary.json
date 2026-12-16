@@ -1,0 +1,17 @@
+{
+  "title": "DesignOps Program Glossary",
+  "terms": [
+    {
+      "term": "Design Token",
+      "definition": "A named, platform-agnostic variable storing a visual design decision such as color, spacing, or typography. Teams use tokens to keep Figma libraries and production code synchronized."
+    },
+    {
+      "term": "RAG (Red/Amber/Green)",
+      "definition": "A traffic-light status indicator used in weekly program rollups to communicate schedule, scope, or quality health. Red signals a blocker requiring escalation, Amber signals manageable risk, and Green signals on-track delivery."
+    },
+    {
+      "term": "Design Program Manager (DPM)",
+      "definition": "A program lead who orchestrates design operations, cross-functional rituals, resourcing, and delivery timelines across product, design, and engineering."
+    }
+  ]
+}

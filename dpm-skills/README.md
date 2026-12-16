@@ -100,6 +100,11 @@ Looking for copy-paste prompts for every skill? See the [A–Z "Just Ask in Chat
       <td>Zero-dependency project document search and synthesis skill that indexes and queries local or cloud-synced project folders (<code>.pptx</code>, <code>.docx</code>, <code>.xlsx</code>, <code>.pdf</code>, <code>.md</code>, <code>.csv</code>, <code>.json</code>) with automatic incremental refresh, BM25 ranking, pinpoint citations, and conflict detection.</td>
     </tr>
     <tr>
+      <td><a href="./glossary/README.md"><code>glossary</code></a></td>
+      <td>Execution</td>
+      <td>Creates, harvests, incrementally updates, and publishes clean, a16z-style project glossaries across Markdown (<code>GLOSSARY.md</code>), JSON (<code>glossary.json</code>), and Plain Text (<code>glossary.txt</code>) with deterministic entry deep-linking.</td>
+    </tr>
+    <tr>
       <td><a href="./critique-prep/README.md"><code>critique-prep</code></a></td>
       <td>Execution</td>
       <td>Audits design briefs, PRDs, and Figma notes against milestone standards before a design critique and generates a time-boxed review agenda.</td>
@@ -175,3 +180,4 @@ Every skill is validated independently in CI on every push and pull request to `
 | `daily-digest` | `validate_skill_specs.py` | `build_digest.py` | [![Validate daily-digest](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-daily-digest.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-daily-digest.yml) |
 | `retro-board` | `validate_skill_specs.py` | `generate_retro.py` | [![Validate retro-board](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-retro-board.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-retro-board.yml) |
 | `ui-screenshot` | `validate_skill_specs.py` | `audit_screenshots.py` | [![Validate ui-screenshot](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-ui-screenshot.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-ui-screenshot.yml) |
+| `glossary` | `validate_skill_specs.py` | `build_glossary.py` | [![Validate glossary](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-glossary.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-glossary.yml) |
