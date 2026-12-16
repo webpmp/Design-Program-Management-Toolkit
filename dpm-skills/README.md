@@ -117,7 +117,7 @@ Looking for copy-paste prompts for every skill? See the [A–Z "Just Ask in Chat
     <tr>
       <td><a href="./ui-screenshot/README.md"><code>ui-screenshot</code></a></td>
       <td>Execution</td>
-      <td>Automatically captures screenshots of websites and web applications, waits until pages have finished loading, and checks that the screenshots look correct. Supports capturing individual pages or entire applications in <code>landscape</code> or <code>portrait</code> format.</td>
+      <td>Automatically captures screenshots of websites and web applications, waits until pages have finished loading, and checks that the screenshots look correct. Supports capturing individual pages or entire applications in <code>landscape</code>, <code>portrait</code>, or <code>both</code> formats.</td>
     </tr>
     <tr>
       <td><a href="./program-status-rollup/README.md"><code>program-status-rollup</code></a></td>
