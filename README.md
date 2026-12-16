@@ -116,6 +116,11 @@ Once installed, type a question in plain English, drag and drop a file or folder
       <td>Transforms rough program ideas into structured, measurable SMART objectives with baselines and KPIs</td>
       <td><em>"Turn these rough Q2 DesignOps goals [paste notes] into measurable SMART objectives with baselines and KPIs."</em></td>
     </tr>
+    <tr>
+      <td><a href="dpm-skills/ui-screenshot/README.md"><code>ui-screenshot</code></a></td>
+      <td>Automates landscape/portrait browser screenshots with content-aware readiness and visual QA</td>
+      <td><em>"Set up an automated Playwright screenshot suite for our app with --screen and --orientation flags, then visually QA the captures."</em></td>
+    </tr>
   </tbody>
 </table>
 

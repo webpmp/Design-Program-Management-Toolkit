@@ -442,6 +442,26 @@ class TestDPMSkillsSuite(unittest.TestCase):
             self.assertEqual(data3["index_refresh_stats"]["removed"], 1)
             self.assertEqual(data3["match_count"], 0)
 
+    def test_ui_screenshot_auditor(self):
+        script = SKILLS_ROOT / "ui-screenshot" / "scripts" / "audit_screenshots.py"
+        manifest = SKILLS_ROOT / "ui-screenshot" / "assets" / "sample-manifest.json"
+        screenshots_dir = SKILLS_ROOT / "ui-screenshot" / "assets" / "sample-screenshots"
+        res = run_cli(
+            script,
+            "--manifest",
+            str(manifest),
+            "--dir",
+            str(screenshots_dir),
+            "--format",
+            "json",
+        )
+        self.assertEqual(res.returncode, 0, res.stderr)
+        data = json.loads(res.stdout)
+        self.assertEqual(data["status"], "pass")
+        self.assertEqual(data["total"], 2)
+        self.assertEqual(data["passed"], 2)
+        self.assertEqual(data["failed"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

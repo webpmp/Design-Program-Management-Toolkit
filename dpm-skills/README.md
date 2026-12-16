@@ -104,6 +104,11 @@ Looking for copy-paste prompts for every skill? See the [A–Z "Just Ask in Chat
       <td>Automates WCAG 2.2 accessibility audits (Level A, AA, or AAA) for Figma file/frame URLs and live web pages, separating mandatory ALERTS from recommended WARNINGS.</td>
     </tr>
     <tr>
+      <td><a href="./ui-screenshot/README.md"><code>ui-screenshot</code></a></td>
+      <td>Execution</td>
+      <td>Builds, runs, and visually verifies automated browser screenshot suites for any web application, supporting selective screen capture, <code>landscape</code> and <code>portrait</code> orientations, content-aware readiness predicates, atomic PNG writes, and visual QA inspection.</td>
+    </tr>
+    <tr>
       <td><a href="./program-status-rollup/README.md"><code>program-status-rollup</code></a></td>
       <td>Monitoring and Controlling</td>
       <td>Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report.</td>
@@ -158,3 +163,4 @@ Every skill is validated independently in CI on every push and pull request to `
 | `measure-results` | `validate_skill_specs.py` | `evaluate_results.py` | [![Validate measure-results](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-measure-results.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-measure-results.yml) |
 | `daily-digest` | `validate_skill_specs.py` | `build_digest.py` | [![Validate daily-digest](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-daily-digest.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-daily-digest.yml) |
 | `retro-board` | `validate_skill_specs.py` | `generate_retro.py` | [![Validate retro-board](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-retro-board.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-retro-board.yml) |
+| `ui-screenshot` | `validate_skill_specs.py` | `audit_screenshots.py` | [![Validate ui-screenshot](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-ui-screenshot.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-ui-screenshot.yml) |
