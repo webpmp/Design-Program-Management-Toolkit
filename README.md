@@ -82,6 +82,11 @@ Once installed, type a question in plain English, drag and drop a file or folder
       <td><em>"Turn this project schedule [drag file here] into an interactive Gantt chart and highlight the critical path."</em></td>
     </tr>
     <tr>
+      <td><a href="dpm-skills/glossary/README.md"><code>glossary</code></a></td>
+      <td>Builds, merges, and publishes a16z-style project glossaries across Markdown, JSON, and Plain Text with entry deep-linking</td>
+      <td><em>"Build a project glossary from these notes and export Markdown, JSON, and plain text."</em></td>
+    </tr>
+    <tr>
       <td><a href="dpm-skills/handoff-qa/README.md"><code>handoff-qa</code></a></td>
       <td>Audits UI specs, Figma handoff notes, and component code for token compliance, states, and WCAG 2.2 AA</td>
       <td><em>"Run a handoff QA check on these UI specs [drag file or paste link] before we hand off to engineering."</em></td>

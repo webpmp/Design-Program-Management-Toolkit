@@ -1,0 +1,14 @@
+name: Validate glossary
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: glossary
+      test: test_glossary_builder

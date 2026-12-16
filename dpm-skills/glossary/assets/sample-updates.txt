@@ -1,0 +1,3 @@
+A11y (Accessibility): The practice of designing and building products so people with disabilities can perceive, understand, navigate, and interact with them. Includes WCAG AA contrast, keyboard navigation, and screen-reader support.
+Handoff QA: A pre-engineering quality check verifying that Figma specs, component states, and copy are complete before development begins.
+PRD (Product Requirements Document): A living specification defining the problem, user goals, scope, and success metrics for a product initiative.

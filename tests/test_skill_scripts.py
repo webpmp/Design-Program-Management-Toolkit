@@ -462,6 +462,51 @@ class TestDPMSkillsSuite(unittest.TestCase):
         self.assertEqual(data["passed"], 2)
         self.assertEqual(data["failed"], 0)
 
+    def test_glossary_builder(self):
+        script = "glossary/scripts/build_glossary.py"
+        base = "glossary/assets/sample-glossary.json"
+        updates = "glossary/assets/sample-updates.txt"
+        if not (SKILLS_ROOT / script).exists():
+            self.skipTest("glossary not installed")
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            res = run_cli(
+                script,
+                "--input",
+                str(SKILLS_ROOT / base),
+                "--merge",
+                str(SKILLS_ROOT / updates),
+                "--out-dir",
+                tmpdir,
+                "--formats",
+                "md,json,txt",
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+
+            out = Path(tmpdir)
+            md_text = (out / "GLOSSARY.md").read_text(encoding="utf-8")
+            self.assertIn("[A](#a)", md_text)
+            self.assertIn("### RAG (Red/Amber/Green)", md_text)
+            self.assertIn("### Handoff QA", md_text)
+
+            json_data = json.loads((out / "glossary.json").read_text(encoding="utf-8"))
+            self.assertEqual(json_data["term_count"], 6)
+            slugs = {t["term"]: t for t in json_data["terms"]}
+            self.assertEqual(slugs["RAG (Red/Amber/Green)"]["slug"], "rag-redambergreen")
+            self.assertEqual(slugs["RAG (Red/Amber/Green)"]["anchor"], "#rag-redambergreen")
+
+            txt_text = (out / "glossary.txt").read_text(encoding="utf-8")
+            self.assertIn("=== A ===", txt_text)
+            self.assertIn("Handoff QA — ", txt_text)
+
+            check_res = run_cli(
+                script,
+                "--input",
+                str(out / "glossary.json"),
+                "--check",
+            )
+            self.assertEqual(check_res.returncode, 0, check_res.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()
