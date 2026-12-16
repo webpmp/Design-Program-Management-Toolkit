@@ -1,3 +1,5 @@
+![UI Screenshot](../../assets/cover-ui-screenshot.png)
+
 # `ui-screenshot`
 
 Build, run, and visually verify automated browser screenshot suites for any web application—supporting selective screen capture, `landscape` and `portrait` orientations, content-aware readiness predicates, atomic PNG writes, and visual QA inspection.
