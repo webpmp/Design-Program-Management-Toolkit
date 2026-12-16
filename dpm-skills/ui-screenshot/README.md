@@ -1,4 +1,4 @@
-# UI Screenshot Automation & Visual QA (`ui-screenshot`)
+# `ui-screenshot`
 
 Build, run, and visually verify automated browser screenshot suites for any web application—supporting selective screen capture, `landscape` and `portrait` orientations, content-aware readiness predicates, atomic PNG writes, and visual QA inspection.
 
@@ -11,7 +11,7 @@ Build, run, and visually verify automated browser screenshot suites for any web 
 
 ## Just Ask in Chat
 
-* *"Set up an automated Playwright screenshot script for our app with `--screen` and `--orientation` flags."*
+* *"Capture landscape and portrait screenshots of our app's key screens and check them for visual issues."*
 * *"Capture landscape and portrait screenshots of the dashboard and settings modal, then visually QA them."*
 * *"Audit the screenshots in `docs/images/` against `manifest.json` and report any dimension or size issues."*
 
