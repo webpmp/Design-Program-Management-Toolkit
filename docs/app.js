@@ -272,37 +272,47 @@
         updateControls();
       });
 
-      const info = document.createElement("div");
-      info.className = "skill-info";
+      const header = document.createElement("div");
+      header.className = "skill-card-header";
+
+      const badge = document.createElement("img");
+      badge.className = "skill-badge";
+      badge.src = `assets/badge-${skill.slug}.png`;
+      badge.alt = "";
+      badge.setAttribute("aria-hidden", "true");
+      header.appendChild(badge);
+
+      const heading = document.createElement("div");
+      heading.className = "skill-heading";
 
       const nameEl = document.createElement("span");
       nameEl.className = "skill-name";
       nameEl.textContent = skill.name;
-      info.appendChild(nameEl);
+      heading.appendChild(nameEl);
 
       if (skill.slug && skill.slug !== skill.name) {
         const slugEl = document.createElement("span");
         slugEl.className = "skill-slug";
         slugEl.textContent = skill.slug;
-        info.appendChild(slugEl);
+        heading.appendChild(slugEl);
       }
 
       const sections = parseDescriptionSections(skill.description);
-      const bodyEl = document.createElement("div");
-      bodyEl.className = "skill-description";
-
-      if (sections.isSimple) {
+      if (sections.overview) {
         const p = document.createElement("p");
         p.className = "skill-overview";
         p.textContent = sections.overview;
-        bodyEl.appendChild(p);
-      } else {
-        if (sections.overview) {
-          const p = document.createElement("p");
-          p.className = "skill-overview";
-          p.textContent = sections.overview;
-          bodyEl.appendChild(p);
-        }
+        heading.appendChild(p);
+      }
+
+      header.appendChild(heading);
+      header.appendChild(checkbox);
+      label.appendChild(header);
+
+      const bodyEl = document.createElement("div");
+      bodyEl.className = "skill-description";
+
+      if (!sections.isSimple) {
 
         if (sections.details.length > 0) {
           const section = document.createElement("div");
@@ -361,10 +371,9 @@
         }
       }
 
-      info.appendChild(bodyEl);
-
-      label.appendChild(checkbox);
-      label.appendChild(info);
+      if (bodyEl.childNodes.length > 0) {
+        label.appendChild(bodyEl);
+      }
       skillsGrid.appendChild(label);
     }
 
