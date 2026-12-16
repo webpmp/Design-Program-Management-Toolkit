@@ -204,6 +204,7 @@ main.container {
 }
 
 .skill-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
@@ -222,31 +223,36 @@ main.container {
 }
 
 .skill-checkbox {
+  position: absolute;
+  top: 1.125rem;
+  right: 1.125rem;
   width: 20px;
   height: 20px;
-  margin-top: 2px;
-  flex-shrink: 0;
+  margin-top: 0;
   accent-color: var(--primary);
   cursor: pointer;
 }
 
 .skill-card-header {
-  display: grid;
-  grid-template-columns: 64px minmax(0, 1fr) auto;
-  align-items: start;
-  gap: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
   width: 100%;
+  padding-top: 8px;
 }
 
 .skill-badge {
-  width: 64px;
-  height: 64px;
+  width: 112px;
+  height: 112px;
   object-fit: contain;
   display: block;
+  margin: 0 auto 14px;
 }
 
 .skill-heading {
   min-width: 0;
+  width: 100%;
 }
 
 .skill-name {
@@ -276,10 +282,7 @@ main.container {
 }
 
 .skill-overview {
-  margin: 4px 0 0;
-  font-size: 0.9rem;
-  line-height: 1.55;
-  color: var(--text-muted);
+  margin: 0;
 }
 
 .skill-section {
@@ -365,13 +368,8 @@ main.container {
     grid-template-columns: 1fr;
   }
 
-  .skill-card-header {
-    grid-template-columns: 48px minmax(0, 1fr) auto;
-    gap: 12px;
-  }
-
   .skill-badge {
-    width: 48px;
-    height: 48px;
+    width: 80px;
+    height: 80px;
   }
 }

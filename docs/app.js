@@ -298,12 +298,6 @@
       }
 
       const sections = parseDescriptionSections(skill.description);
-      if (sections.overview) {
-        const p = document.createElement("p");
-        p.className = "skill-overview";
-        p.textContent = sections.overview;
-        heading.appendChild(p);
-      }
 
       header.appendChild(heading);
       header.appendChild(checkbox);
@@ -311,6 +305,21 @@
 
       const bodyEl = document.createElement("div");
       bodyEl.className = "skill-description";
+
+      if (sections.overview) {
+        const overviewSection = document.createElement("div");
+        overviewSection.className = "skill-section";
+        const overviewHeading = document.createElement("span");
+        overviewHeading.className = "skill-section-title";
+        overviewHeading.textContent = "Overview";
+        overviewSection.appendChild(overviewHeading);
+
+        const p = document.createElement("p");
+        p.className = "skill-overview";
+        p.textContent = sections.overview;
+        overviewSection.appendChild(p);
+        bodyEl.appendChild(overviewSection);
+      }
 
       if (!sections.isSimple) {
 
