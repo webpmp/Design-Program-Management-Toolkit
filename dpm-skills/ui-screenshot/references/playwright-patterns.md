@@ -6,16 +6,17 @@ Drop-in helpers for building reliable, framework-agnostic screenshot runners.
 
 ```ts
 export type Orientation = "landscape" | "portrait";
+export type OrientationArg = Orientation | "both";
 
 export interface CliOptions {
   screen?: string;
-  orientation: Orientation;
+  orientation: OrientationArg;
   help: boolean;
 }
 
 export function parseArgs(argv: string[]): CliOptions {
   let screen: string | undefined;
-  let orientation: Orientation = "landscape";
+  let orientation: OrientationArg = "landscape";
   let help = false;
 
   for (const arg of argv) {
@@ -25,8 +26,8 @@ export function parseArgs(argv: string[]): CliOptions {
       screen = arg.slice("--screen=".length).trim();
     } else if (arg.startsWith("--orientation=")) {
       const val = arg.slice("--orientation=".length).trim();
-      if (val !== "landscape" && val !== "portrait") {
-        throw new Error(`Invalid --orientation="${val}". Use "landscape" or "portrait".`);
+      if (val !== "landscape" && val !== "portrait" && val !== "both") {
+        throw new Error(`Invalid --orientation="${val}". Use "landscape", "portrait", or "both".`);
       }
       orientation = val;
     }

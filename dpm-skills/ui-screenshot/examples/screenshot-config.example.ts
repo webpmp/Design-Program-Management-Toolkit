@@ -11,6 +11,7 @@ import path from "node:path";
 import { chromium, type Page } from "playwright";
 
 export type Orientation = "landscape" | "portrait";
+export type OrientationArg = Orientation | "both";
 
 export interface ScreenConfig {
   id: string;
@@ -52,9 +53,15 @@ const SCREENS: ScreenConfig[] = [
 
 const PNG_MAGIC = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 
+function withOrientation(filename: string, orientation: Orientation): string {
+  const ext = path.extname(filename) || ".png";
+  const base = filename.slice(0, filename.length - ext.length);
+  return `${base}-${orientation}${ext}`;
+}
+
 function parseArgs(argv: string[]) {
   let screen: string | undefined;
-  let orientation: Orientation = "landscape";
+  let orientation: OrientationArg = "landscape";
   let help = false;
 
   for (const arg of argv) {
@@ -62,8 +69,8 @@ function parseArgs(argv: string[]) {
     else if (arg.startsWith("--screen=")) screen = arg.slice("--screen=".length).trim();
     else if (arg.startsWith("--orientation=")) {
       const val = arg.slice("--orientation=".length).trim();
-      if (val !== "landscape" && val !== "portrait") {
-        throw new Error(`Invalid --orientation="${val}". Use "landscape" or "portrait".`);
+      if (val !== "landscape" && val !== "portrait" && val !== "both") {
+        throw new Error(`Invalid --orientation="${val}". Use "landscape", "portrait", or "both".`);
       }
       orientation = val;
     }
@@ -118,7 +125,7 @@ async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help) {
     console.log("Valid --screen IDs:", SCREENS.map((s) => s.id).join(", "));
-    console.log("Orientations: landscape (1440x900), portrait (1200x1600)");
+    console.log("Orientations: landscape (1440x900), portrait (1200x1600), both");
     process.exit(0);
   }
 
@@ -127,25 +134,32 @@ async function main() {
     throw new Error(`Unknown --screen="${opts.screen}". Valid IDs: ${SCREENS.map((s) => s.id).join(", ")}`);
   }
 
+  const orientations: Orientation[] =
+    opts.orientation === "both" ? ["landscape", "portrait"] : [opts.orientation];
+
   await preflightCheck(BASE_URL);
   await fs.mkdir(OUTPUT_DIR, { recursive: true });
 
   const browser = await chromium.launch();
   try {
     for (const screen of targets) {
-      const viewport = screen.viewport ?? VIEWPORT_PRESETS[opts.orientation];
-      const page = await browser.newPage({ viewport });
-      try {
-        await page.goto(`${BASE_URL}${screen.route}`, { waitUntil: "domcontentloaded" });
-        if (screen.prepare) await screen.prepare(page);
-        await waitForPageReady(page, screen);
-        const buf = await page.screenshot({ fullPage: false });
-        const outPath = path.join(OUTPUT_DIR, screen.filename);
-        await writePngAtomic(outPath, buf);
-        console.log(`[ok] ${screen.id} (${opts.orientation} ${viewport.width}x${viewport.height}) -> ${outPath}`);
-      } finally {
-        await page.close();
-      }
+      await Promise.all(
+        orientations.map(async (orientation) => {
+          const viewport = screen.viewport ?? VIEWPORT_PRESETS[orientation];
+          const page = await browser.newPage({ viewport });
+          try {
+            await page.goto(`${BASE_URL}${screen.route}`, { waitUntil: "domcontentloaded" });
+            if (screen.prepare) await screen.prepare(page);
+            await waitForPageReady(page, screen);
+            const buf = await page.screenshot({ fullPage: false });
+            const outPath = path.join(OUTPUT_DIR, withOrientation(screen.filename, orientation));
+            await writePngAtomic(outPath, buf);
+            console.log(`[ok] ${screen.id} (${orientation} ${viewport.width}x${viewport.height}) -> ${outPath}`);
+          } finally {
+            await page.close();
+          }
+        })
+      );
     }
   } finally {
     await browser.close();

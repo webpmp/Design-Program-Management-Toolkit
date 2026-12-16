@@ -29,7 +29,7 @@ Build, run, and visually verify automated browser screenshot suites for any web 
 
 2. **Automation Script Architecture**
    Scaffold or update a configurable screenshot runner (see `examples/screenshot-config.example.ts` and `references/playwright-patterns.md`):
-   * **CLI Flags:** Support `--screen=<ID>` (selective single-screen regeneration), `--orientation=<landscape|portrait>` (default `landscape`), and `--help` (prints valid screen IDs and exits `0`).
+   * **CLI Flags:** Support `--screen=<ID>` (selective single-screen regeneration), `--orientation=<landscape|portrait|both>` (default `landscape`; `both` captures landscape and portrait in parallel, and filenames include the orientation suffix such as `<name>-landscape.png` / `<name>-portrait.png`), and `--help` (prints valid screen IDs and exits `0`).
    * **Pre-Flight Server Check:** Run `fetch(baseUrl)` before launching the browser. If unreachable, fail fast with a clear, actionable error telling the user how to start the dev server.
    * **Atomic File Writes & PNG Validation:** Verify PNG magic-byte signature (`89 50 4E 47 0D 0A 1A 0A`) and minimum byte size (`> 1024` bytes). Write to `<filename>.tmp` first and rename atomically so failed runs never corrupt existing screenshots.
    * **Non-Zero Exit Code:** Exit with a non-zero code if any screen fails readiness, PNG validation, or capture.

@@ -28,6 +28,9 @@ npm run screenshots
 # Regenerate a single screen in portrait (1200x1600)
 npm run screenshots -- --screen=dashboard --orientation=portrait
 
+# Capture both landscape and portrait in parallel
+npm run screenshots -- --orientation=both
+
 # List valid screen IDs
 npm run screenshots -- --help
 ```
