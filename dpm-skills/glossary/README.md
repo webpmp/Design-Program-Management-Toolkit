@@ -1,4 +1,6 @@
-# Project Glossary Builder & Multi-Format Publisher (`glossary`)
+![Glossary](../../assets/cover-glossary.png)
+
+# `glossary`
 
 Create, harvest, incrementally update, and publish clean, scannable project glossaries across **Markdown (`GLOSSARY.md`)**, **JSON (`glossary.json`)**, and **Plain Text (`glossary.txt`)**, with **deterministic deep-linking to individual entries**.
 
