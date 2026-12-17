@@ -214,7 +214,11 @@ main.container {
   padding: 1.125rem;
   box-shadow: var(--shadow);
   cursor: pointer;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
+  transition: border-color 0.15s ease;
+}
+
+.skill-card:hover {
+  border-color: var(--border-selected);
 }
 
 .skill-card.selected {
@@ -243,8 +247,8 @@ main.container {
 }
 
 .skill-badge {
-  width: 112px;
-  height: 112px;
+  width: 64px;
+  height: 64px;
   object-fit: contain;
   display: block;
   margin: 0 auto 14px;
@@ -261,7 +265,7 @@ main.container {
   font-size: 1.3rem;
   line-height: 1.3;
   letter-spacing: 0.015em;
-  color: #ffffff;
+  color: var(--text);
   margin-bottom: 0.25rem;
   word-break: break-word;
 }
@@ -372,7 +376,7 @@ main.container {
   }
 
   .skill-badge {
-    width: 80px;
-    height: 80px;
+    width: 48px;
+    height: 48px;
   }
 }

@@ -2,10 +2,10 @@
 name: critique-prep
 description: >-
   Audits design briefs, PRDs, and Figma file notes against team review standards before
-  a design critique session. Flags missing research, edge-case states, or unclear feedback
-  prompts, and generates a time-boxed critique agenda. Use when a designer or DPM prepares
-  for a design review, requests a critique readiness check, or asks to structure a review
-  agenda.
+  a design critique session. Identifies missing research, edge-case states, and unclear
+  feedback prompts. Generates a structured, time-boxed critique agenda. Use when a
+  designer or DPM prepares for a design review, requests a critique readiness check, or
+  asks to structure a review agenda.
 license: Apache-2.0
 metadata:
   author: design-ops

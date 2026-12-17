@@ -4,10 +4,9 @@ description: >-
   Generates interactive and presentation-ready Gantt charts with pre-populated sample tasks,
   subtasks/phases, zero-duration diamond milestones, Finish-to-Start dependencies, progress
   indicators (% complete), resource assignments, a vertical current-date ("Today") line, and
-  automated Critical Path calculation. Allows the user to select their output platform:
-  Excel (.xlsx), Word (.docx), PowerPoint (.pptx), Google Sheets, Google Docs, or Google
-  Slides, and saves outputs to ./outputs/. Use when a DPM builds a project schedule,
-  roadmap timeline, or critical path readout.
+  automated Critical Path calculation. Generates schedules in Excel, Word, PowerPoint,
+  Google Sheets, Google Docs, and Google Slides. Saves generated files to ./outputs/. Use
+  when a DPM builds a project schedule, roadmap timeline, or critical path readout.
 license: Apache-2.0
 metadata:
   author: design-ops

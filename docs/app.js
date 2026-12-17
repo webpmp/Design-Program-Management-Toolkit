@@ -184,14 +184,7 @@
 
     const details = [];
     for (const sentence of detailSentences) {
-      const listItems = splitTopLevelList(sentence);
-      if (listItems.length >= 3) {
-        for (const item of listItems) {
-          details.push(item.charAt(0).toUpperCase() + item.slice(1));
-        }
-      } else {
-        details.push(sentence);
-      }
+      details.push(sentence);
     }
 
     if (details.length === 0 && !outputs && !whenToUse) {
