@@ -102,7 +102,7 @@ Looking for copy-paste prompts for every skill? See the [A–Z "Just Ask in Chat
     <tr>
       <td><a href="./glossary/README.md"><code>glossary</code></a></td>
       <td>Execution</td>
-      <td>Creates, harvests, incrementally updates, and publishes clean, a16z-style project glossaries across Markdown (<code>GLOSSARY.md</code>), JSON (<code>glossary.json</code>), and Plain Text (<code>glossary.txt</code>) with deterministic entry deep-linking.</td>
+      <td>Creates, harvests, incrementally updates, and publishes clean, searchable project glossaries across Markdown (<code>GLOSSARY.md</code>), JSON (<code>glossary.json</code>), and Plain Text (<code>glossary.txt</code>) with direct links to individual entries.</td>
     </tr>
     <tr>
       <td><a href="./critique-prep/README.md"><code>critique-prep</code></a></td>

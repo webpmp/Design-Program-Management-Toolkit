@@ -83,7 +83,7 @@ Once installed, type a question in plain English, drag and drop a file or folder
     </tr>
     <tr>
       <td><a href="dpm-skills/glossary/README.md"><code>glossary</code></a></td>
-      <td>Builds, merges, and publishes a16z-style project glossaries across Markdown, JSON, and Plain Text with entry deep-linking</td>
+      <td>Builds, merges, and publishes structured, A–Z project glossaries across Markdown, JSON, and Plain Text with direct links to individual entries.</td>
       <td><em>"Build a project glossary from these notes and export Markdown, JSON, and plain text."</em></td>
     </tr>
     <tr>

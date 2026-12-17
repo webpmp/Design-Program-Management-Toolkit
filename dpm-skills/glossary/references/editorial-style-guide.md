@@ -1,6 +1,6 @@
 # Editorial Style Guide
 
-Follow these rules to keep project glossaries crisp, scannable, and consistent with the **a16z AI Glossary** editorial standard.
+Follow these rules to keep project glossaries crisp, scannable, and consistent.
 
 ## 1. Term Heading Patterns
 

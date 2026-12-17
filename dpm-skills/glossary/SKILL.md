@@ -15,7 +15,7 @@ metadata:
 
 # Project Glossary Builder & Multi-Format Publisher
 
-Build, maintain, and publish scannable, a16z-style project glossaries with deterministic deep-linking across Markdown, JSON, and Plain Text.
+Build, maintain, and publish scannable, A–Z project glossaries with deterministic deep-linking across Markdown, JSON, and Plain Text.
 
 ## Workflow
 
@@ -23,7 +23,7 @@ Build, maintain, and publish scannable, a16z-style project glossaries with deter
    - **Manual / Conversational Updates:** Add, edit, merge, or deprecate individual terms from plain-English chat prompts, pasted bullet lists, or `Term: Definition` text blocks.
    - **Document Harvesting:** Scan project documents (PRDs, decks, research notes, Jira exports) to extract project-specific codenames, acronyms, and domain jargon. Flag conflicting definitions across files and confirm with the user before publishing.
 
-2. **Apply Editorial Rules (a16z Glossary Standard)**
+2. **Apply Editorial Rules (Glossary Standard)**
    - Format headings consistently:
      - `ACRONYM (Full Expansion)` when the acronym is primary (e.g., `RAG (Red/Amber/Green)`).
      - `Full Term (ACRONYM)` when the full term is primary (e.g., `Design Program Manager (DPM)`).

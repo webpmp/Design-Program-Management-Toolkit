@@ -6,7 +6,7 @@ Create, harvest, incrementally update, and publish clean, scannable project glos
 
 ## Key Features
 
-- **a16z-Inspired Editorial Format:**
+- **Clear, Consistent Glossary Format:**
   - Dynamic **A–Z jump-link index** at the top showing only letters that contain entries.
   - Alphabetical **A–Z letter sections** with `### Term (ACRONYM)` or `### Term / Alias` headings.
   - Concise, plain-English **1–3 sentence definitions** (no bloated per-term metadata tables).
