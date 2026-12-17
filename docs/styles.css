@@ -380,3 +380,10 @@ main.container {
     height: 80px;
   }
 }
+
+.footer-icon {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 12px;
+}
