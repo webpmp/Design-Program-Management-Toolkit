@@ -382,6 +382,41 @@
           section.appendChild(p);
           bodyEl.appendChild(section);
         }
+
+        const justAskPrompts = {
+          "a11y-audit": "Run a WCAG 2.2 AA accessibility audit on this Figma frame [paste URL] and group fixes by severity.",
+          "brice-framework": "Score and rank these 8 design requests using BRICE and show me the top 3 quick wins.",
+          "critique-prep": "Prepare a 45-minute design critique agenda for our Checkout v2 prototype using these research notes.",
+          "daily-digest": "Set up my daily morning digest with Gmail, Linear, Google Calendar, and my GitHub repos at 7:30 AM.",
+          "dpm-data-bridge": "Clean up this Jira export [drag CSV/XLSX here] and standardize the dates, owners, and statuses.",
+          "five-whys": "Run a 5 Whys root cause analysis on why our mobile checkout handoff slipped by two weeks.",
+          "gantt-chart": "Turn this project schedule [drag file here] into an interactive Gantt chart and highlight the critical path.",
+          "glossary": "Build a project glossary from these notes and export Markdown, JSON, and plain text.",
+          "handoff-qa": "Run a handoff QA check on these UI specs [drag file or paste link] before we hand off to engineering.",
+          "intake-triage": "Evaluate this incoming design request [paste request] against our Q1 OKRs and current team bandwidth.",
+          "measure-results": "Compare our post-launch checkout metrics [drag CSV here] against our Q1 PRD targets.",
+          "program-status-rollup": "Roll up this week's Jira updates and Figma threads [drag file or paste notes] into an executive RAG report.",
+          "project-knowledge": "Search my Q1 Checkout project folder [drag folder here] for mobile usability findings and flag PRD conflicts.",
+          "retro-board": "Organize these raw retro notes [paste notes] into themes with concrete action items and owners.",
+          "smart-framework": "Turn these rough Q2 DesignOps goals [paste notes] into measurable SMART objectives with baselines and KPIs.",
+          "ui-screenshot": "Capture landscape, portrait, and mobile screenshots of the dashboard and settings modal, then check them for visual issues.",
+        };
+
+        const justAsk = justAskPrompts[skill.name];
+        if (justAsk) {
+          const section = document.createElement("div");
+          section.className = "skill-section skill-just-ask";
+          const heading = document.createElement("span");
+          heading.className = "skill-section-title";
+          heading.textContent = "Just Ask";
+          section.appendChild(heading);
+
+          const p = document.createElement("p");
+          p.className = "skill-section-text";
+          p.textContent = `\u201C${justAsk}\u201D`;
+          section.appendChild(p);
+          bodyEl.appendChild(section);
+        }
       }
 
       if (bodyEl.childNodes.length > 0) {
