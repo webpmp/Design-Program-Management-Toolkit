@@ -268,12 +268,23 @@
       const header = document.createElement("div");
       header.className = "skill-card-header";
 
+      const badgeLink = document.createElement("a");
+      badgeLink.className = "skill-badge-link";
+      badgeLink.href = `https://github.com/webpmp/Design-Program-Management-Toolkit/blob/main/dpm-skills/${skill.slug}/README.md`;
+      badgeLink.target = "_blank";
+      badgeLink.rel = "noopener noreferrer";
+      badgeLink.setAttribute("aria-label", `View ${skill.name} README on GitHub`);
+      badgeLink.addEventListener("click", (e) => {
+        e.stopPropagation();
+      });
+
       const badge = document.createElement("img");
       badge.className = "skill-badge";
       badge.src = `assets/badge-${skill.slug}.png`;
       badge.alt = "";
       badge.setAttribute("aria-hidden", "true");
-      header.appendChild(badge);
+      badgeLink.appendChild(badge);
+      header.appendChild(badgeLink);
 
       const heading = document.createElement("div");
       heading.className = "skill-heading";
