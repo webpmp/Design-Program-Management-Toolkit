@@ -49,10 +49,9 @@ body {
 .header-cover {
   display: block;
   width: 100%;
-  max-width: 560px;
-  height: auto;
-  margin: 0 auto 1rem;
-  border-radius: var(--radius);
+  height: 190px;
+  object-fit: cover;
+  object-position: center 50%;
 }
 
 .header-top {
