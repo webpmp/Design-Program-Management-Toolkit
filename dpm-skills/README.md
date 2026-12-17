@@ -15,7 +15,7 @@ A collection of portable, [Agent Skills](https://agentskills.io)-compatible work
 <p>Select individual skills and download them together in one customized ZIP package.</p>
 <h3>
 <a href="https://webpmp.github.io/Design-Program-Management-Toolkit/">
-OPEN THE DPM SKILLS SELECTOR
+Select DPM Skills
 </a>
 </h3>
 </div>
