@@ -1,7 +1,7 @@
 ---
 name: ui-screenshot
 description: >-
-  Builds, runs, and visually verifies automated browser screenshot suites for any web application. Supports selective screen capture (--screen=<ID>) and landscape or portrait orientations (--orientation=<landscape|portrait|both>). Enforces content-aware readiness predicates, atomic PNG writes, and mandatory visual QA inspection. Use when asked to automate UI screenshots, capture portrait/landscape viewports, write Playwright screenshot scripts, or generate documentation/QA screenshots.
+  Builds, runs, and visually verifies automated browser screenshot suites for any web application. Supports selective screen capture (--screen=<ID>), landscape, portrait, and mobile orientations (--orientation=<landscape|portrait|mobile|all> or comma-separated). Enforces content-aware readiness predicates, atomic PNG writes, and mandatory visual QA inspection. Use when asked to automate UI screenshots, capture landscape/portrait/mobile viewports, write Playwright screenshot scripts, or generate documentation/QA screenshots.
 license: Apache-2.0
 metadata:
   author: design-ops
@@ -19,12 +19,12 @@ Build, run, and visually verify automated browser screenshot suites for any web 
    * **Framework & Dev Server:** Identify the app's framework, dev server command, and base URL/port (e.g., `http://localhost:3000`, `http://localhost:5173`).
    * **Existing Browser Tooling:** Check `package.json` and the repo for existing Playwright or Puppeteer dependencies and scripts. Prefer the existing setup before suggesting new installs.
    * **Target Routes & UI States:** List the screens/routes and interactive states (modals, drawers, tabs, populated forms) to capture, assigning each a stable `screen` ID.
-   * **Viewport & Orientation Needs:** Determine whether `landscape` (default `1440x900`), `portrait` (default `1200x1600`), or custom per-screen dimensions are required.
+   * **Viewport & Orientation Needs:** Determine whether `landscape` (default `1440x900`), `portrait` (default `1200x1600`), `mobile` (default `390x844`), `all`, or custom per-screen dimensions are required.
    * **Async Loading Indicators:** Identify spinners (`.animate-spin`, `[aria-busy="true"]`), skeleton loaders (`.animate-pulse`, `[data-skeleton]`), streaming responses, charts/canvases, or CSS/Web Animations that must settle before capture.
 
 2. **Automation Script Architecture**
    Scaffold or update a configurable screenshot runner (see `examples/screenshot-config.example.ts` and `references/playwright-patterns.md`):
-   * **CLI Flags:** Support `--screen=<ID>` (selective single-screen regeneration), `--orientation=<landscape|portrait|both>` (default `landscape`; `both` captures landscape and portrait in parallel, and filenames include the orientation suffix such as `<name>-landscape.png` / `<name>-portrait.png`), and `--help` (prints valid screen IDs and exits `0`).
+   * **CLI Flags:** Support `--screen=<ID>` (selective single-screen regeneration), `--orientation=<landscape|portrait|mobile|all>` or a comma-separated list such as `landscape,mobile` (default `landscape`; `all` captures `landscape`, `portrait`, and `mobile` in parallel, and multi-orientation runs include the orientation suffix such as `<name>-landscape.png`, `<name>-portrait.png`, `<name>-mobile.png`), and `--help` (prints valid screen IDs and exits `0`).
    * **Pre-Flight Server Check:** Run `fetch(baseUrl)` before launching the browser. If unreachable, fail fast with a clear, actionable error telling the user how to start the dev server.
    * **Atomic File Writes & PNG Validation:** Verify PNG magic-byte signature (`89 50 4E 47 0D 0A 1A 0A`) and minimum byte size (`> 1024` bytes). Write to `<filename>.tmp` first and rename atomically so failed runs never corrupt existing screenshots.
    * **Non-Zero Exit Code:** Exit with a non-zero code if any screen fails readiness, PNG validation, or capture.
@@ -47,7 +47,8 @@ Build, run, and visually verify automated browser screenshot suites for any web 
    * Inspect the generated PNG files directly against `references/visual-qa-checklist.md`:
      * No lingering skeletons, spinners, or loading placeholders.
      * No missing, empty, or truncated API/async data.
-     * No clipped, overlapping, or horizontally overflowing layouts in `portrait` vs. `landscape`.
+     * No clipped, overlapping, or horizontally overflowing layouts in `landscape`, `portrait`, or `mobile` (`390x844`).
+     * On `mobile`: no touch-target clipping, collapsed nav/hamburger menus work cleanly, and no safe-area or sticky-footer overlap.
      * No broken images, fallback system fonts, or mid-transition animation frames.
 
 6. **Reporting**

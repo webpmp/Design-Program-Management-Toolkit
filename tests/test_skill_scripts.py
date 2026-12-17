@@ -458,8 +458,8 @@ class TestDPMSkillsSuite(unittest.TestCase):
         self.assertEqual(res.returncode, 0, res.stderr)
         data = json.loads(res.stdout)
         self.assertEqual(data["status"], "pass")
-        self.assertEqual(data["total"], 2)
-        self.assertEqual(data["passed"], 2)
+        self.assertEqual(data["total"], 3)
+        self.assertEqual(data["passed"], 3)
         self.assertEqual(data["failed"], 0)
 
     def test_glossary_builder(self):

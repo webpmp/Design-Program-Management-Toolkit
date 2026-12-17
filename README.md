@@ -123,8 +123,8 @@ Once installed, type a question in plain English, drag and drop a file or folder
     </tr>
     <tr>
       <td><a href="dpm-skills/ui-screenshot/README.md"><code>ui-screenshot</code></a></td>
-      <td>Automates landscape/portrait browser screenshots with content-aware readiness and visual QA</td>
-      <td><em>"Capture landscape and portrait screenshots of the dashboard and settings modal, then check them for visual issues."</em></td>
+      <td>Automates landscape, portrait, and mobile browser screenshots with content-aware readiness and visual QA</td>
+      <td><em>"Capture landscape, portrait, and mobile screenshots of the dashboard and settings modal, then check them for visual issues."</em></td>
     </tr>
   </tbody>
 </table>

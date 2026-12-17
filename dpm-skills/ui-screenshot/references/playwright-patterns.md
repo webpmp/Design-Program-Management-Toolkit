@@ -5,18 +5,23 @@ Drop-in helpers for building reliable, framework-agnostic screenshot runners.
 ## `parseArgs`
 
 ```ts
-export type Orientation = "landscape" | "portrait";
-export type OrientationArg = Orientation | "both";
+export type ScreenshotOrientation = "landscape" | "portrait" | "mobile";
+
+export const ORIENTATION_VIEWPORTS: Record<ScreenshotOrientation, { width: number; height: number }> = {
+  landscape: { width: 1440, height: 900 },
+  portrait: { width: 1200, height: 1600 },
+  mobile: { width: 390, height: 844 },
+};
 
 export interface CliOptions {
   screen?: string;
-  orientation: OrientationArg;
+  orientations: ScreenshotOrientation[];
   help: boolean;
 }
 
 export function parseArgs(argv: string[]): CliOptions {
   let screen: string | undefined;
-  let orientation: OrientationArg = "landscape";
+  let orientations: ScreenshotOrientation[] = ["landscape"];
   let help = false;
 
   for (const arg of argv) {
@@ -25,14 +30,28 @@ export function parseArgs(argv: string[]): CliOptions {
     } else if (arg.startsWith("--screen=")) {
       screen = arg.slice("--screen=".length).trim();
     } else if (arg.startsWith("--orientation=")) {
-      const val = arg.slice("--orientation=".length).trim();
-      if (val !== "landscape" && val !== "portrait" && val !== "both") {
-        throw new Error(`Invalid --orientation="${val}". Use "landscape", "portrait", or "both".`);
+      const raw = arg.slice("--orientation=".length).trim();
+      if (raw === "all") {
+        orientations = ["landscape", "portrait", "mobile"];
+      } else {
+        const parts = raw.split(",").map((s) => s.trim()).filter(Boolean);
+        const valid: ScreenshotOrientation[] = [];
+        for (const p of parts) {
+          if (p !== "landscape" && p !== "portrait" && p !== "mobile") {
+            throw new Error(
+              `Invalid --orientation="${p}". Valid options: landscape, portrait, mobile, all, or a comma-separated list.`
+            );
+          }
+          if (!valid.includes(p)) valid.push(p);
+        }
+        if (valid.length === 0) {
+          throw new Error(`Invalid --orientation="${raw}". Valid options: landscape, portrait, mobile, all.`);
+        }
+        orientations = valid;
       }
-      orientation = val;
     }
   }
-  return { screen, orientation, help };
+  return { screen, orientations, help };
 }
 ```
 

@@ -62,8 +62,8 @@ def audit_screenshots(manifest_path: Path, output_dir: Path, min_bytes: int = DE
                     errors.append(f"Height {height}px != expected {expected_h}px")
                 if orientation == "landscape" and width <= height:
                     errors.append(f"Expected landscape (width > height), got {width}x{height}")
-                elif orientation == "portrait" and height <= width:
-                    errors.append(f"Expected portrait (height > width), got {width}x{height}")
+                elif orientation in ("portrait", "mobile") and height <= width:
+                    errors.append(f"Expected {orientation} (height > width), got {width}x{height}")
             except ValueError as exc:
                 errors.append(str(exc))
 

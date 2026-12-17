@@ -19,21 +19,37 @@ Automatically captures screenshots of websites and web applications, waits until
 
 ## CLI Usage
 
-### Runner Example (Node / TypeScript)
+### Viewport & Orientation Options
+
+Use `--orientation=<value>` to capture a single preset, all three presets, or any comma-separated combination:
+
+| Option | Viewport | Use Case |
+| :--- | :--- | :--- |
+| `landscape` | `1440x900` | Default desktop documentation view |
+| `portrait` | `1200x1600` | Tall vertical dashboards, tables, and feeds |
+| `mobile` | `390x844` | Standard mobile layout and responsive QA |
+| `all` | All 3 presets | Captures `landscape`, `portrait`, and `mobile` in one run |
+| Comma-separated (e.g., `landscape,portrait`) | Custom mix | Captures any subset (e.g., `landscape,portrait`, `landscape,mobile`, `portrait,mobile`) |
 
 ```bash
-# Capture all screens in default landscape (1440x900)
-npm run screenshots
+# Capture a single screen in desktop landscape (default)
+npm run screenshots -- --screen=dashboard
 
-# Regenerate a single screen in portrait (1200x1600)
-npm run screenshots -- --screen=dashboard --orientation=portrait
+# Capture mobile only (390x844)
+npm run screenshots -- --screen=dashboard --orientation=mobile
 
-# Capture both landscape and portrait in parallel
-npm run screenshots -- --orientation=both
+# Capture any custom combination
+npm run screenshots -- --screen=dashboard --orientation=landscape,portrait
+npm run screenshots -- --screen=dashboard --orientation=landscape,mobile
+
+# Capture all three viewports (landscape, portrait, and mobile)
+npm run screenshots -- --screen=dashboard --orientation=all
 
 # List valid screen IDs
 npm run screenshots -- --help
 ```
+
+When capturing multiple orientations (`all` or a comma-separated list), output filenames include the orientation suffix (for example, `dashboard-landscape.png`, `dashboard-portrait.png`, `dashboard-mobile.png`) so captures do not overwrite each other.
 
 ### Zero-Dependency Python Audit Helper
 
