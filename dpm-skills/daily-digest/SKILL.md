@@ -1,7 +1,7 @@
 ---
 name: daily-digest
 description: >-
-  Hands-free, read-only morning executive briefing skill that automatically gathers priority emails, today's focus tasks, overdue requests, today's calendar schedule, tailored meeting prep briefs, and 24-hour multi-repository commit activity (GitHub, GitLab, Bitbucket, Azure Repos) via live read-only MCP servers (or authenticated AI app connectors) on a scheduled morning trigger (macOS launchd, Linux cron, or Windows Task Scheduler). Delivers the completed briefing automatically to Local Markdown, macOS Notification Center, Microsoft Teams, Slack, Google Chat, Discord, Mattermost, Zoom Team Chat, Cisco Webex, or Telegram—with zero manual exports or daily user input required.
+  Hands-free, read-only morning executive briefing skill that gathers priority emails, focus tasks, overdue requests, calendar schedules, meeting prep briefs, and 24-hour multi-repository commit activity. Connects via live read-only MCP servers or authenticated AI app connectors across GitHub, GitLab, Bitbucket, and Azure Repos on a scheduled trigger (macOS launchd, Linux cron, or Windows Task Scheduler). Delivers completed briefings to Local Markdown, macOS Notification Center, Microsoft Teams, Slack, Google Chat, Discord, Mattermost, Zoom Team Chat, Cisco Webex, or Telegram. Use when a DPM wants an automated daily briefing without manual exports or daily input.
 license: Apache-2.0
 metadata:
   author: design-ops

@@ -1,12 +1,7 @@
 ---
 name: program-status-rollup
 description: >-
-  Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint
-  updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status
-  report. Detects schedule slippage, overdue handoffs, and scope creep, and
-  highlights blockers requiring leadership intervention. Use when a DPM prepares
-  weekly program updates, leadership readouts, or cross-functional health
-  summaries.
+  Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report. Detects schedule slippage, overdue handoffs, and scope creep across active workstreams. Highlights blockers requiring leadership intervention. Use when a DPM prepares weekly program updates, leadership readouts, or cross-functional health summaries.
 license: Apache-2.0
 metadata:
   author: design-ops

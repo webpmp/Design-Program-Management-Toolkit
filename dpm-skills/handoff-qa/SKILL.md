@@ -1,11 +1,7 @@
 ---
 name: handoff-qa
 description: >-
-  Audits UI specifications, Figma handoff notes, and front-end component code for
-  design token compliance, interactive UI states, and WCAG 2.2 AA accessibility
-  before engineering implementation. Calculates color contrast ratios and
-  generates a signed-off developer handoff manifest. Use when a DPM or designer
-  prepares final specs for engineering handoff or conducts a pre-dev QA check.
+  Audits UI specifications, Figma handoff notes, and front-end component code for design token compliance, interactive UI states, and WCAG 2.2 AA accessibility before engineering implementation. Calculates color contrast ratios across UI states and token pairings. Generates a signed-off developer handoff manifest. Use when a DPM or designer prepares final specs for engineering handoff or conducts a pre-dev QA check.
 license: Apache-2.0
 metadata:
   author: design-ops

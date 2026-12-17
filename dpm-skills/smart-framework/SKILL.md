@@ -1,14 +1,7 @@
 ---
 name: smart-framework
 description: >-
-  Transforms rough program ideas, quarterly initiatives, or 5 Whys countermeasures
-  into structured, measurable SMART objectives (Specific, Measurable, Achievable,
-  Relevant, Time-bound) complete with Baseline, Desired Outcome, and Success
-  Measurement KPIs. Includes an automated Python SMART quality linter
-  (validate_smart.py) and generates platform-native outputs for Google Sheets/CSV,
-  Confluence XHTML, Slack mrkdwn, and Email saved to ./smart-outputs/. Use when a
-  DPM runs quarterly planning, project kick-offs, OKR definition, or program goal
-  setting.
+  Transforms rough program ideas, quarterly initiatives, or 5 Whys countermeasures into structured, measurable SMART objectives (Specific, Measurable, Achievable, Relevant, Time-bound) complete with Baseline, Desired Outcome, and Success Measurement KPIs. Validates goal quality with an automated Python SMART quality linter (validate_smart.py). Generates platform-native outputs for Google Sheets/CSV, Confluence XHTML, Slack mrkdwn, and Email saved to ./smart-outputs/. Use when a DPM runs quarterly planning, project kick-offs, OKR definition, or program goal setting.
 license: Apache-2.0
 metadata:
   author: design-ops

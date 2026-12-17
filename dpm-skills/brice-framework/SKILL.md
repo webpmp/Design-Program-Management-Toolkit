@@ -1,14 +1,7 @@
 ---
 name: brice-framework
 description: >-
-  Evaluates, scores, and ranks competing design projects, DesignOps initiatives,
-  or feature requests using the quantitative BRICE framework (Business Importance,
-  Reach, Impact, Confidence, Effort). Includes a Python BRICE calculator &
-  leaderboard generator (calculate_brice.py), collaborative Google Sheets CSV
-  templates with live formulas, scoring calibration guardrails, and
-  platform-native follow-up summaries (Confluence XHTML, Slack mrkdwn, and Email)
-  saved to ./brice-outputs/. Use when a DPM facilitates roadmap planning, backlog
-  refinement, or initiative prioritization.
+  Evaluates, scores, and ranks competing design projects, DesignOps initiatives, or feature requests using the quantitative BRICE framework (Business Importance, Reach, Impact, Confidence, Effort). Runs a Python BRICE calculator and leaderboard generator (calculate_brice.py) with scoring calibration guardrails. Generates collaborative Google Sheets CSV templates with live formulas and platform-native summaries for Confluence XHTML, Slack mrkdwn, and Email saved to ./brice-outputs/. Use when a DPM facilitates roadmap planning, backlog refinement, or initiative prioritization.
 license: Apache-2.0
 metadata:
   author: design-ops

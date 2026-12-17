@@ -1,12 +1,7 @@
 ---
 name: ui-screenshot
 description: >-
-  Builds, runs, and visually verifies automated browser screenshot suites for any web
-  application. Supports selective screen capture (--screen=<ID>), landscape and portrait
-  orientations (--orientation=<landscape|portrait|both>), content-aware readiness predicates,
-  atomic PNG writes, and mandatory visual QA inspection. Use when asked to automate UI
-  screenshots, capture portrait/landscape viewports, write Playwright screenshot scripts,
-  or generate documentation/QA screenshots.
+  Builds, runs, and visually verifies automated browser screenshot suites for any web application. Supports selective screen capture (--screen=<ID>) and landscape or portrait orientations (--orientation=<landscape|portrait|both>). Enforces content-aware readiness predicates, atomic PNG writes, and mandatory visual QA inspection. Use when asked to automate UI screenshots, capture portrait/landscape viewports, write Playwright screenshot scripts, or generate documentation/QA screenshots.
 license: Apache-2.0
 metadata:
   author: design-ops

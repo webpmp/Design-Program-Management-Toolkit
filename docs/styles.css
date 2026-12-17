@@ -247,8 +247,8 @@ main.container {
 }
 
 .skill-badge {
-  width: 64px;
-  height: 64px;
+  width: 80px;
+  height: 80px;
   object-fit: contain;
   display: block;
   margin: 0 auto 14px;
@@ -376,7 +376,7 @@ main.container {
   }
 
   .skill-badge {
-    width: 48px;
-    height: 48px;
+    width: 56px;
+    height: 56px;
   }
 }

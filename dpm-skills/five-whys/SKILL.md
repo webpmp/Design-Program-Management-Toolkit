@@ -1,13 +1,7 @@
 ---
 name: five-whys
 description: >-
-  Facilitates blameless 5 Whys root cause analysis for Design Program Managers and product
-  teams. Supports interactive step-by-step questioning, generates collaborative 5 Whys
-  worksheets (Google Sheets CSV, Notion JSON, Miro JSON, or Markdown), challenges
-  person-blaming answers in favor of systemic/process causes, and outputs platform-native
-  follow-up summaries (Confluence Storage Format XHTML, Slack mrkdwn, and Email) saved
-  to ./5whys-outputs/. Use when a DPM investigates recurring delays, missed handoffs,
-  quality regressions, or retrospective bottlenecks.
+  Facilitates blameless 5 Whys root cause analysis for Design Program Managers and product teams. Guides interactive step-by-step questioning and challenges person-blaming answers in favor of systemic process causes. Generates collaborative 5 Whys worksheets in Google Sheets CSV, Notion JSON, Miro JSON, or Markdown. Exports platform-native summaries for Confluence Storage Format XHTML, Slack mrkdwn, and Email saved to ./5whys-outputs/. Use when a DPM investigates recurring delays, missed handoffs, quality regressions, or retrospective bottlenecks.
 license: Apache-2.0
 metadata:
   author: design-ops

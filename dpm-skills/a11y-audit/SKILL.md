@@ -1,14 +1,7 @@
 ---
 name: a11y-audit
 description: >-
-  Automates WCAG 2.2 accessibility audits (Level A, AA, or AAA) for both Figma
-  file/frame URLs (color contrast, font sizes, font family legibility) and live
-  web page URLs (semantic HTML tags, ARIA attributes, image alt text, form
-  labels, heading order, and CSS color contrast). Asks the user which WCAG
-  conformance level to target and outputs a structured report separating hard
-  WCAG failures (ALERTS) from best-practice recommendations (WARNINGS) saved to
-  ./outputs/. Use when a DPM, designer, or frontend engineer audits a Figma
-  design or live web URL for accessibility compliance.
+  Automates WCAG 2.2 accessibility audits (Level A, AA, or AAA) for both Figma file/frame URLs and live web page URLs. Checks color contrast, font sizes, and legibility in Figma designs, and inspects semantic HTML, ARIA attributes, alt text, form labels, heading order, and CSS contrast on live pages. Prompts for the target WCAG conformance level and outputs a structured report separating hard failures (ALERTS) from recommendations (WARNINGS) saved to ./outputs/. Use when a DPM, designer, or frontend engineer audits a Figma design or live web URL for accessibility compliance.
 license: Apache-2.0
 metadata:
   author: design-ops
