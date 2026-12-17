@@ -1,12 +1,19 @@
 ---
 name: glossary
 description: >-
-  Creates, harvests, incrementally updates, and publishes clean, scannable project
-  glossaries across Markdown (GLOSSARY.md), JSON (glossary.json), and Plain Text
-  (glossary.txt) with deterministic deep-linking to individual entries. Use when
-  building a project glossary, acronym dictionary, terminology alignment guide,
-  harvesting terms from PRDs or specs, deep-linking terms in docs, or exporting
-  multi-format glossaries.
+  Creates and maintains centralized project glossaries by harvesting terminology,
+  standardizing acronyms and definitions, resolving conflicts, and publishing
+  searchable, cross-referenceable entries across Markdown, JSON, and Plain Text.
+  Harvests terms, acronyms, and project language from PRDs, specs, decks,
+  research notes, and Jira exports. Adds, edits, merges, and deprecates entries
+  while preserving existing definitions. Standardizes terminology with concise,
+  plain-English definitions and A–Z organization. Identifies duplicate terms,
+  conflicting definitions, undefined acronyms, and inconsistent language.
+  Generates deterministic deep links to individual entries for referencing from
+  project docs. Exports synchronized Markdown (.md), JSON (.json), and Plain Text
+  (.txt) files. Use when creating a project glossary, building an acronym
+  dictionary, aligning cross-functional terminology, harvesting terms from
+  project docs, or maintaining a shared source of truth for project language.
 license: Apache-2.0
 metadata:
   author: design-ops
