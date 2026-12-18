@@ -384,7 +384,7 @@
         }
 
         const justAskPrompts = {
-          "a11y-audit": "Run a WCAG 2.2 AA accessibility audit on this Figma frame [paste URL] and group fixes by severity.",
+          "a11y-audit": "Run a WCAG 2.2 AA accessibility audit (color contrast, live URL ARIA tags, ALERTS vs. WARNINGS) on this Figma frame or URL [paste URL].",
           "brice-framework": "Score and rank these 8 design requests using BRICE and show me the top 3 quick wins.",
           "critique-prep": "Prepare a 45-minute design critique agenda for our Checkout v2 prototype using these research notes.",
           "daily-digest": "Set up my daily morning digest with Gmail, Linear, Google Calendar, and my GitHub repos at 7:30 AM.",
@@ -392,7 +392,7 @@
           "five-whys": "Run a 5 Whys root cause analysis on why our mobile checkout handoff slipped by two weeks.",
           "gantt-chart": "Turn this project schedule [drag file here] into an interactive Gantt chart and highlight the critical path.",
           "glossary": "Build a project glossary from these notes and export Markdown, JSON, and plain text.",
-          "handoff-qa": "Run a handoff QA check on these UI specs [drag file or paste link] before we hand off to engineering.",
+          "handoff-qa": "Run a Figma developer-readiness & file hygiene check (layer naming, Auto Layout/constraints, detached components, tokens, UI states, redlines, exportable assets) before we hand off to engineering.",
           "intake-triage": "Evaluate this incoming design request [paste request] against our Q1 OKRs and current team bandwidth.",
           "measure-results": "Compare our post-launch checkout metrics [drag CSV here] against our Q1 PRD targets.",
           "program-status-rollup": "Roll up this week's Jira updates and Figma threads [drag file or paste notes] into an executive RAG report.",

@@ -11,4 +11,4 @@ jobs:
     uses: ./.github/workflows/_validate-skill.yml
     with:
       skill: handoff-qa
-      test: test_handoff_qa_contrast
+      test: test_handoff_qa

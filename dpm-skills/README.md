@@ -112,12 +112,12 @@ Looking for copy-paste prompts for every skill? See the [A–Z "Just Ask in Chat
     <tr>
       <td><a href="./handoff-qa/README.md"><code>handoff-qa</code></a></td>
       <td>Execution</td>
-      <td>Audits UI specifications, Figma handoff notes, and front-end component code for design token compliance, interactive UI states, and WCAG 2.2 AA accessibility before engineering implementation.</td>
+      <td>Audits Figma files, UI specifications, and handoff deliverables for developer-readiness and file hygiene (layer naming, Auto Layout/constraints, detached components, design tokens/Variables, UI states, redlines, and exportable assets).</td>
     </tr>
     <tr>
       <td><a href="./a11y-audit/README.md"><code>a11y-audit</code></a></td>
       <td>Execution</td>
-      <td>Automates WCAG 2.2 accessibility audits (Level A, AA, or AAA) for Figma file/frame URLs and live web pages, separating mandatory ALERTS from recommended WARNINGS.</td>
+      <td>Automates WCAG 2.2 accessibility audits (Level A, AA, or AAA) for Figma file/frame URLs and live web pages—including color contrast and live URL ARIA tag audits—separating mandatory ALERTS from recommended WARNINGS.</td>
     </tr>
     <tr>
       <td><a href="./ui-screenshot/README.md"><code>ui-screenshot</code></a></td>
@@ -172,8 +172,8 @@ Every skill is validated independently in CI on every push and pull request to `
 | `gantt-chart` | `validate_skill_specs.py` | `generate_gantt.py` | [![Validate gantt-chart](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-gantt-chart.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-gantt-chart.yml) |
 | `project-knowledge` | `validate_skill_specs.py` | `project_kb.py` | [![Validate project-knowledge](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-project-knowledge.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-project-knowledge.yml) |
 | `critique-prep` | `validate_skill_specs.py` | `validate_brief.py` | [![Validate critique-prep](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-critique-prep.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-critique-prep.yml) |
-| `handoff-qa` | `validate_skill_specs.py` | `check_contrast.py` | [![Validate handoff-qa](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-handoff-qa.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-handoff-qa.yml) |
-| `a11y-audit` | `validate_skill_specs.py` | `audit_a11y.py` | [![Validate a11y-audit](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-a11y-audit.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-a11y-audit.yml) |
+| `handoff-qa` | `validate_skill_specs.py` | — | [![Validate handoff-qa](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-handoff-qa.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-handoff-qa.yml) |
+| `a11y-audit` | `validate_skill_specs.py` | `audit_a11y.py`, `check_contrast.py` | [![Validate a11y-audit](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-a11y-audit.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-a11y-audit.yml) |
 | `program-status-rollup` | `validate_skill_specs.py` | `parse_sprint_velocity.py` | [![Validate program-status-rollup](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-program-status-rollup.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-program-status-rollup.yml) |
 | `five-whys` | `validate_skill_specs.py` | `generate_5whys.py` | [![Validate five-whys](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-five-whys.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-five-whys.yml) |
 | `measure-results` | `validate_skill_specs.py` | `evaluate_results.py` | [![Validate measure-results](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-measure-results.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-measure-results.yml) |

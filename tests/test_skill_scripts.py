@@ -185,10 +185,22 @@ class TestDPMSkillsSuite(unittest.TestCase):
         data = json.loads(res.stdout)
         self.assertEqual(data["status"], "READY")
 
-    def test_handoff_qa_contrast(self) -> None:
-        script = "handoff-qa/scripts/check_contrast.py"
-        if not (SKILLS_ROOT / script).exists():
+    def test_handoff_qa(self) -> None:
+        skill_dir = SKILLS_ROOT / "handoff-qa"
+        if not skill_dir.exists():
             self.skipTest("handoff-qa not installed")
+        for rel in (
+            "SKILL.md",
+            "README.md",
+            "references/design-token-rules.md",
+            "assets/handoff-manifest-template.md",
+        ):
+            self.assertTrue((skill_dir / rel).is_file(), f"Missing {rel} in handoff-qa")
+
+    def test_a11y_audit_contrast(self) -> None:
+        script = "a11y-audit/scripts/check_contrast.py"
+        if not (SKILLS_ROOT / script).exists():
+            self.skipTest("a11y-audit not installed")
 
         res = run_cli(script, "--fg", "#111827", "--bg", "#FFFFFF", "--type", "normal", "--json")
         self.assertEqual(res.returncode, 0, res.stderr)

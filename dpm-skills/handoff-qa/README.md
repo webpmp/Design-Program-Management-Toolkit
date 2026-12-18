@@ -2,43 +2,34 @@
 
 # `handoff-qa`
 
-Audits UI specifications, Figma handoff notes, and front-end component code (or live URLs in browser-enabled agents) for design token compliance, interactive UI states, ARIA semantics, and WCAG 2.2 AA accessibility before handoff or during implementation QA.
+Audits Figma files, UI specifications, and handoff deliverables for **developer-readiness and file hygiene**—covering layer/frame naming, Auto Layout and responsive constraints, detached components and hidden layers, design tokens/Variables vs. raw values, UI states and edge cases, redlines/dev annotations, and exportable asset readiness.
 
-## Installation
-
-Copy this skill folder into your agent's skills directory (for example, `.claude/skills/`, `.cursor/skills/`, or `.gemini/skills/`):
-
-```bash
-cp -r handoff-qa ~/.claude/skills/
-```
+> **Looking for WCAG 2.2, color contrast, or ARIA auditing?** Use the dedicated [`a11y-audit`](../a11y-audit/README.md) skill for accessibility compliance.
 
 ## Usage
 
-Once installed, your AI agent will automatically load `handoff-qa` when you ask it to audit specs for engineering handoff or run a pre-dev QA check. You can also invoke it directly (for example, `/handoff-qa` in supported clients).
+Once installed, your AI agent will automatically load `handoff-qa` when you ask it to audit Figma specs for engineering handoff or run a pre-dev file hygiene check. You can also invoke it directly (for example, `/handoff-qa` in supported clients).
 
 ### What to Provide
-- **UI specs, markup, or code**: Paste Figma handoff notes, component definitions, HTML/JSX, or CSS/React snippets (or share a live URL if your AI client has web-browsing or DOM-inspection access). See the [Live URL & Browser Inspection Setup Guide](./references/live-url-and-browser-setup.md)
-- **Colors or tokens (optional)**: Provide foreground/background hex pairs or a JSON token palette to run automated WCAG contrast checks.
+- **Figma file/frame URL or handoff specs**: Share a Figma design URL (via Figma MCP), pasted spec notes, component definitions, or token/Variable mappings.
+- **Target breakpoints & states (optional)**: Specify supported viewport sizes, responsive rules, or interactive states to verify.
 
 ### Example Prompts
-- "Audit these Figma handoff notes and React component props for missing states and token compliance before we hand off to engineering."
-- "Check WCAG 2.2 AA contrast for `#FFFFFF` on `#0055FF` and review this modal spec for keyboard and focus-state gaps."
-- "Inspect `https://example.com/checkout` (or this pasted HTML) for missing ARIA labels, landmark roles, accessible form errors, and heading-level skips."
-- "Review this responsive navigation drawer for touch-target sizes, `prefers-reduced-motion` support, focus trapping, and Escape-key dismissal."
+- *"Audit this Figma frame for developer-readiness: check layer naming, Auto Layout constraints, detached components, and hidden layers."*
+- *"Review these Figma handoff notes for raw hex/magic pixel values instead of semantic design tokens/Variables."*
+- *"Check this component spec for missing UI states (`Hover`, `Focus`, `Disabled`, `Loading`, `Empty`, `Error`), edge-case truncation, and dev annotations."*
+- *"Verify that all icons and illustrations in this handoff frame are export-ready (`SVG`/`@2x` PNG) with clean vector paths."*
 
 ### What It Produces
 - **Handoff Verdict**: **Approved for Dev** or **Action Required Before Handoff**.
-- **State, Token & Accessibility Audit**: Flags missing interactive states (`Default`, `Hover`, `Focus`, `Active`, `Disabled`, `Loading`, `Empty`, `Error`), raw hex/magic pixel values, missing ARIA tags/roles, keyboard-navigation traps, and touch-target or overflow issues.
-- **Developer Handoff Manifest**: A signed-off summary with contrast results, ARIA/keyboard expectations, and reduced-motion notes.
+- **File Hygiene & Token Audit**: Flags generic layer names (`Frame 124`), missing Auto Layout/constraints, detached components, hidden layers, raw hex/magic pixel values, missing UI states, and incomplete redlines or export settings.
+- **Developer Handoff Manifest**: A signed-off summary with categorized Blockers vs. Enhancements and explicit engineering notes.
 
 ### CLI Examples
 
-The `handoff-qa` skill includes a zero-dependency Python WCAG contrast checker:
-
-```bash
-python3 scripts/check_contrast.py --fg "#FFFFFF" --bg "#0055FF"
-```
+`handoff-qa` is a prompt-and-reference-driven skill with no required CLI scripts.
 
 ## Related Guides
 
-- [Live URL & Browser Inspection Setup Guide](./references/live-url-and-browser-setup.md) — Connect Playwright, Puppeteer, or Chrome DevTools MCP (or use the local DevTools `outerHTML` fallback) to audit live staging URLs and dynamic `aria-*` attributes.
+- [Design Token Rules](./references/design-token-rules.md) — Semantic token/Variable naming, spacing scale, and override rules.
+- [Accessibility Audit (`a11y-audit`)](../a11y-audit/README.md) — Dedicated WCAG 2.2, color contrast, and live URL ARIA tag auditing.
