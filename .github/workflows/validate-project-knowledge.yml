@@ -1,0 +1,14 @@
+name: Validate project-knowledge
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: project-knowledge
+      test: test_project_knowledge
