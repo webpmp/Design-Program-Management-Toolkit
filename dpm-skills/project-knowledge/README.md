@@ -4,9 +4,7 @@
 
 Search across your project folders to answer questions from user research reports, meeting notes, scope documents, product requirement documents (PRDs), spreadsheets, and presentation decks—with automatic incremental refresh whenever files are added, updated, or deleted.
 
----
-
-## How to Use (Just Ask in Chat — No Terminal Required)
+## Usage
 
 You don't need to run any commands. Simply drag and drop your project folder into your AI chat (or paste the folder path) and ask in plain English:
 
@@ -15,8 +13,6 @@ You don't need to run any commands. Simply drag and drop your project folder int
 * *"Summarize all open risks and scope changes across these project docs [drag folder here]."*
 * *"Check if any new files were added to my Design System folder since yesterday and update my summary."*
 
----
-
 ## Key Capabilities
 
 * **Zero External Python Dependencies:** Parses PowerPoint (`.pptx`), Word (`.docx`), Excel (`.xlsx`), PDF (`.pdf`), Markdown (`.md`), CSV (`.csv`), JSON (`.json`), and plain text (`.txt`) using only Python's standard library.
@@ -24,8 +20,6 @@ You don't need to run any commands. Simply drag and drop your project folder int
 * **Exact Pinpoint Citations:** Indexes by structural boundary so every answer cites the exact slide number (`Slide 14`), spreadsheet tab (`Tab: Usability Findings`), PDF page (`Page 6`), or document heading (`Section: Scope & Timeline`).
 * **Artifact Classification & Conflict Awareness:** Tags files (`PRD / Scope Spec`, `User Research`, `Meeting Notes`, `Metrics / Data Sheet`, `Archive / Older Draft`) and tracks modification dates so newer PRDs take precedence over older meeting notes when decisions change.
 * **Works With Local & Cloud-Synced Folders:** Index one or multiple folders—including locally synced Google Drive, OneDrive, Dropbox, or Box project directories.
-
----
 
 ## Supported File Formats
 
@@ -40,8 +34,7 @@ You don't need to run any commands. Simply drag and drop your project folder int
 
 ---
 
-<details>
-<summary>Under the Hood: CLI Reference (For Agents & Developers)</summary>
+### CLI Examples
 
 ```bash
 # 1. Register one or more project folders (local or cloud-synced)
