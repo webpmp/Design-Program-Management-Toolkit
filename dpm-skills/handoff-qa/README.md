@@ -17,7 +17,7 @@ cp -r handoff-qa ~/.claude/skills/
 Once installed, your AI agent will automatically load `handoff-qa` when you ask it to audit specs for engineering handoff or run a pre-dev QA check. You can also invoke it directly (for example, `/handoff-qa` in supported clients).
 
 ### What to Provide
-- **UI specs, markup, or code**: Paste Figma handoff notes, component definitions, HTML/JSX, or CSS/React snippets (or share a live URL if your AI client has web-browsing or DOM-inspection access).
+- **UI specs, markup, or code**: Paste Figma handoff notes, component definitions, HTML/JSX, or CSS/React snippets (or share a live URL if your AI client has web-browsing or DOM-inspection access). See the [Live URL & Browser Inspection Setup Guide](./references/live-url-and-browser-setup.md)
 - **Colors or tokens (optional)**: Provide foreground/background hex pairs or a JSON token palette to run automated WCAG contrast checks.
 
 ### Example Prompts
@@ -38,3 +38,7 @@ The `handoff-qa` skill includes a zero-dependency Python WCAG contrast checker:
 ```bash
 python3 scripts/check_contrast.py --fg "#FFFFFF" --bg "#0055FF"
 ```
+
+## Related Guides
+
+- [Live URL & Browser Inspection Setup Guide](./references/live-url-and-browser-setup.md) — Connect Playwright, Puppeteer, or Chrome DevTools MCP (or use the local DevTools `outerHTML` fallback) to audit live staging URLs and dynamic `aria-*` attributes.
