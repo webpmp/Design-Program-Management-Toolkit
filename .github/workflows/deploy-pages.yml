@@ -39,7 +39,7 @@ jobs:
           cp assets/cover-dpm-skills.png _site/assets/cover-dpm-skills.png
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
