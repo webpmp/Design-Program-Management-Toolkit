@@ -40,3 +40,7 @@ The `critique-prep` skill includes a zero-dependency Python pre-flight validator
 python3 scripts/validate_brief.py examples/brief-pass.md --stage wireframe
 python3 scripts/validate_brief.py examples/brief-fail.md --stage high-fi --json
 ```
+
+## Feedback
+
+Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=critique-prep)

@@ -406,3 +406,31 @@ main.container {
   height: 56px;
   margin: 0 auto 12px;
 }
+
+.skill-card-footer {
+  margin-top: auto;
+  padding-top: 0.625rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.skill-rate-link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.skill-rate-link:hover,
+.skill-rate-link:focus-visible {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.skill-rate-link:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 3px;
+}

@@ -35,3 +35,7 @@ After the retro, share the filled board with the agent and specify your follow-u
 * **Saved Local Files (`./retro-outputs/`):**
   * Boards: `./retro-outputs/<project>-retro-<date>-<platform>.<csv|json|md>`
   * Summaries: `./retro-outputs/<project>-retro-<date>-followup-<channel>.<md|xml|txt>`
+
+## Feedback
+
+Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=retro-board)

@@ -39,3 +39,7 @@ The `program-status-rollup` skill includes a zero-dependency Python sprint veloc
 ```bash
 python3 scripts/parse_sprint_velocity.py <path-to-tasks.csv> --as-of YYYY-MM-DD --json
 ```
+
+## Feedback
+
+Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=program-status-rollup)

@@ -6,6 +6,7 @@
 
   const TREE_API_URL = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/${DEFAULT_BRANCH}?recursive=1`;
   const RAW_BASE_URL = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${DEFAULT_BRANCH}/`;
+  const FEEDBACK_FORM_BASE = "https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=";
 
   const EXCLUDED_NAMES = new Set([".DS_Store", "Thumbs.db", ".gitkeep"]);
   const EXCLUDED_SEGMENTS = new Set([".git", "__pycache__"]);
@@ -423,6 +424,23 @@
       if (bodyEl.childNodes.length > 0) {
         label.appendChild(bodyEl);
       }
+
+      const footer = document.createElement("div");
+      footer.className = "skill-card-footer";
+
+      const rateLink = document.createElement("a");
+      rateLink.className = "skill-rate-link";
+      rateLink.href = `${FEEDBACK_FORM_BASE}${encodeURIComponent(skill.slug)}`;
+      rateLink.target = "_blank";
+      rateLink.rel = "noopener noreferrer";
+      rateLink.textContent = "Rate this skill ★";
+      rateLink.addEventListener("click", (e) => {
+        e.stopPropagation();
+      });
+
+      footer.appendChild(rateLink);
+      label.appendChild(footer);
+
       skillsGrid.appendChild(label);
     }
 
