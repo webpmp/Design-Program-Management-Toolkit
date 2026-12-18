@@ -40,4 +40,5 @@ python3 scripts/triage_comments.py examples/sample-comments.json --pages "Checko
 
 ## Related Guides
 
+- [Figma Setup Guide](references/figma-setup.md) — Step-by-step instructions for creating a read-only `file_comments:read` token, storing `FIGMA_ACCESS_TOKEN`, pulling comments, scheduling, and troubleshooting.
 - [Triage Rules & Scheduling Guide](references/triage-rules.md) — Tier classification rules, noise patterns, conflict detection heuristics, and OS scheduler setup (`launchd`, `cron`, Windows Task Scheduler).

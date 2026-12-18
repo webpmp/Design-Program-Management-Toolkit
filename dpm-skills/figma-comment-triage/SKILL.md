@@ -24,7 +24,7 @@ A Figma-specific comment workflow skill for Design Program Managers. It reads ra
 ## Inputs
 
 Accept any of the following:
-- **Figma file URL** (via Figma API/MCP connector if available; `GET /v1/files/:key/comments` with a personal access token scoped to `file_comments:read` only, read from an environment variable—never hardcode or log tokens).
+- **Figma file URL** (via Figma API/MCP connector if available; `GET /v1/files/:key/comments` with a personal access token scoped to `file_comments:read` only, read from `FIGMA_ACCESS_TOKEN`—never hardcode or log tokens; see `references/figma-setup.md`).
 - **Exported or pasted Figma comments** (JSON, CSV, or plain text paste).
 - **Previous run's ledger file (JSON)** for diffing—optional on the first run, produced as output on every run.
 - **Optional page/section scope filter** to restrict a run to named pages when a file holds multiple projects or archive pages.
