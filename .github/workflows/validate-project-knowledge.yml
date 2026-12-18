@@ -11,4 +11,4 @@ jobs:
     uses: ./.github/workflows/_validate-skill.yml
     with:
       skill: project-knowledge
-      test: test_project_knowledge
+      test: test_project_knowledge_configure_query_and_incremental_refresh
