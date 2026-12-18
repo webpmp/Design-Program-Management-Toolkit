@@ -50,6 +50,7 @@ Once installed, just talk to your AI assistant in plain English—or drag and dr
 * *"Turn this project schedule into an interactive Gantt chart and highlight the critical path."*
 * *"Search my Q1 Checkout project folder for mobile usability findings and flag any conflicts with the PRD."*
 * *"Roll up this week's Jira updates and Figma threads into an executive RAG status report."*
+* *"Pull the open comments from this Figma file, filter out the noise, and sort them into Blockers, Follow-Ups, and Polish."*
 * *"Compare our post-launch checkout metrics against the targets in our PRD."*
 
 You can also prefix any prompt with `/skill-name` if your AI client supports slash commands. Each skill folder includes its own README with supported inputs and additional examples.
