@@ -1,3 +1,5 @@
+![Figma Comment Triage](../../assets/cover-figma-comment-triage.png)
+
 # `figma-comment-triage`
 
 Triages raw Figma comments into a prioritized action list (Blockers, Follow-Ups, Polish, Needs Decision) and tracks closure across runs using a persistent JSON ledger.
