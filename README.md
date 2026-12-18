@@ -74,7 +74,7 @@ Once installed, type a question in plain English, drag and drop a file or folder
     <tr>
       <td><a href="dpm-skills/figma-comment-triage/README.md"><code>figma-comment-triage</code></a></td>
       <td>Triages raw Figma comments into a prioritized action list and tracks closure across runs</td>
-      <td><em>"Triage the comments on this Figma file against our last ledger and flag any Must Do items open for 3+ runs."</em></td>
+      <td><em>"Triage the comments on this Figma file against our last ledger and flag any Blockers open for 3+ runs."</em></td>
     </tr>
     <tr>
       <td><a href="dpm-skills/five-whys/README.md"><code>five-whys</code></a></td>

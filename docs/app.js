@@ -389,7 +389,7 @@
           "critique-prep": "Prepare a 45-minute design critique agenda for our Checkout v2 prototype using these research notes.",
           "daily-digest": "Set up my daily morning digest with Gmail, Linear, Google Calendar, and my GitHub repos at 7:30 AM.",
           "dpm-data-bridge": "Clean up this Jira export [drag CSV/XLSX here] and standardize the dates, owners, and statuses.",
-          "figma-comment-triage": "Triage the comments on this Figma file against our last ledger and flag any Must Do items open for 3+ runs.",
+          "figma-comment-triage": "Triage the comments on this Figma file against our last ledger and flag any Blockers open for 3+ runs.",
           "five-whys": "Run a 5 Whys root cause analysis on why our mobile checkout handoff slipped by two weeks.",
           "gantt-chart": "Turn this project schedule [drag file here] into an interactive Gantt chart and highlight the critical path.",
           "glossary": "Build a project glossary from these notes and export Markdown, JSON, and plain text.",
