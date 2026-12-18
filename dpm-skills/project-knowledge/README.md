@@ -4,14 +4,47 @@
 
 Search across your project folders to answer questions from user research reports, meeting notes, scope documents, product requirement documents (PRDs), spreadsheets, and presentation decks—with automatic incremental refresh whenever files are added, updated, or deleted.
 
+## Installation
+
+Copy this skill folder into your agent's skills directory (for example, `.claude/skills/`, `.cursor/skills/`, or `.gemini/skills/`):
+
+```bash
+cp -r project-knowledge ~/.claude/skills/
+```
+
 ## Usage
 
-You don't need to run any commands. Simply drag and drop your project folder into your AI chat (or paste the folder path) and ask in plain English:
+Once installed, your AI agent will automatically load `project-knowledge` when you ask it to search, query, or synthesize project documents and folders. You can also invoke it directly (for example, `/project-knowledge` in supported clients)—or simply drag and drop your project folder into your AI chat (or paste the folder path) and ask in plain English.
 
-* *"Search my Q1 Checkout project folder [drag folder here] for mobile usability findings and flag any conflicts with the PRD."*
-* *"What did we decide about the navigation redesign in last week's meeting notes? Cite the exact page or slide."*
-* *"Summarize all open risks and scope changes across these project docs [drag folder here]."*
-* *"Check if any new files were added to my Design System folder since yesterday and update my summary."*
+### What to Provide
+- One or more local or cloud-synced project folders (Google Drive, OneDrive, Dropbox, or Box) containing docs such as `.pptx`, `.docx`, `.xlsx`, `.pdf`, `.md`, `.csv`, `.json`, or `.txt`.
+- Your specific question in plain English—such as a decision check, conflict scan, risk summary, or status update.
+
+### Example Prompts
+- "Search my Q1 Checkout project folder [drag folder here] for mobile usability findings and flag any conflicts with the PRD."
+- "What did we decide about the navigation redesign in last week's meeting notes? Cite the exact page or slide."
+- "Summarize all open risks and scope changes across these project docs [drag folder here]."
+- "Check if any new files were added to my Design System folder since yesterday and update my summary."
+
+### What It Produces
+- Direct answers grounded in your project files with exact pinpoint citations (slide number, spreadsheet tab, PDF page, or document heading).
+- Conflict-aware summaries that tag artifact types (`PRD / Scope Spec`, `User Research`, `Meeting Notes`, `Metrics / Data Sheet`, `Archive / Older Draft`) and prioritize newer specs over older notes.
+
+### CLI Examples
+
+```bash
+# 1. Register one or more project folders (local or cloud-synced)
+python3 scripts/project_kb.py configure \
+  --folders "./examples/sample-project" \
+  --out-dir ./outputs
+
+# 2. Ask a question (automatically refreshes new/modified files before searching)
+python3 scripts/project_kb.py query "What were the top checkout usability findings and target launch scope?" \
+  --out-dir ./outputs
+
+# 3. Inspect all indexed files, artifact classifications, and chunk counts
+python3 scripts/project_kb.py status --out-dir ./outputs
+```
 
 ## Key Capabilities
 
@@ -31,23 +64,3 @@ You don't need to run any commands. Simply drag and drop your project folder int
 | **PDF Documents** | `.pdf` | Page number (`Page 1`, `Page 2`) |
 | **Markdown & Notes** | `.md`, `.markdown`, `.txt` | Markdown headings (`Section: <Heading>`) |
 | **Tabular & Data** | `.csv`, `.json` | Table / JSON blocks |
-
----
-
-### CLI Examples
-
-```bash
-# 1. Register one or more project folders (local or cloud-synced)
-python3 scripts/project_kb.py configure \
-  --folders "./examples/sample-project" \
-  --out-dir ./outputs
-
-# 2. Ask a question (automatically refreshes new/modified files before searching)
-python3 scripts/project_kb.py query "What were the top checkout usability findings and target launch scope?" \
-  --out-dir ./outputs
-
-# 3. Inspect all indexed files, artifact classifications, and chunk counts
-python3 scripts/project_kb.py status --out-dir ./outputs
-```
-
-</details>
