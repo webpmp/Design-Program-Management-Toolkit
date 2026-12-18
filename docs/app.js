@@ -11,6 +11,34 @@
   const EXCLUDED_NAMES = new Set([".DS_Store", "Thumbs.db", ".gitkeep"]);
   const EXCLUDED_SEGMENTS = new Set([".git", "__pycache__"]);
 
+  const PHASE_ORDER = [
+    "Data Prep & Ingestion",
+    "Planning",
+    "Execution",
+    "Monitoring and Controlling",
+    "Closure",
+  ];
+
+  const SKILL_PHASES = {
+    "dpm-data-bridge": "Data Prep & Ingestion",
+    "intake-triage": "Planning",
+    "smart-framework": "Planning",
+    "brice-framework": "Planning",
+    "gantt-chart": "Planning",
+    "project-knowledge": "Execution",
+    "glossary": "Execution",
+    "critique-prep": "Execution",
+    "handoff-qa": "Execution",
+    "a11y-audit": "Execution",
+    "ui-screenshot": "Execution",
+    "figma-comment-triage": "Execution",
+    "program-status-rollup": "Monitoring and Controlling",
+    "five-whys": "Monitoring and Controlling",
+    "measure-results": "Monitoring and Controlling",
+    "daily-digest": "Monitoring and Controlling",
+    "retro-board": "Closure",
+  };
+
   const skillsGrid = document.getElementById("skills-grid");
   const selectAllBtn = document.getElementById("select-all-btn");
   const clearBtn = document.getElementById("clear-btn");
@@ -21,11 +49,14 @@
   const errorBanner = document.getElementById("error-banner");
   const errorMessageEl = document.getElementById("error-message");
   const retryBtn = document.getElementById("retry-btn");
+  const phasePillsEl = document.getElementById("phase-pills");
+  const phaseCountEl = document.getElementById("phase-count");
 
-  /** @type {Array<{ slug: string, name: string, description: string, files: string[] }>} */
+  /** @type {Array<{ slug: string, name: string, description: string, files: string[], phase?: string }>} */
   let discoveredSkills = [];
   /** @type {Set<string>} */
   const selectedSlugs = new Set();
+  let activePhase = "All";
   let isBusy = false;
 
   function showStatus(message) {
@@ -240,10 +271,40 @@
     downloadAllBtn.disabled = isBusy || total === 0;
   }
 
+  function renderPhaseFilter(visibleCount, totalCount) {
+    if (!phasePillsEl || !phaseCountEl) return;
+    phasePillsEl.innerHTML = "";
+
+    const phases = ["All", ...PHASE_ORDER];
+    for (const phase of phases) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `phase-pill${activePhase === phase ? " active" : ""}`;
+      btn.textContent = phase;
+      btn.setAttribute("aria-pressed", String(activePhase === phase));
+      btn.addEventListener("click", () => {
+        activePhase = phase;
+        renderSkills();
+      });
+      phasePillsEl.appendChild(btn);
+    }
+
+    phaseCountEl.textContent = totalCount > 0
+      ? `Showing ${visibleCount} of ${totalCount} skills`
+      : "";
+  }
+
   function renderSkills() {
     skillsGrid.innerHTML = "";
 
-    for (const skill of discoveredSkills) {
+    const filteredSkills = activePhase === "All"
+      ? discoveredSkills
+      : discoveredSkills.filter((skill) => (SKILL_PHASES[skill.slug] || skill.phase) === activePhase);
+
+    renderPhaseFilter(filteredSkills.length, discoveredSkills.length);
+
+    for (const skill of filteredSkills) {
+      const skillPhase = SKILL_PHASES[skill.slug] || skill.phase;
       const isSelected = selectedSlugs.has(skill.slug);
 
       const label = document.createElement("label");
@@ -313,6 +374,13 @@
         slugEl.className = "skill-slug";
         slugEl.textContent = skill.slug;
         heading.appendChild(slugEl);
+      }
+
+      if (skillPhase) {
+        const phaseEl = document.createElement("span");
+        phaseEl.className = "skill-phase-badge";
+        phaseEl.textContent = skillPhase;
+        heading.appendChild(phaseEl);
       }
 
       const sections = parseDescriptionSections(skill.description);
