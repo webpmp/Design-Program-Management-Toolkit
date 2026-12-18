@@ -16,6 +16,18 @@ cp -r brice-framework ~/.claude/skills/
 
 Once installed, your AI agent will automatically load `brice-framework` when you ask it to score, rank, or prioritize design initiatives or facilitate roadmap planning. You can also invoke it directly (for example, `/brice-framework` in supported clients).
 
+### What to Provide
+- A list of candidate design initiatives, features, or backlog items with brief descriptions of each.
+- Available context or estimates for **Business value**, **Reach**, **Impact**, **Confidence**, and **Effort** (rough T-shirt sizes or numerical scores are fine).
+
+### Example Prompts
+- "Score and rank these five Q1 design initiatives using the BRICE framework and highlight any quick wins."
+- "Compare these three backlog items with BRICE, call out low-confidence assumptions, and explain what evidence we need before committing."
+
+### What It Produces
+- A structured BRICE scoring matrix ranking each item with its component scores, weighted total, and priority tier.
+- A brief prioritization summary calling out trade-offs, low-confidence items that need validation, and recommended sequencing.
+
 ### CLI Examples
 
 ```bash
@@ -28,3 +40,4 @@ python3 scripts/calculate_brice.py create-sheet --program "DesignOps Q1" --out-d
 # Save a platform-native follow-up summary (confluence, slack, or email)
 python3 scripts/calculate_brice.py save-summary --program "DesignOps Q1" --channel slack --out-dir ./brice-outputs
 ```
+
