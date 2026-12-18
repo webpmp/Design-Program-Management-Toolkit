@@ -13,14 +13,14 @@ Drop the following from the action list, while reporting a count of skipped item
 
 ## 2. Priority Tier Rules
 
-- **Before Next Design Review (Must Do):** Blockers, wrong specs/tokens/values, broken flows, missing states, accessibility failures, required component updates.
-- **Medium Priority (Soon):** Cross-team alignment, Design System contributions, follow-up syncs, copy/content review.
-- **Whenever You Have Time (Nitpicks):** Layer-name typos, minor spacing/alignment polish, cosmetic tweaks.
-- **Conflicts / Needs Clarification:** Two or more commenters on the same frame/topic contradict each other (e.g., one asks to reuse an existing component while another asks to build a new Design System component). Never silently pick a side.
+- **Before Next Design Review (Blockers):** Blockers, wrong specs/tokens/values, broken flows, missing states, accessibility failures, required component updates.
+- **Medium Priority (Follow-Ups):** Cross-team alignment, Design System contributions, follow-up syncs, copy/content review.
+- **Whenever You Have Time (Polish):** Layer-name typos, minor spacing/alignment polish, cosmetic tweaks.
+- **Needs Decision:** Two or more commenters on the same frame/topic contradict each other (e.g., one asks to reuse an existing component while another asks to build a new Design System component). Never silently pick a side.
 
 ## 3. Ledger & Closure Diff Rules
 
-- **Aging:** Track `runs_open` for each open item. Flag **Must Do** items with `runs_open >= 3`.
+- **Aging:** Track `runs_open` for each open item. Flag **Blockers** with `runs_open >= 3`.
 - **Newly Resolved:** `resolved_at` is non-null on the thread root → status becomes `addressed`.
 - **Reopened:** Previous status was `addressed` (or `verified`), but `resolved_at` is now `null` → status becomes `open` and item is flagged as **Reopened**.
 - **Disappeared:** Present in previous ledger as `open`, absent from current pull without being resolved → flag as `"disappeared — frame deleted?"`.

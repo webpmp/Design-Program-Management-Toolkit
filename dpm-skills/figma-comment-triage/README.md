@@ -1,6 +1,6 @@
 # `figma-comment-triage`
 
-Triages raw Figma comments into a prioritized action list (Must Do, Soon, Nitpicks, Conflicts) and tracks closure across runs using a persistent JSON ledger.
+Triages raw Figma comments into a prioritized action list (Blockers, Follow-Ups, Polish, Needs Decision) and tracks closure across runs using a persistent JSON ledger.
 
 ## Usage
 
@@ -15,12 +15,12 @@ Once installed, your AI agent will automatically load `figma-comment-triage` whe
 ## Example Prompts
 
 - *"Triage the comments in `examples/sample-comments.json` against `examples/previous-ledger.json` and format the summary for our design review pre-read."*
-- *"Pull open comments from this Figma file, filter out praise and bot noise, and flag any Must Do items that have been open for 3+ runs."*
+- *"Pull open comments from this Figma file, filter out praise and bot noise, and flag any Blockers that have been open for 3+ runs."*
 - *"Format the triaged Figma comment action list for Slack mrkdwn."*
 
 ## What It Produces
 
-- **Tiered Action List**: **Before Next Design Review (Must Do)**, **Medium Priority (Soon)**, **Whenever You Have Time (Nitpicks)**, and **Conflicts / Needs Clarification**—available in Markdown, Slack mrkdwn, and email-ready formats.
+- **Tiered Action List**: **Before Next Design Review (Blockers)**, **Medium Priority (Follow-Ups)**, **Whenever You Have Time (Polish)**, and **Needs Decision**—available in Markdown, Slack mrkdwn, and email-ready formats.
 - **Closure Summary**: `"N items last run — X resolved, Y still open, Z new"` with aging flags, reopened items, and disappeared-frame warnings.
 - **Updated Ledger JSON**: Persistent state file for the next run.
 - **Skipped-Noise Count**: Transparent count of filtered praise, meta, bot/system, and out-of-scope comments.

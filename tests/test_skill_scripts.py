@@ -548,10 +548,10 @@ class TestDPMSkillsSuite(unittest.TestCase):
             self.assertEqual(data["disappeared"][0]["id"], "c-999")
             self.assertIn("disappeared", data["disappeared"][0]["flag"])
 
-            must_do_ids = {i["id"]: i for i in data["tiers"]["Must Do"]}
-            self.assertIn("c-101", must_do_ids)
-            self.assertTrue(must_do_ids["c-101"]["aging_flag"])
-            self.assertNotIn("c-201-r1", must_do_ids)
+            blocker_ids = {i["id"]: i for i in data["tiers"]["Blockers"]}
+            self.assertIn("c-101", blocker_ids)
+            self.assertTrue(blocker_ids["c-101"]["aging_flag"])
+            self.assertNotIn("c-201-r1", blocker_ids)
 
             self.assertIn("4 items last run — 1 resolved, 1 still open, 3 new", data["closure_summary"])
             self.assertTrue(out_ledger.exists())

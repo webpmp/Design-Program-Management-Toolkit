@@ -1,8 +1,8 @@
 ---
 name: figma-comment-triage
 description: >-
-  Triages raw Figma comments into a prioritized action list (Must Do, Soon, Nitpicks,
-  Conflicts) and tracks closure across runs using a persistent JSON ledger. Filters praise
+  Triages raw Figma comments into a prioritized action list (Blockers, Follow-Ups, Polish,
+  Needs Decision) and tracks closure across runs using a persistent JSON ledger. Filters praise
   and bot noise, groups replies by thread root, detects reopened or disappeared items, and
   outputs Markdown, Slack mrkdwn, and email-ready summaries. Use when a DPM or designer
   needs to triage Figma comments, prepare a design review pre-read, or track comment
@@ -42,15 +42,15 @@ Accept any of the following:
 
 4. **Bucket into Priority Tiers**
    Load `references/triage-rules.md` for tier classification rules:
-   - **Before Next Design Review (Must Do):** Blockers, wrong specs/tokens/values, required component updates.
-   - **Medium Priority (Soon):** Cross-team alignment, Design System contributions, follow-up syncs.
-   - **Whenever You Have Time (Nitpicks):** Layer-name typos, minor polish.
-   - **Conflicts / Needs Clarification:** Call out when two commenters contradict each other (e.g., one asks to reuse an existing component while another wants a new one built for the Design System). Never silently pick a side.
+   - **Before Next Design Review (Blockers):** Blockers, wrong specs/tokens/values, required component updates.
+   - **Medium Priority (Follow-Ups):** Cross-team alignment, Design System contributions, follow-up syncs.
+   - **Whenever You Have Time (Polish):** Layer-name typos, minor polish.
+   - **Needs Decision:** Call out when two commenters contradict each other (e.g., one asks to reuse an existing component while another wants a new one built for the Design System). Never silently pick a side.
 
 5. **Ledger & Closure Diff**
    Maintain a persistent JSON ledger of every triaged item with a stable ID (Figma comment ID when available), status (`open` / `addressed` / `verified` / `wontfix`), tier, author, frame, `first_seen`, and `last_seen`. On each run, diff against the previous ledger:
    - **New items** since last run
-   - **Still open**, with aging (flag Must Do items open across 3+ runs)
+   - **Still open**, with aging (flag Blockers open across 3+ runs)
    - **Newly resolved** in Figma (`resolved_at` non-null) → move to `addressed` automatically
    - **Reopened items** (was `addressed` or `resolved`, now unresolved) → flag explicitly
    - **Disappeared items** (in previous ledger, absent this run without being resolved—e.g., frame deleted) → flag as `"disappeared — frame deleted?"` (never silently mark addressed)

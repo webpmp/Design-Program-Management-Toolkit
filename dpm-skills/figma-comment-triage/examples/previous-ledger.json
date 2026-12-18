@@ -4,7 +4,7 @@
     {
       "id": "c-101",
       "status": "open",
-      "tier": "Must Do",
+      "tier": "Blockers",
       "author": "maya",
       "frame": "Order Summary",
       "page": "Checkout Flow",
@@ -16,7 +16,7 @@
     {
       "id": "c-201",
       "status": "open",
-      "tier": "Must Do",
+      "tier": "Blockers",
       "author": "maya",
       "frame": "Payment Form",
       "page": "Checkout Flow",
@@ -28,7 +28,7 @@
     {
       "id": "c-401",
       "status": "addressed",
-      "tier": "Must Do",
+      "tier": "Blockers",
       "author": "maya",
       "frame": "Mobile Header",
       "page": "Checkout Flow",
@@ -40,7 +40,7 @@
     {
       "id": "c-999",
       "status": "open",
-      "tier": "Soon",
+      "tier": "Follow-Ups",
       "author": "sam",
       "frame": "Legacy Sidebar",
       "page": "Checkout Flow",

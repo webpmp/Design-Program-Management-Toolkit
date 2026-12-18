@@ -97,15 +97,15 @@ def rewrite_task(message: str) -> str:
 
 
 def classify_tier(message: str) -> str:
-    """Classify a comment message into Must Do, Soon, or Nitpicks."""
+    """Classify a comment message into Blockers, Follow-Ups, or Polish."""
     msg_l = message.lower()
     if any(kw in msg_l for kw in MUST_DO_KEYWORDS):
-        return "Must Do"
+        return "Blockers"
     if any(kw in msg_l for kw in NITPICK_KEYWORDS):
-        return "Nitpicks"
+        return "Polish"
     if any(kw in msg_l for kw in SOON_KEYWORDS):
-        return "Soon"
-    return "Soon"
+        return "Follow-Ups"
+    return "Follow-Ups"
 
 
 def parse_comments_input(raw_text: str, suffix: str = ".json") -> list[dict[str, Any]]:
@@ -290,7 +290,7 @@ def triage_comments(
             runs_open = 1
             new_items.append({"id": cid, "frame": frame, "author": author, "task": task})
 
-        aging_flag = tier == "Must Do" and runs_open >= 3
+        aging_flag = tier == "Blockers" and runs_open >= 3
         item_record = {
             "id": cid,
             "status": "open",
@@ -340,9 +340,9 @@ def triage_comments(
     conflict_ids = {i["id"] for c in conflicts for i in c["items"]}
 
     tiers: dict[str, list[dict[str, Any]]] = {
-        "Must Do": [],
-        "Soon": [],
-        "Nitpicks": [],
+        "Blockers": [],
+        "Follow-Ups": [],
+        "Polish": [],
     }
     for item in open_items:
         if item["id"] not in conflict_ids:
@@ -391,9 +391,9 @@ def format_output(result: dict[str, Any], fmt: str = "markdown") -> str:
             lines.append(f"- [{d['id']}] ({d['frame']}) {d['task']} — {d['flag']}")
 
     tier_labels = [
-        ("Must Do", "Before Next Design Review (Must Do)"),
-        ("Soon", "Medium Priority (Soon)"),
-        ("Nitpicks", "Whenever You Have Time (Nitpicks)"),
+        ("Blockers", "Before Next Design Review (Blockers)"),
+        ("Follow-Ups", "Medium Priority (Follow-Ups)"),
+        ("Polish", "Whenever You Have Time (Polish)"),
     ]
     for key, label in tier_labels:
         items = result["tiers"][key]
@@ -411,7 +411,7 @@ def format_output(result: dict[str, Any], fmt: str = "markdown") -> str:
 
     if result["conflicts"]:
         lines.append("")
-        lines.append(f"{bold}Conflicts / Needs Clarification{bold}")
+        lines.append(f"{bold}Needs Decision{bold}")
         for c in result["conflicts"]:
             lines.append(f"- {c['summary']}")
             for item in c["items"]:
