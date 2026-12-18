@@ -250,6 +250,19 @@
       label.className = `skill-card${isSelected ? " selected" : ""}`;
       label.htmlFor = `skill-${skill.slug}`;
 
+      const rateLink = document.createElement("a");
+      rateLink.className = "skill-rate-link";
+      rateLink.href = `${FEEDBACK_FORM_BASE}${encodeURIComponent(skill.slug)}`;
+      rateLink.target = "_blank";
+      rateLink.rel = "noopener noreferrer";
+      rateLink.textContent = "★ Rate";
+      rateLink.title = "Rate this skill";
+      rateLink.setAttribute("aria-label", `Rate ${skill.name}`);
+      rateLink.addEventListener("click", (e) => {
+        e.stopPropagation();
+      });
+      label.appendChild(rateLink);
+
       const checkbox = document.createElement("input");
       checkbox.type = "checkbox";
       checkbox.id = `skill-${skill.slug}`;
@@ -424,22 +437,6 @@
       if (bodyEl.childNodes.length > 0) {
         label.appendChild(bodyEl);
       }
-
-      const footer = document.createElement("div");
-      footer.className = "skill-card-footer";
-
-      const rateLink = document.createElement("a");
-      rateLink.className = "skill-rate-link";
-      rateLink.href = `${FEEDBACK_FORM_BASE}${encodeURIComponent(skill.slug)}`;
-      rateLink.target = "_blank";
-      rateLink.rel = "noopener noreferrer";
-      rateLink.textContent = "Rate this skill ★";
-      rateLink.addEventListener("click", (e) => {
-        e.stopPropagation();
-      });
-
-      footer.appendChild(rateLink);
-      label.appendChild(footer);
 
       skillsGrid.appendChild(label);
     }
