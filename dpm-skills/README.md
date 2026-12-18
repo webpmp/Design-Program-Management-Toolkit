@@ -127,7 +127,7 @@ Looking for copy-paste prompts for every skill? See the [A–Z "Just Ask in Chat
     <tr>
       <td><a href="./figma-comment-triage/README.md"><code>figma-comment-triage</code></a></td>
       <td>Execution</td>
-      <td>Triage the comments on this Figma file against our last ledger and flag any Blockers open for 3+ runs.</td>
+      <td>Triages raw Figma comments into a prioritized action list (Must Do, Soon, Nitpicks, Conflicts) and tracks closure across runs using a persistent JSON ledger.</td>
     </tr>
     <tr>
       <td><a href="./program-status-rollup/README.md"><code>program-status-rollup</code></a></td>
