@@ -8,6 +8,8 @@ Usage:
     python3 scripts/check_contrast.py examples/color-pairs.json --json
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import re

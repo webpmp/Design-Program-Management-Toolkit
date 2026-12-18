@@ -13,6 +13,8 @@ Subcommands:
                     discord, mattermost, zoom, webex, or telegram).
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os

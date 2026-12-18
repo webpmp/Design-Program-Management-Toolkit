@@ -9,6 +9,8 @@ Usage:
     FIGMA_ACCESS_TOKEN=... python3 scripts/audit_a11y.py figma "https://www.figma.com/design/KEY/Name?node-id=1-2" --level AA
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import os

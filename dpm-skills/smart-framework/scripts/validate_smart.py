@@ -10,6 +10,8 @@ Usage:
     python3 scripts/validate_smart.py examples/reduce-design-review-delays.md --json
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import re

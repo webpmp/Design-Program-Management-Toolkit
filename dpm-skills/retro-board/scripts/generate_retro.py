@@ -15,6 +15,8 @@ Usage:
       --channel slack --content-file /tmp/slack-summary.txt
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import json

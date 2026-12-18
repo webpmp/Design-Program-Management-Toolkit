@@ -12,6 +12,8 @@ Usage:
   python3 scripts/parse_sprint_velocity.py examples/sprint-24-tasks.csv --as-of 2026-12-02 --json
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import json

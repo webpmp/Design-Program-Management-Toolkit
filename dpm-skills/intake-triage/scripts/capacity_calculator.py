@@ -9,6 +9,8 @@ Usage:
     python3 scripts/capacity_calculator.py examples/roster-sprint-24.json --size L --json
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import sys

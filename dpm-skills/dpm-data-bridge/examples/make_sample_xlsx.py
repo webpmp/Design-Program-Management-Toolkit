@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Generates a minimal valid .xlsx fixture in /tmp for testing dpm_ingest.py."""
 
+from __future__ import annotations
+
 import sys
 import zipfile
 from pathlib import Path

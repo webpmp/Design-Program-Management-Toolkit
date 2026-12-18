@@ -13,6 +13,8 @@ Usage:
     python3 scripts/dpm_ingest.py wizard --type brice-prioritizer --out ./outputs/candidates.csv
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import json

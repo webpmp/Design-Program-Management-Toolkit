@@ -8,6 +8,8 @@ Usage:
     python3 scripts/generate_smart_plan.py save-summary --program "DesignOps Q1" --channel slack
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import re

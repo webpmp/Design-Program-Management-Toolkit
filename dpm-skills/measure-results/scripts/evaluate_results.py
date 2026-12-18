@@ -11,6 +11,8 @@ Usage:
   python3 scripts/evaluate_results.py save-summary --program "Review Process" --channel confluence
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import json

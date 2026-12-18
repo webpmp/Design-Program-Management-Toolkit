@@ -8,6 +8,8 @@ python3 scripts/validate_brief.py path/to/design-brief.md
 python3 scripts/validate_brief.py path/to/design-brief.md --stage high-fi --json
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import re

@@ -11,6 +11,8 @@ Usage:
     python3 scripts/calculate_brice.py save-summary --program "DesignOps Q1" --channel slack
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import json

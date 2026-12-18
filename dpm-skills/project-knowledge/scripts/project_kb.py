@@ -6,6 +6,8 @@ from .pptx, .docx, .xlsx, .pdf, .md, .txt, .csv, and .json files using only Pyth
 standard library. Automatically refreshes new, modified, and deleted files on every query.
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import io

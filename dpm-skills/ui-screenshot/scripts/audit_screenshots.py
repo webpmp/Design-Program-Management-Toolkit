@@ -7,6 +7,8 @@ has valid PNG magic bytes, exceeds the minimum byte size, and matches expected
 landscape/portrait IHDR pixel dimensions.
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import struct

@@ -17,6 +17,8 @@ Usage:
     python3 scripts/generate_gantt.py --platform all --out-dir ./outputs
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import json

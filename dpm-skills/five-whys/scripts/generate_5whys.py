@@ -4,6 +4,8 @@ Generates collaborative 5 Whys Root Cause Analysis worksheets (create) and saves
 platform-native follow-up summaries (save-summary) to ./5whys-outputs/.
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import json
