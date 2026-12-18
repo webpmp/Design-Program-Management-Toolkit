@@ -125,6 +125,11 @@ Looking for copy-paste prompts for every skill? See the [A–Z "Just Ask in Chat
       <td>Automatically captures screenshots of websites and web applications, waits until pages have finished loading, and checks that the screenshots look correct. Supports capturing individual pages or entire applications in <code>landscape</code>, <code>portrait</code>, <code>mobile</code>, or <code>all</code> formats.</td>
     </tr>
     <tr>
+      <td><a href="./figma-comment-triage/README.md"><code>figma-comment-triage</code></a></td>
+      <td>Execution</td>
+      <td>Triages raw Figma comments into a prioritized action list (Must Do, Soon, Nitpicks, Conflicts) and tracks closure across runs using a persistent JSON ledger.</td>
+    </tr>
+    <tr>
       <td><a href="./program-status-rollup/README.md"><code>program-status-rollup</code></a></td>
       <td>Monitoring and Controlling</td>
       <td>Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amber/Green (RAG) DesignOps program status report.</td>
@@ -181,3 +186,4 @@ Every skill is validated independently in CI on every push and pull request to `
 | `retro-board` | `validate_skill_specs.py` | `generate_retro.py` | [![Validate retro-board](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-retro-board.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-retro-board.yml) |
 | `ui-screenshot` | `validate_skill_specs.py` | `audit_screenshots.py` | [![Validate ui-screenshot](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-ui-screenshot.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-ui-screenshot.yml) |
 | `glossary` | `validate_skill_specs.py` | `build_glossary.py` | [![Validate glossary](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-glossary.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-glossary.yml) |
+| `figma-comment-triage` | `validate_skill_specs.py` | `triage_comments.py` | [![Validate figma-comment-triage](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-figma-comment-triage.yml/badge.svg?branch=main)](https://github.com/webpmp/Design-Program-Management-Toolkit/actions/workflows/validate-figma-comment-triage.yml) |

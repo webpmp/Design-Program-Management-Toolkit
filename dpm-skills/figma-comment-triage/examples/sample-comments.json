@@ -1,0 +1,114 @@
+{
+  "comments": [
+    {
+      "id": "c-101",
+      "parent_id": null,
+      "message": "Blocker: Primary CTA uses wrong token color/bg-muted instead of color/bg-brand.",
+      "user": {"handle": "maya"},
+      "created_at": "2026-12-10T10:00:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Order Summary"
+    },
+    {
+      "id": "c-102",
+      "parent_id": null,
+      "message": "I like this!",
+      "user": {"handle": "alex"},
+      "created_at": "2026-12-11T09:00:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Order Summary"
+    },
+    {
+      "id": "c-103",
+      "parent_id": null,
+      "message": "👍🔥",
+      "user": {"handle": "sam"},
+      "created_at": "2026-12-11T09:05:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Order Summary"
+    },
+    {
+      "id": "c-104",
+      "parent_id": null,
+      "message": "Following",
+      "user": {"handle": "jordan"},
+      "created_at": "2026-12-11T09:10:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Order Summary"
+    },
+    {
+      "id": "c-105",
+      "parent_id": null,
+      "message": "Automated sync completed.",
+      "user": {"handle": "figma-bot"},
+      "created_at": "2026-12-11T09:15:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Order Summary"
+    },
+    {
+      "id": "c-201",
+      "parent_id": null,
+      "message": "Missing error state for expired card.",
+      "user": {"handle": "maya"},
+      "created_at": "2026-12-12T14:00:00Z",
+      "resolved_at": "2026-12-16T11:00:00Z",
+      "page": "Checkout Flow",
+      "frame": "Payment Form"
+    },
+    {
+      "id": "c-201-r1",
+      "parent_id": "c-201",
+      "message": "Added the expired card error banner, please check.",
+      "user": {"handle": "leo"},
+      "created_at": "2026-12-15T16:00:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Payment Form"
+    },
+    {
+      "id": "c-301",
+      "parent_id": null,
+      "message": "Please reuse the existing Modal component here.",
+      "user": {"handle": "priya"},
+      "created_at": "2026-12-16T12:00:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Promo Code"
+    },
+    {
+      "id": "c-302",
+      "parent_id": null,
+      "message": "We should build a new component for the Design System instead of reusing Modal.",
+      "user": {"handle": "devon"},
+      "created_at": "2026-12-16T12:30:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Promo Code"
+    },
+    {
+      "id": "c-401",
+      "parent_id": null,
+      "message": "Reopened: spacing spec on mobile header still looks off by 4px.",
+      "user": {"handle": "maya"},
+      "created_at": "2026-12-13T08:00:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Mobile Header"
+    },
+    {
+      "id": "c-501",
+      "parent_id": null,
+      "message": "Minor typo in layer name: 'Buton' should be 'Button'.",
+      "user": {"handle": "alex"},
+      "created_at": "2026-12-17T10:00:00Z",
+      "resolved_at": null,
+      "page": "Checkout Flow",
+      "frame": "Footer"
+    }
+  ]
+}

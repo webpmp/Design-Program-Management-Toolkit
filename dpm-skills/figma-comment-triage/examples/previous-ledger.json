@@ -1,0 +1,53 @@
+{
+  "run_date": "2026-12-14T09:00:00Z",
+  "items": [
+    {
+      "id": "c-101",
+      "status": "open",
+      "tier": "Must Do",
+      "author": "maya",
+      "frame": "Order Summary",
+      "page": "Checkout Flow",
+      "task": "Fix primary CTA token color/bg-muted instead of color/bg-brand.",
+      "first_seen": "2026-12-10T10:00:00Z",
+      "last_seen": "2026-12-14T09:00:00Z",
+      "runs_open": 2
+    },
+    {
+      "id": "c-201",
+      "status": "open",
+      "tier": "Must Do",
+      "author": "maya",
+      "frame": "Payment Form",
+      "page": "Checkout Flow",
+      "task": "Add missing error state for expired card.",
+      "first_seen": "2026-12-12T14:00:00Z",
+      "last_seen": "2026-12-14T09:00:00Z",
+      "runs_open": 1
+    },
+    {
+      "id": "c-401",
+      "status": "addressed",
+      "tier": "Must Do",
+      "author": "maya",
+      "frame": "Mobile Header",
+      "page": "Checkout Flow",
+      "task": "Fix spacing spec on mobile header.",
+      "first_seen": "2026-12-13T08:00:00Z",
+      "last_seen": "2026-12-14T09:00:00Z",
+      "runs_open": 0
+    },
+    {
+      "id": "c-999",
+      "status": "open",
+      "tier": "Soon",
+      "author": "sam",
+      "frame": "Legacy Sidebar",
+      "page": "Checkout Flow",
+      "task": "Align sidebar width with Design System.",
+      "first_seen": "2026-12-11T11:00:00Z",
+      "last_seen": "2026-12-14T09:00:00Z",
+      "runs_open": 1
+    }
+  ]
+}

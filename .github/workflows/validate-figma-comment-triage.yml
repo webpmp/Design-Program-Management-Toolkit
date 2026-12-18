@@ -1,0 +1,14 @@
+name: Validate figma-comment-triage
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    uses: ./.github/workflows/_validate-skill.yml
+    with:
+      skill: figma-comment-triage
+      test: test_figma_comment_triage_script

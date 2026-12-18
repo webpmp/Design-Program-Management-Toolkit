@@ -519,6 +519,43 @@ class TestDPMSkillsSuite(unittest.TestCase):
             )
             self.assertEqual(check_res.returncode, 0, check_res.stderr)
 
+    def test_figma_comment_triage_script(self):
+        script = REPO_ROOT / "dpm-skills" / "figma-comment-triage" / "scripts" / "triage_comments.py"
+        comments = REPO_ROOT / "dpm-skills" / "figma-comment-triage" / "examples" / "sample-comments.json"
+        ledger = REPO_ROOT / "dpm-skills" / "figma-comment-triage" / "examples" / "previous-ledger.json"
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_ledger = Path(tmpdir) / "updated-ledger.json"
+            res = run_cli(
+                script,
+                str(comments),
+                "--ledger",
+                str(ledger),
+                "--out-ledger",
+                str(out_ledger),
+                "--json",
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+            data = json.loads(res.stdout)
+
+            self.assertEqual(data["skipped"]["noise"], 4)
+            self.assertEqual(data["skipped"]["out_of_scope"], 0)
+            self.assertEqual(len(data["conflicts"]), 1)
+            self.assertEqual(data["conflicts"][0]["frame"], "Promo Code")
+            self.assertEqual(len(data["reopened"]), 1)
+            self.assertEqual(data["reopened"][0]["id"], "c-401")
+            self.assertEqual(len(data["disappeared"]), 1)
+            self.assertEqual(data["disappeared"][0]["id"], "c-999")
+            self.assertIn("disappeared", data["disappeared"][0]["flag"])
+
+            must_do_ids = {i["id"]: i for i in data["tiers"]["Must Do"]}
+            self.assertIn("c-101", must_do_ids)
+            self.assertTrue(must_do_ids["c-101"]["aging_flag"])
+            self.assertNotIn("c-201-r1", must_do_ids)
+
+            self.assertIn("4 items last run — 1 resolved, 1 still open, 3 new", data["closure_summary"])
+            self.assertTrue(out_ledger.exists())
+
 
 if __name__ == "__main__":
     unittest.main()

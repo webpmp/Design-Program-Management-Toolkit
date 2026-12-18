@@ -72,6 +72,11 @@ Once installed, type a question in plain English, drag and drop a file or folder
       <td><em>"Clean up this Jira export [drag CSV/XLSX here] and standardize the dates, owners, and statuses."</em></td>
     </tr>
     <tr>
+      <td><a href="dpm-skills/figma-comment-triage/README.md"><code>figma-comment-triage</code></a></td>
+      <td>Triages raw Figma comments into a prioritized action list and tracks closure across runs</td>
+      <td><em>"Triage the comments on this Figma file against our last ledger and flag any Must Do items open for 3+ runs."</em></td>
+    </tr>
+    <tr>
       <td><a href="dpm-skills/five-whys/README.md"><code>five-whys</code></a></td>
       <td>Facilitates blameless 5 Whys root cause analysis and generates worksheets and follow-up summaries</td>
       <td><em>"Run a 5 Whys root cause analysis on why our mobile checkout handoff slipped by two weeks."</em></td>

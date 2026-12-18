@@ -1,0 +1,43 @@
+# `figma-comment-triage`
+
+Triages raw Figma comments into a prioritized action list (Must Do, Soon, Nitpicks, Conflicts) and tracks closure across runs using a persistent JSON ledger.
+
+## Usage
+
+Once installed, your AI agent will automatically load `figma-comment-triage` when you ask it to triage Figma comments, prepare a design review pre-read, or track comment closure. You can also invoke it directly (for example, `/figma-comment-triage` in supported clients).
+
+## What to Provide
+
+- **Figma file URL** (when using a Figma API/MCP connector with `file_comments:read` scope) or **exported/pasted comments** (JSON, CSV, or plain text).
+- **Previous ledger JSON** (optional on first run; used to compute closure diffs, aging, reopened items, and disappeared frames).
+- **Optional page/section scope** if the file contains multiple projects or archive pages.
+
+## Example Prompts
+
+- *"Triage the comments in `examples/sample-comments.json` against `examples/previous-ledger.json` and format the summary for our design review pre-read."*
+- *"Pull open comments from this Figma file, filter out praise and bot noise, and flag any Must Do items that have been open for 3+ runs."*
+- *"Format the triaged Figma comment action list for Slack mrkdwn."*
+
+## What It Produces
+
+- **Tiered Action List**: **Before Next Design Review (Must Do)**, **Medium Priority (Soon)**, **Whenever You Have Time (Nitpicks)**, and **Conflicts / Needs Clarification**—available in Markdown, Slack mrkdwn, and email-ready formats.
+- **Closure Summary**: `"N items last run — X resolved, Y still open, Z new"` with aging flags, reopened items, and disappeared-frame warnings.
+- **Updated Ledger JSON**: Persistent state file for the next run.
+- **Skipped-Noise Count**: Transparent count of filtered praise, meta, bot/system, and out-of-scope comments.
+
+## CLI Examples
+
+```bash
+# Run triage with a previous ledger and output Markdown
+python3 scripts/triage_comments.py examples/sample-comments.json --ledger examples/previous-ledger.json
+
+# Output Slack mrkdwn and write an updated ledger
+python3 scripts/triage_comments.py examples/sample-comments.json --ledger examples/previous-ledger.json --format slack --out-ledger updated-ledger.json
+
+# Filter to specific pages and output JSON
+python3 scripts/triage_comments.py examples/sample-comments.json --pages "Checkout Flow" --json
+```
+
+## Related Guides
+
+- [Triage Rules & Scheduling Guide](references/triage-rules.md) — Tier classification rules, noise patterns, conflict detection heuristics, and OS scheduler setup (`launchd`, `cron`, Windows Task Scheduler).
