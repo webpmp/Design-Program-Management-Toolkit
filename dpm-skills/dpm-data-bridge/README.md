@@ -60,7 +60,7 @@ If you don't have an MCP server connected, provide a local file or pasted table:
 * **Worksheet Inspection:** Lists available tabs and row counts when given multi-tab `.xlsx` workbooks.
 * **Ready-to-Run Handoff:** Saves the normalized file path so it can be passed directly into the downstream skill.
 
-## Usage Examples
+## CLI Examples
 
 ```bash
 # --- Option 1: Live MCP Ingestion (Natural-Language Agent Prompts) ---
