@@ -2,7 +2,7 @@
 
 # `handoff-qa`
 
-Audits UI specifications, Figma handoff notes, and front-end component code (or live URLs in browser-enabled agents) for design token compliance, interactive UI states, ARIA semantics, and WCAG 2.2 AA accessibility before engineering implementation.
+Audits UI specifications, Figma handoff notes, and front-end component code (or live URLs in browser-enabled agents) for design token compliance, interactive UI states, ARIA semantics, and WCAG 2.2 AA accessibility before handoff or during implementation QA.
 
 ## Installation
 
