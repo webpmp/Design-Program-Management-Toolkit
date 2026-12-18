@@ -4,7 +4,8 @@ description: >-
   Hands-free, read-only morning executive briefing skill that gathers priority emails, focus tasks, overdue requests, calendar schedules, meeting prep briefs, and 24-hour multi-repository commit activity. Connects via live read-only MCP servers or authenticated AI app connectors across GitHub, GitLab, Bitbucket, and Azure Repos on a scheduled trigger (macOS launchd, Linux cron, or Windows Task Scheduler). Delivers completed briefings to Local Markdown, macOS Notification Center, Microsoft Teams, Slack, Google Chat, Discord, Mattermost, Zoom Team Chat, Cisco Webex, or Telegram. Use when a DPM wants an automated daily briefing without manual exports or daily input.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "2.1"
 ---
 

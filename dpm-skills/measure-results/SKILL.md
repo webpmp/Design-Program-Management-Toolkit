@@ -4,7 +4,8 @@ description: >-
   Conducts post-implementation impact analysis (Monitoring & Controlling phase) to validate whether design initiatives and DesignOps process changes achieved their defined SMART targets and resolved root causes. Calculates baseline-vs-post-launch deltas (% change, percentage-point shifts, and target attainment) via evaluate_results.py. Synthesizes Analysis, Next Steps, and Key Takeaway into platform-native executive readouts for Confluence XHTML, Slack mrkdwn, and Email saved to ./measure-outputs/. Use when a DPM runs post-launch reviews, quarterly business reviews (QBRs), or program ROI evaluations.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "1.0"
 ---
 

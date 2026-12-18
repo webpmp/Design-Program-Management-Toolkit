@@ -4,7 +4,8 @@ description: >-
   Zero-dependency project document search and synthesis skill that indexes and queries local or cloud-synced project folders (Google Drive, OneDrive, Dropbox, Box, or local repositories). Indexes PowerPoint (.pptx), Word (.docx), Excel (.xlsx), PDF (.pdf), Markdown (.md), CSV (.csv), and text files, automatically re-indexing changed files via fingerprinting. Ranks results with BM25 keyword and exact-phrase scoring, pinpoints exact slide numbers, worksheet tabs, page numbers, or headings, and flags version conflicts. Use whenever answering questions across user research reports, meeting notes, scope documents, product requirement documents, or project artifacts.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "1.0"
 ---
 

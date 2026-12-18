@@ -9,7 +9,8 @@ description: >-
   when a DPM builds a project schedule, roadmap timeline, or critical path readout.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "1.0"
 ---
 

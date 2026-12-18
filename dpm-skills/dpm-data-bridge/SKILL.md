@@ -4,7 +4,8 @@ description: >-
   Converts messy DPM inputs into validated, schema-compliant JSON and CSV files ready for program-status-rollup, brice-prioritizer, measure-results, intake-triage, and retro-board. Ingests live Google Sheets, Microsoft Excel 365, Notion, or Jira/Linear via MCP servers, plus local Excel (.xlsx) workbooks, CSV exports, and Markdown tables. Includes a zero-dependency Python converter (dpm_ingest.py) with native .xlsx sheet extraction and interactive CLI wizards. Use when a DPM wants to pull or prepare data for another skill without manually formatting CSV or JSON files.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "1.1"
 ---
 

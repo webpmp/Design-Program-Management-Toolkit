@@ -9,7 +9,8 @@ description: >-
   terminology, aligning team language, or creating a shared acronym dictionary.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "1.0"
 ---
 

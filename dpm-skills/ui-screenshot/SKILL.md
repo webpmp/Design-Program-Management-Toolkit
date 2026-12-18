@@ -4,7 +4,8 @@ description: >-
   Builds, runs, and visually verifies automated browser screenshot suites for any web application. Supports selective screen capture (--screen=<ID>) and flexible viewport options (--orientation=<landscape|portrait|mobile|all>, or any comma-separated combination like landscape,portrait or landscape,mobile). Enforces content-aware readiness predicates, atomic PNG writes, and mandatory visual QA inspection across desktop and mobile layouts. Use when asked to automate UI screenshots, capture landscape, portrait, or mobile viewports, write Playwright screenshot scripts, or generate documentation and visual QA screenshots.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "1.0"
 ---
 

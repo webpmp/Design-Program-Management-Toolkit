@@ -4,7 +4,8 @@ description: >-
   Evaluates incoming design requests against quarterly OKRs, team bandwidth, and T-shirt sizing rules. Assigns a complexity estimate and flags missing product requirements. Calculates available designer capacity and drafts a prioritization or pushback recommendation for sprint planning. Use when a DPM or design lead reviews new intake tickets, assesses team bandwidth, or scopes ad-hoc stakeholder requests.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "1.0"
 ---
 

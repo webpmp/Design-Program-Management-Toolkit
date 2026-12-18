@@ -4,7 +4,8 @@ description: >-
   Facilitates blameless 5 Whys root cause analysis for Design Program Managers and product teams. Guides interactive step-by-step questioning and challenges person-blaming answers in favor of systemic process causes. Generates collaborative 5 Whys worksheets in Google Sheets CSV, Notion JSON, Miro JSON, or Markdown. Exports platform-native summaries for Confluence Storage Format XHTML, Slack mrkdwn, and Email saved to ./5whys-outputs/. Use when a DPM investigates recurring delays, missed handoffs, quality regressions, or retrospective bottlenecks.
 license: Apache-2.0
 metadata:
-  author: design-ops
+  author: "Chris Adkins <webpmp@gmail.com>"
+  repository: "https://github.com/webpmp/Design-Program-Management-Toolkit"
   version: "1.1"
 ---
 
