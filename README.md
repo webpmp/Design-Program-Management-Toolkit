@@ -86,10 +86,10 @@ Once installed, type a question in plain English, drag and drop a file or folder
       <td>Builds, merges, and publishes structured, A–Z project glossaries across Markdown, JSON, and Plain Text with direct links to individual entries.</td>
       <td><em>"Build a project glossary from these notes and export Markdown, JSON, and plain text."</em></td>
     </tr>
-    <tr>
+     <tr>
       <td><a href="dpm-skills/handoff-qa/README.md"><code>handoff-qa</code></a></td>
-      <td>Audits UI specs, Figma handoff notes, and component code for token compliance, states, and WCAG 2.2 AA</td>
-      <td><em>"Run a handoff QA check on these UI specs [drag file or paste link] before we hand off to engineering."</em></td>
+      <td>Audits Figma files and UI specs for layer naming, Auto Layout, design tokens, interactive states, redlines, and exportable assets</td>
+      <td><em>"Run a handoff QA check on this Figma file [paste link] for layer hygiene, tokens, and missing states before we hand off to engineering."</em></td>
     </tr>
     <tr>
       <td><a href="dpm-skills/intake-triage/README.md"><code>intake-triage</code></a></td>
