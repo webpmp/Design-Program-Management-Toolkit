@@ -136,7 +136,7 @@ Once installed, type a question in plain English, drag and drop a file or folder
 
 Established frameworks adapted for practical application in Design Program Management, supporting structured problem-solving, prioritization, goal-setting, and outcome measurement.
 
-**[Explore Data-Informed Decision Making Frameworks](frameworks/data-informed-decision-making-frameworks.md)**
+**[Explore Data-Informed Decision Making Frameworks](frameworks/data-informed-decision-making-toolkit.md)**
 
 ### Templates
 
