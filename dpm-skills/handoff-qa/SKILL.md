@@ -19,7 +19,7 @@ Eliminate late-sprint engineering escalations and visual QA defects by auditing 
 ## Workflow
 
 1. **Load Handoff & Design Token Standards**
-   Read `references/design-token-rules.md` to retrieve mandatory verification criteria for design tokens/Variables, spacing scales, and interactive state coverage.
+   Read `references/design-token-rules.md` to retrieve mandatory verification criteria for design tokens/Variables, spacing scales, and interactive state coverage. If the user needs help connecting Figma, refer to `references/figma-setup.md`.
 
 2. **Audit Figma File Hygiene & Structure**
    Inspect the Figma file/frames (via Figma MCP or pasted spec/layer details) for:

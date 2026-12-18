@@ -31,5 +31,6 @@ Once installed, your AI agent will automatically load `handoff-qa` when you ask 
 
 ## Related Guides
 
+- [Figma Setup Guide](./references/figma-setup.md) — Configure `FIGMA_ACCESS_TOKEN` or Figma MCP for design file audits.
 - [Design Token Rules](./references/design-token-rules.md) — Semantic token/Variable naming, spacing scale, and override rules.
 - [Accessibility Audit (`a11y-audit`)](../a11y-audit/README.md) — Dedicated WCAG 2.2, color contrast, and live URL ARIA tag auditing.
