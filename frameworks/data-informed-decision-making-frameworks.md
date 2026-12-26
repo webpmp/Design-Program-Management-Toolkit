@@ -214,8 +214,8 @@ Example:
 
 ## References and Further Reading
 
-* Kelly, Nicholas. *How to Interpret Data: Using Data to Improve Your Influence and Decision-Making*. <a href="https://www.goodreads.com/book/show/217451910-how-to-interpret-data" target="_blank" rel="noopener noreferrer">Goodreads</a>
+* Kelly, Nicholas. <a href="https://link.amazon/B02IDaKM1" target="_blank">*How to Interpret Data: Using Data to Improve Your Influence and Decision-Making*</a>.
 * Doran, George T. (1981). "There's a S.M.A.R.T. Way to Write Management's Goals and Objectives." *Management Review*, 70(11), 35–36.
-* Ohno, Taiichi (1988). *Toyota Production System: Beyond Large-Scale Production*. Productivity Press.
+* Ohno, Taiichi (1988). <a href="https://link.amazon/B09jOkTzj" target="_blank">*Toyota Production System: Beyond Large-Scale Production*</a>. Productivity Press.
 * McBride, Sean / Intercom. "[RICE: Simple Prioritization for Product Managers](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers)."
 
