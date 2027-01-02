@@ -12,7 +12,7 @@ body:
     id: skill
     attributes:
       label: Affected Skill
-      description: Which skill has the bug?
+      description: Which skill has the bug? (Leave as None if already noted in the title.)
       options:
         - a11y-audit
         - brice-framework
@@ -33,7 +33,7 @@ body:
         - ui-screenshot
         - Other / Toolkit-wide
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: description
