@@ -1,0 +1,74 @@
+name: Skill Bug Report
+description: Report a bug or unexpected behavior in a DPM Toolkit skill
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in the Design Program Management Toolkit! Please fill out the details below so we can reproduce and fix it quickly.
+
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Affected Skill
+      description: Which skill has the bug?
+      options:
+        - a11y-audit
+        - brice-framework
+        - critique-prep
+        - daily-digest
+        - dpm-data-bridge
+        - figma-comment-triage
+        - five-whys
+        - gantt-chart
+        - glossary
+        - handoff-qa
+        - intake-triage
+        - measure-results
+        - program-status-rollup
+        - project-knowledge
+        - retro-board
+        - smart-framework
+        - ui-screenshot
+        - Other / Toolkit-wide
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: Describe what you ran and what went wrong...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the prompt, input data, or command used (remove any sensitive info).
+      placeholder: |
+        1. Invoke skill with ...
+        2. Run script ...
+        3. See error ...
+    validations:
+      required: false
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (optional)
+      description: Tool/agent (e.g., Antigravity, Claude Code, Codex), OS, and Python version.
+      placeholder: e.g., macOS 15, Python 3.11, Antigravity
+    validations:
+      required: false

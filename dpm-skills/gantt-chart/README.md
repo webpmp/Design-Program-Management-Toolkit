@@ -46,6 +46,9 @@ python3 scripts/generate_gantt.py --platform excel --scale days --input examples
 python3 scripts/generate_gantt.py --platform all --scale weeks --out-dir ./outputs
 ```
 
+---
+
 ## Feedback
 
-Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=gantt-chart)
+- ⭐ **Used this skill?** [Rate it (1–5)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=gantt-chart)
+- 🐛 **Found a problem?** [Report a bug](https://github.com/webpmp/Design-Program-Management-Toolkit/issues/new?template=bug-report.yml&skill=gantt-chart) (requires a GitHub account)

@@ -48,6 +48,9 @@ python3 dpm-skills/a11y-audit/scripts/check_contrast.py --fg "#FFFFFF" --bg "#00
 - [Figma & Web Setup Guide](./references/figma-and-web-setup.md) — Configure `FIGMA_ACCESS_TOKEN` or Figma MCP for design file audits.
 - [WCAG 2.2 Thresholds Reference](./references/wcag-22-thresholds.md) — Exact contrast ratios, font size thresholds, and conformance rules.
 
+---
+
 ## Feedback
 
-Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=a11y-audit)
+- ⭐ **Used this skill?** [Rate it (1–5)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=a11y-audit)
+- 🐛 **Found a problem?** [Report a bug](https://github.com/webpmp/Design-Program-Management-Toolkit/issues/new?template=bug-report.yml&skill=a11y-audit) (requires a GitHub account)
