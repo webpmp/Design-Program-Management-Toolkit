@@ -46,4 +46,4 @@ python3 scripts/calculate_brice.py save-summary --program "DesignOps Q1" --chann
 ## Feedback
 
 - ⭐ **Used this skill?** [Rate it (1–5)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=brice-framework)
-- 🐛 **Found a problem?** [Report a bug](https://github.com/webpmp/Design-Program-Management-Toolkit/issues/new?template=bug-report.yml&skill=brice-framework) (requires a GitHub account)
+- 🐛 **Found a problem?** [Report a bug](https://github.com/webpmp/Design-Program-Management-Toolkit/issues/new?template=bug-report.yml&title=%5BBug%5D%20(brice-framework)%3A%20) (requires a GitHub account)
