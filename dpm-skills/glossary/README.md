@@ -72,6 +72,9 @@ python3 scripts/build_glossary.py \
 | [assets/sample-glossary.json](./assets/sample-glossary.json) | Sample DesignOps/product glossary fixture |
 | [assets/sample-updates.txt](./assets/sample-updates.txt) | Sample incremental `Term: Definition` update fixture |
 
+---
+
 ## Feedback
 
-Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=glossary)
+- ⭐ **Used this skill?** [Rate it (1–5)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=glossary)
+- 🐛 **Found a problem?** [Report a bug](https://github.com/webpmp/Design-Program-Management-Toolkit/issues/new?template=bug-report.yml&skill=glossary) (requires a GitHub account)

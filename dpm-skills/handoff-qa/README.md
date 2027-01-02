@@ -35,6 +35,9 @@ Once installed, your AI agent will automatically load `handoff-qa` when you ask 
 - [Design Token Rules](./references/design-token-rules.md) — Semantic token/Variable naming, spacing scale, and override rules.
 - [Accessibility Audit (`a11y-audit`)](../a11y-audit/README.md) — Dedicated WCAG 2.2, color contrast, and live URL ARIA tag auditing.
 
+---
+
 ## Feedback
 
-Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=handoff-qa)
+- ⭐ **Used this skill?** [Rate it (1–5)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=handoff-qa)
+- 🐛 **Found a problem?** [Report a bug](https://github.com/webpmp/Design-Program-Management-Toolkit/issues/new?template=bug-report.yml&skill=handoff-qa) (requires a GitHub account)

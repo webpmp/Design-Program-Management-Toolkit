@@ -36,6 +36,9 @@ Once installed, your AI agent will automatically load `five-whys` when you ask i
 python3 scripts/generate_5whys.py create --topic "Missed Design Deadlines" --platform all --out-dir ./5whys-outputs
 ```
 
+---
+
 ## Feedback
 
-Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=five-whys)
+- ⭐ **Used this skill?** [Rate it (1–5)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=five-whys)
+- 🐛 **Found a problem?** [Report a bug](https://github.com/webpmp/Design-Program-Management-Toolkit/issues/new?template=bug-report.yml&skill=five-whys) (requires a GitHub account)

@@ -41,6 +41,9 @@ python3 scripts/validate_brief.py examples/brief-pass.md --stage wireframe
 python3 scripts/validate_brief.py examples/brief-fail.md --stage high-fi --json
 ```
 
+---
+
 ## Feedback
 
-Used this skill? [Rate it (1–5 ★)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=critique-prep)
+- ⭐ **Used this skill?** [Rate it (1–5)](https://docs.google.com/forms/d/e/1FAIpQLSf8DPw4hEWqtxCCC06EXLWGSH4f6EMXIFJwFKWLAg1Fjzk0qw/viewform?usp=pp_url&entry.1616309740=critique-prep)
+- 🐛 **Found a problem?** [Report a bug](https://github.com/webpmp/Design-Program-Management-Toolkit/issues/new?template=bug-report.yml&skill=critique-prep) (requires a GitHub account)
