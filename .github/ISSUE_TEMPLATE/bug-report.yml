@@ -35,6 +35,34 @@ body:
     validations:
       required: false
 
+  - type: markdown
+    attributes:
+      value: |
+        <details>
+        <summary>Not sure which skill? View skill descriptions</summary>
+
+        | Skill | Description |
+        | --- | --- |
+        | `a11y-audit` | Automates WCAG 2.2 accessibility audits (Level A, AA, or AAA) for both Figma file/frame URLs and live web page URLs |
+        | `brice-framework` | Evaluates, scores, and ranks competing design projects, DesignOps initiatives, or feature requests using the quantita... |
+        | `critique-prep` | Audits design briefs, PRDs, and Figma file notes against team review standards before a design critique session |
+        | `daily-digest` | Hands-free, read-only morning executive briefing skill that gathers priority emails, focus tasks, overdue requests, c... |
+        | `dpm-data-bridge` | Converts messy DPM inputs into validated, schema-compliant JSON and CSV files ready for program-status-rollup, brice-... |
+        | `figma-comment-triage` | Triages raw Figma comments into a prioritized action list (Blockers, Follow-Ups, Polish, Needs Decision) and tracks c... |
+        | `five-whys` | Facilitates blameless 5 Whys root cause analysis for Design Program Managers and product teams |
+        | `gantt-chart` | Generates interactive and presentation-ready Gantt charts with pre-populated sample tasks, subtasks/phases, zero-dura... |
+        | `glossary` | Builds and maintains project glossaries with standardized terminology, acronyms, definitions, and direct links |
+        | `handoff-qa` | Audits Figma files, UI specifications, and handoff deliverables for developer-readiness and file hygiene before engin... |
+        | `intake-triage` | Evaluates incoming design requests against quarterly OKRs, team bandwidth, and T-shirt sizing rules |
+        | `measure-results` | Conducts post-implementation impact analysis (Monitoring & Controlling phase) to validate whether design initiatives... |
+        | `program-status-rollup` | Synthesizes raw Jira/Linear ticket exports, Figma comment threads, and sprint updates into an executive-ready Red/Amb... |
+        | `project-knowledge` | Zero-dependency project document search and synthesis skill that indexes and queries local or cloud-synced project fo... |
+        | `retro-board` | Creates a collaborative retrospective board titled "<Project Name> Retrospective - <DATE>" on the user's chosen platf... |
+        | `smart-framework` | Transforms rough program ideas, quarterly initiatives, or 5 Whys countermeasures into structured, measurable SMART ob... |
+        | `ui-screenshot` | Builds, runs, and visually verifies automated browser screenshot suites for any web application |
+
+        </details>
+
   - type: textarea
     id: description
     attributes:
